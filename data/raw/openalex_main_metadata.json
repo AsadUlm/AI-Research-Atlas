@@ -1,0 +1,389 @@
+{
+  "dataset": "expansion_20k",
+  "collection_timestamp_utc": "2026-11-05T16:10:11.625468+00:00",
+  "api_base": "https://api.openalex.org",
+  "endpoint": "/works",
+  "selected_fields": [
+    "id",
+    "doi",
+    "title",
+    "publication_year",
+    "publication_date",
+    "type",
+    "language",
+    "abstract_inverted_index",
+    "keywords",
+    "topics",
+    "primary_topic",
+    "referenced_works",
+    "referenced_works_count",
+    "cited_by_count"
+  ],
+  "sampling": {
+    "method": "Nested stages. Each stage draws OpenAlex seeded samples per year, drops papers already held, and tops up with the next seed.",
+    "stage_seed": 20331,
+    "seed_rule": "base seed + draw number",
+    "target_per_year": 2858,
+    "paging": "basic paging, per_page=100",
+    "pilot_seed": 331
+  },
+  "query_template": {
+    "url": "https://api.openalex.org/works",
+    "params": {
+      "filter": "see per_year[].filter",
+      "sample": "see draws[].sample_size_requested",
+      "seed": "see draws[].seed",
+      "per_page": 100,
+      "page": "1, 2, ... until the sample is exhausted",
+      "select": "id,doi,title,publication_year,publication_date,type,language,abstract_inverted_index,keywords,topics,primary_topic,referenced_works,referenced_works_count,cited_by_count"
+    }
+  },
+  "definition": {
+    "matched_on": "primary_topic.id",
+    "fingerprint": "648056f12af600814570b6d282aa118645b8c685386f93bfacad12ce9c53d9af",
+    "included_topic_ids": [
+      "T10320",
+      "T12535",
+      "T12072",
+      "T12676",
+      "T11307",
+      "T11689",
+      "T12026",
+      "T11273",
+      "T11652",
+      "T11612",
+      "T12611",
+      "T10637",
+      "T11512",
+      "T12761",
+      "T11303",
+      "T11901",
+      "T12814",
+      "T13904",
+      "T13373",
+      "T10203",
+      "T10181",
+      "T10028",
+      "T10664",
+      "T11550",
+      "T13083",
+      "T12262",
+      "T12380",
+      "T13629",
+      "T10201",
+      "T12031",
+      "T11714",
+      "T10036",
+      "T10331",
+      "T10531",
+      "T10824",
+      "T10627",
+      "T10775",
+      "T11448",
+      "T10057",
+      "T10812",
+      "T10444",
+      "T12549",
+      "T11605",
+      "T10601",
+      "T11439",
+      "T10462",
+      "T10586",
+      "T10653",
+      "T10191",
+      "T10709",
+      "T13382",
+      "T11615",
+      "T10879",
+      "T12784",
+      "T10456",
+      "T10906",
+      "T11574",
+      "T11010",
+      "T10215",
+      "T10883"
+    ],
+    "publication_types": [
+      "article",
+      "conference-paper",
+      "preprint",
+      "review",
+      "book-chapter"
+    ],
+    "language": "en",
+    "retracted_works": "excluded",
+    "abstract_required": false
+  },
+  "per_year": [
+    {
+      "year": 2019,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 113478,
+      "sampling_fraction": 0.025185498510724547,
+      "sampling_weight": 39.70538838348495,
+      "filter": "publication_year:2019,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2020,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 121904,
+      "sampling_fraction": 0.02344467777923612,
+      "sampling_weight": 42.65360391882435,
+      "filter": "publication_year:2020,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2021,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 137778,
+      "sampling_fraction": 0.02074351492981463,
+      "sampling_weight": 48.207837648705386,
+      "filter": "publication_year:2021,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2022,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 142791,
+      "sampling_fraction": 0.020015267068652785,
+      "sampling_weight": 49.96186144156753,
+      "filter": "publication_year:2022,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2023,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 169698,
+      "sampling_fraction": 0.016841683461207558,
+      "sampling_weight": 59.376487053883835,
+      "filter": "publication_year:2023,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2024,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 206480,
+      "sampling_fraction": 0.013841534289035258,
+      "sampling_weight": 72.24632610216935,
+      "filter": "publication_year:2024,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2025,
+      "target": 2858,
+      "collected": 2858,
+      "held_before_stage": 715,
+      "added_by_stage": 2143,
+      "population_matching_filter": 259369,
+      "sampling_fraction": 0.011019050079230748,
+      "sampling_weight": 90.7519244226732,
+      "filter": "publication_year:2025,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    }
+  ],
+  "draws": [
+    {
+      "year": 2019,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2131,
+      "already_held_or_dropped": 12
+    },
+    {
+      "year": 2019,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 12,
+      "records_returned": 12,
+      "new_papers_kept": 12,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2020,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2130,
+      "already_held_or_dropped": 13
+    },
+    {
+      "year": 2020,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 13,
+      "records_returned": 13,
+      "new_papers_kept": 13,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2021,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2132,
+      "already_held_or_dropped": 11
+    },
+    {
+      "year": 2021,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 11,
+      "records_returned": 11,
+      "new_papers_kept": 11,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2022,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2135,
+      "already_held_or_dropped": 8
+    },
+    {
+      "year": 2022,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 8,
+      "records_returned": 8,
+      "new_papers_kept": 8,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2023,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2133,
+      "already_held_or_dropped": 10
+    },
+    {
+      "year": 2023,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 10,
+      "records_returned": 10,
+      "new_papers_kept": 10,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2024,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2137,
+      "already_held_or_dropped": 6
+    },
+    {
+      "year": 2024,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 6,
+      "records_returned": 6,
+      "new_papers_kept": 6,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2025,
+      "draw": 0,
+      "seed": 20331,
+      "sample_size_requested": 2143,
+      "records_returned": 2143,
+      "new_papers_kept": 2139,
+      "already_held_or_dropped": 4
+    },
+    {
+      "year": 2025,
+      "draw": 1,
+      "seed": 20332,
+      "sample_size_requested": 4,
+      "records_returned": 4,
+      "new_papers_kept": 4,
+      "already_held_or_dropped": 0
+    }
+  ],
+  "records_added_by_stage": 15001,
+  "records_cumulative": 20006,
+  "raw_files": {
+    "openalex_pilot.jsonl": "24684effaf67815eab11e238d9ba14eed93bead51adb1625a2a220a4d7ff5eb4",
+    "openalex_expansion_5k.jsonl": "f41d0bd31965df2fc475dc6800d4cec769063b64cf979b930f8993b6d587b8c3",
+    "openalex_expansion_20k.jsonl": "f78cb8d71b2ee93f96a1127306f17f5b477b35c72b74ff80f7cb6722a770c997"
+  },
+  "pilot_reproduction_check": [
+    {
+      "year": 2019,
+      "stored_ids": 100,
+      "ids_also_redrawn": 91,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2020,
+      "stored_ids": 100,
+      "ids_also_redrawn": 87,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2021,
+      "stored_ids": 100,
+      "ids_also_redrawn": 89,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2022,
+      "stored_ids": 100,
+      "ids_also_redrawn": 92,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2023,
+      "stored_ids": 100,
+      "ids_also_redrawn": 91,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2024,
+      "stored_ids": 100,
+      "ids_also_redrawn": 92,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2025,
+      "stored_ids": 100,
+      "ids_also_redrawn": 87,
+      "same_ids_same_order": false
+    }
+  ],
+  "api_usage": {
+    "network_requests": 231,
+    "cache_hits": 0,
+    "credits_spent": 175.0,
+    "credits_remaining_last_seen": 8832.0,
+    "credits_used_today_before": 993,
+    "credits_used_today_after": 1168,
+    "credits_limit": 10000
+  },
+  "limitations": [
+    "Equal yearly quotas cannot show growth in AI research.",
+    "OpenAlex's index changes daily, so a seed cannot reproduce a sample exactly later on. The stored raw files are the reference.",
+    "cited_by_count and topic labels reflect the collection date."
+  ]
+}

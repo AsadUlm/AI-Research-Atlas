@@ -1,0 +1,139 @@
+{
+  "run_timestamp_utc": "2026-11-05T16:19:10.757479+00:00",
+  "queries": {
+    "pilot_one_hop": {
+      "endpoint": "/works",
+      "filter": "openalex:<up to 100 sorted IDs>",
+      "per_page": 100,
+      "select": "id,publication_year,publication_date,type,language,is_retracted,primary_topic,cited_by_count,referenced_works"
+    },
+    "topic_census": {
+      "endpoint": "/works",
+      "filter": "publication_year:2019-2025,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T12262",
+      "paging": "cursor",
+      "per_page": 100,
+      "select": "id,publication_year,publication_date,referenced_works"
+    }
+  },
+  "graphs": {
+    "random_sample_20k": {
+      "nodes": 20006,
+      "directed_edges": 2628,
+      "isolated_nodes": 16690,
+      "isolated_nodes_pct": 83.42,
+      "density": 6.5663879941241325e-06,
+      "mean_out_degree": 0.13,
+      "weak_components": 17529,
+      "largest_component_nodes": 1044,
+      "largest_component_pct": 5.22,
+      "dangling_nodes_no_outgoing": 17840,
+      "dangling_nodes_pct": 89.17,
+      "max_in_degree": 161,
+      "references_inside_graph": 2628,
+      "references_outside_graph": 468476,
+      "share_of_references_inside_pct": 0.56,
+      "reciprocal_pairs": 2,
+      "edges_citing_year_before_cited_year": 25,
+      "edges_as_of_2023_12_31": 1610
+    },
+    "pilot_one_hop": {
+      "nodes": 15203,
+      "directed_edges": 127476,
+      "isolated_nodes": 168,
+      "isolated_nodes_pct": 1.11,
+      "density": 0.0005515671640673818,
+      "mean_out_degree": 8.38,
+      "weak_components": 179,
+      "largest_component_nodes": 14991,
+      "largest_component_pct": 98.61,
+      "dangling_nodes_no_outgoing": 3641,
+      "dangling_nodes_pct": 23.95,
+      "max_in_degree": 1478,
+      "references_inside_graph": 127476,
+      "references_outside_graph": 465379,
+      "share_of_references_inside_pct": 21.5,
+      "reciprocal_pairs": 373,
+      "edges_citing_year_before_cited_year": 2557,
+      "edges_as_of_2023_12_31": 120725,
+      "processing_seconds": 3.21,
+      "references_requested": 14982,
+      "references_not_returned_by_api": 479
+    },
+    "topic_census_T12262": {
+      "nodes": 11335,
+      "directed_edges": 57499,
+      "isolated_nodes": 2855,
+      "isolated_nodes_pct": 25.19,
+      "density": 0.0004475644249059067,
+      "mean_out_degree": 5.07,
+      "weak_components": 2889,
+      "largest_component_nodes": 8405,
+      "largest_component_pct": 74.15,
+      "dangling_nodes_no_outgoing": 4203,
+      "dangling_nodes_pct": 37.08,
+      "max_in_degree": 632,
+      "references_inside_graph": 57499,
+      "references_outside_graph": 178155,
+      "share_of_references_inside_pct": 24.4,
+      "reciprocal_pairs": 246,
+      "edges_citing_year_before_cited_year": 460,
+      "edges_as_of_2023_12_31": 29517,
+      "processing_seconds": 1.25,
+      "raw_bytes_per_work": 873
+    }
+  },
+  "one_hop_bias": {
+    "seed_papers": 700,
+    "seed_papers_with_references": 530,
+    "neighbours_fetched": 14503,
+    "neighbours_inside_definition": 3801,
+    "neighbours_inside_definition_pct": 26.21,
+    "neighbours_published_before_2019_pct": 61.63,
+    "neighbours_median_cited_by_count": 128.0,
+    "random_sample_median_cited_by_count": 3.0,
+    "neighbours_mean_cited_by_count": 1153.8,
+    "random_sample_mean_cited_by_count": 16.9,
+    "top_neighbour_topics": {
+      "Advanced Neural Network Applications": 918,
+      "Topic Modeling": 577,
+      "Domain Adaptation and Few-Shot Learning": 409,
+      "Recommender Systems and Techniques": 408,
+      "Reinforcement Learning in Robotics": 372,
+      "Natural Language Processing Techniques": 326,
+      "Human Pose and Action Recognition": 311,
+      "Video Surveillance and Tracking Methods": 309
+    }
+  },
+  "scale_estimates": {
+    "references_per_work_by_year": {
+      "2019": 23.1,
+      "2020": 25.5,
+      "2021": 26.6,
+      "2022": 25.5,
+      "2023": 24.5,
+      "2024": 21.8,
+      "2025": 17.9
+    },
+    "estimated_references_from_definition": 26327426,
+    "share_of_references_inside_definition_pct": 28.79,
+    "note": "Estimates from 700 citing papers. The intervals cover their sampling error only.",
+    "cross_check": {
+      "predicted_internal_edges_in_20k_sample": 2565,
+      "measured_internal_edges_in_20k_sample": 2628,
+      "measured_over_predicted": 1.025
+    }
+  },
+  "api_usage": {
+    "network_requests": 2,
+    "cache_hits": 264,
+    "credits_spent": 0.0,
+    "credits_remaining_last_seen": 8568.0,
+    "credits_used_today_before": 1432,
+    "credits_used_today_after": 1432
+  },
+  "limitations": [
+    "No PageRank was computed.",
+    "Reference lists are present-day records. A graph cut at a date is a reconstruction, not a view available at that date.",
+    "Scale figures are estimates from 700 citing papers."
+  ]
+}

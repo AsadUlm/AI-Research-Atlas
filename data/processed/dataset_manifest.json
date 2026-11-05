@@ -1,0 +1,38 @@
+{
+  "version": "atlas-v1.0-20k",
+  "definition_fingerprint": "648056f12af600814570b6d282aa118645b8c685386f93bfacad12ce9c53d9af",
+  "collection_timestamp_utc": "2026-11-05T16:10:11.625468+00:00",
+  "raw_files": {
+    "openalex_pilot.jsonl": "24684effaf67815eab11e238d9ba14eed93bead51adb1625a2a220a4d7ff5eb4",
+    "openalex_expansion_5k.jsonl": "f41d0bd31965df2fc475dc6800d4cec769063b64cf979b930f8993b6d587b8c3",
+    "openalex_expansion_20k.jsonl": "f78cb8d71b2ee93f96a1127306f17f5b477b35c72b74ff80f7cb6722a770c997"
+  },
+  "preprocessing": {
+    "min_abstract_words": 30,
+    "min_latin_share": 0.8,
+    "placeholder_max_words": 60,
+    "min_english_word_share": 0.1
+  },
+  "files": {
+    "papers.csv": {
+      "rows": 20006,
+      "bytes": 37020553,
+      "sha256": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3"
+    },
+    "paper_topics.csv": {
+      "rows": 190472,
+      "bytes": 9562580,
+      "sha256": "cb5e1a2cbcb87bc845fc62c3367834099b097f34aab2ac57abd9177659ad1b2a"
+    },
+    "citation_edges.csv": {
+      "rows": 471104,
+      "bytes": 14117286,
+      "sha256": "848d5400ddd7a417dcbe9dd54991aba3b296cda150bdbadc1a953d73d232e588"
+    },
+    "clustering_documents.csv": {
+      "rows": 14990,
+      "bytes": 38640312,
+      "sha256": "5e3155d926facfaae1bcab7e79a8bb45d4db9191be8b408e680eed4a871d4bf1"
+    }
+  }
+}

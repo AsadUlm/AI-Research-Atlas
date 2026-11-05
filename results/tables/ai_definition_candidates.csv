@@ -1,0 +1,41 @@
+topic_id,topic,decision,works_mentioning_ai,works_with_abstract,ai_terms_share
+T10616,Smart Agriculture and AI,not_reviewed,43243,68049,0.6355
+T11396,Artificial Intelligence in Healthcare,not_reviewed,32567,41494,0.7849
+T11636,Artificial Intelligence in Healthcare and Education,not_reviewed,31099,35451,0.8772
+T14414,Artificial Intelligence in Education,not_reviewed,29167,37482,0.7782
+T10400,Network Security and Intrusion Detection,not_reviewed,28119,46376,0.6063
+T10220,Machine Fault Diagnosis Techniques,not_reviewed,16126,35628,0.4526
+T10689,Remote-Sensing Image Classification,not_reviewed,15726,31435,0.5003
+T10667,Emotion and Mood Recognition,not_reviewed,15632,26301,0.5944
+T11326,Stock Market Forecasting Methods,not_reviewed,14982,21519,0.6962
+T10429,EEG and Brain-Computer Interfaces,not_reviewed,13776,29785,0.4625
+T10211,Computational Drug Discovery Methods,not_reviewed,13604,50276,0.2706
+T11948,Machine Learning in Materials Science,not_reviewed,13490,25998,0.5189
+T10502,Advanced Memory and Neural Computing,not_reviewed,12525,26174,0.4785
+T10868,Soft Robotics and Applications,not_reviewed,11988,14488,0.8274
+T10571,Robotic Mechanisms and Dynamics,not_reviewed,11462,16179,0.7084
+T10273,IoT and Edge/Fog Computing,not_reviewed,11335,35370,0.3205
+T11775,COVID-19 diagnosis using AI,not_reviewed,11172,13017,0.8583
+T11438,Retinal Imaging and Analysis,not_reviewed,10533,16235,0.6488
+T10260,Software Engineering Research,not_reviewed,10189,20817,0.4895
+T12111,Industrial Vision Systems and Defect Detection,not_reviewed,9982,18595,0.5368
+T11206,Model Reduction and Neural Networks,not_reviewed,9949,16036,0.6204
+T11052,Energy Load and Power Forecasting,not_reviewed,9780,16712,0.5852
+T11099,Autonomous Vehicle Technology and Safety,not_reviewed,9199,21691,0.4241
+T11398,Hand Gesture Recognition Systems,not_reviewed,8938,14213,0.6289
+T11490,Hydrological Forecasting Using AI,not_reviewed,8408,10541,0.7976
+T12702,Brain Tumor Detection and Classification,not_reviewed,8207,10881,0.7543
+T10009,Dementia and Cognitive Impairment Research,not_reviewed,8081,72111,0.1121
+T11122,Online Learning and Analytics,not_reviewed,7850,20461,0.3837
+T11021,ECG Monitoring and Analysis,not_reviewed,7694,14705,0.5232
+T12422,Radiomics and Machine Learning in Medical Imaging,not_reviewed,7640,15513,0.4925
+T11606,Infrastructure Maintenance and Monitoring,not_reviewed,7584,13954,0.5435
+T13812,AI and HR Technologies,not_reviewed,7392,11873,0.6226
+T11644,Spam and Phishing Detection,not_reviewed,7233,11615,0.6227
+T10763,Digital Transformation in Industry,not_reviewed,7192,27155,0.2648
+T10270,Blockchain Technology Applications and Security,not_reviewed,7166,65422,0.1095
+T10054,Parallel Computing and Optimization Techniques,not_reviewed,7102,24889,0.2853
+T11147,Misinformation and Its Impacts,not_reviewed,7013,29478,0.2379
+T11023,Prosthetics and Rehabilitation Robotics,not_reviewed,6942,16219,0.428
+T10101,Cloud Computing and Resource Management,not_reviewed,6692,33259,0.2012
+T10719,3D Shape Modeling and Analysis,not_reviewed,6462,18861,0.3426

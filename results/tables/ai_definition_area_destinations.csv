@@ -1,0 +1,91 @@
+area,rank,topic_id,topic,matching_works,share_of_area_matches,in_definition
+Machine Learning,1,T11396,Artificial Intelligence in Healthcare,32736,0.0383,False
+Machine Learning,2,T10400,Network Security and Intrusion Detection,20907,0.0244,False
+Machine Learning,3,T10616,Smart Agriculture and AI,18114,0.0212,False
+Machine Learning,4,T11948,Machine Learning in Materials Science,14076,0.0165,False
+Machine Learning,5,T10764,Privacy-Preserving Technologies in Data,12178,0.0142,False
+Machine Learning,6,T10664,Sentiment Analysis and Opinion Mining,10764,0.0126,True
+Machine Learning,7,T11326,Stock Market Forecasting Methods,9280,0.0109,False
+Machine Learning,8,T10211,Computational Drug Discovery Methods,8872,0.0104,False
+Machine Learning,9,T11636,Artificial Intelligence in Healthcare and Education,8085,0.0095,False
+Machine Learning,10,T10036,Advanced Neural Network Applications,8037,0.0094,True
+Machine Learning,11,T10862,AI in cancer detection,7636,0.0089,False
+Machine Learning,12,T12026,Explainable Artificial Intelligence (XAI),7529,0.0088,True
+Machine Learning,13,T11652,Imbalanced Data Classification Techniques,6938,0.0081,True
+Machine Learning,14,T11122,Online Learning and Analytics,6671,0.0078,False
+Machine Learning,15,T11644,Spam and Phishing Detection,6376,0.0075,False
+Natural Language Processing,1,T10028,Topic Modeling,12345,0.131,True
+Natural Language Processing,2,T10664,Sentiment Analysis and Opinion Mining,8158,0.0866,True
+Natural Language Processing,3,T10181,Natural Language Processing Techniques,6774,0.0719,True
+Natural Language Processing,4,T11636,Artificial Intelligence in Healthcare and Education,2631,0.0279,False
+Natural Language Processing,5,T11710,Biomedical Text Mining and Ontologies,2064,0.0219,False
+Natural Language Processing,6,T11714,Multimodal Machine Learning Applications,1821,0.0193,True
+Natural Language Processing,7,T14414,Artificial Intelligence in Education,1591,0.0169,False
+Natural Language Processing,8,T13702,Machine Learning in Healthcare,1504,0.016,False
+Natural Language Processing,9,T12128,AI in Service Interactions,1488,0.0158,False
+Natural Language Processing,10,T12031,Speech and dialogue systems,1481,0.0157,True
+Natural Language Processing,11,T11147,Misinformation and Its Impacts,1470,0.0156,False
+Natural Language Processing,12,T12262,Hate Speech and Cyberbullying Detection,1335,0.0142,True
+Natural Language Processing,13,T10036,Advanced Neural Network Applications,1321,0.014,True
+Natural Language Processing,14,T13904,Artificial Intelligence Applications,1315,0.014,True
+Natural Language Processing,15,T11550,Text and Document Classification Technologies,1311,0.0139,True
+Large Language Models,1,T10028,Topic Modeling,20167,0.1837,True
+Large Language Models,2,T11636,Artificial Intelligence in Healthcare and Education,7842,0.0714,False
+Large Language Models,3,T11714,Multimodal Machine Learning Applications,4937,0.045,True
+Large Language Models,4,T10260,Software Engineering Research,3628,0.033,False
+Large Language Models,5,T10883,Ethics and Social Impacts of AI,3396,0.0309,True
+Large Language Models,6,T11689,Adversarial Robustness in Machine Learning,3211,0.0292,True
+Large Language Models,7,T14414,Artificial Intelligence in Education,2939,0.0268,False
+Large Language Models,8,T10181,Natural Language Processing Techniques,2823,0.0257,True
+Large Language Models,9,T12031,Speech and dialogue systems,1804,0.0164,True
+Large Language Models,10,T10664,Sentiment Analysis and Opinion Mining,1556,0.0142,True
+Large Language Models,11,T10203,Recommender Systems and Techniques,1522,0.0139,True
+Large Language Models,12,T10036,Advanced Neural Network Applications,1495,0.0136,True
+Large Language Models,13,T13904,Artificial Intelligence Applications,1271,0.0116,True
+Large Language Models,14,T10764,Privacy-Preserving Technologies in Data,1259,0.0115,False
+Large Language Models,15,T12026,Explainable Artificial Intelligence (XAI),1231,0.0112,True
+Computer Vision,1,T10036,Advanced Neural Network Applications,16481,0.1533,True
+Computer Vision,2,T10616,Smart Agriculture and AI,5760,0.0536,False
+Computer Vision,3,T10331,Video Surveillance and Tracking Methods,4530,0.0421,True
+Computer Vision,4,T10812,Human Pose and Action Recognition,3797,0.0353,True
+Computer Vision,5,T11448,Face recognition and analysis,2602,0.0242,True
+Computer Vision,6,T11398,Hand Gesture Recognition Systems,2377,0.0221,False
+Computer Vision,7,T12111,Industrial Vision Systems and Defect Detection,2313,0.0215,False
+Computer Vision,8,T10531,Advanced Vision and Imaging,2028,0.0189,True
+Computer Vision,9,T11714,Multimodal Machine Learning Applications,2012,0.0187,True
+Computer Vision,10,T10775,Generative Adversarial Networks and Image Synthesis,1963,0.0183,True
+Computer Vision,11,T11019,Image Enhancement Techniques,1961,0.0182,False
+Computer Vision,12,T10719,3D Shape Modeling and Analysis,1770,0.0165,False
+Computer Vision,13,T11307,Domain Adaptation and Few-Shot Learning,1713,0.0159,True
+Computer Vision,14,T10601,Handwritten Text Recognition Techniques,1611,0.015,True
+Computer Vision,15,T10667,Emotion and Mood Recognition,1592,0.0148,False
+Robotics,1,T10653,Robot Manipulation and Learning,18941,0.0488,True
+Robotics,2,T10709,Social Robot Interaction and HRI,15893,0.0409,True
+Robotics,3,T10571,Robotic Mechanisms and Dynamics,14911,0.0384,False
+Robotics,4,T10868,Soft Robotics and Applications,13980,0.036,False
+Robotics,5,T10191,Robotics and Sensor-Based Localization,13057,0.0336,True
+Robotics,6,T10586,Robotic Path Planning Algorithms,12776,0.0329,True
+Robotics,7,T10462,Reinforcement Learning in Robotics,11038,0.0284,True
+Robotics,8,T10879,Robotic Locomotion and Control,9382,0.0242,True
+Robotics,9,T10616,Smart Agriculture and AI,8278,0.0213,False
+Robotics,10,T11023,Prosthetics and Rehabilitation Robotics,7683,0.0198,False
+Robotics,11,T11615,Control and Dynamics of Mobile Robots,6979,0.018,True
+Robotics,12,T13382,Robotics and Automated Systems,6447,0.0166,True
+Robotics,13,T10036,Advanced Neural Network Applications,5066,0.0131,True
+Robotics,14,T11687,Teleoperation and Haptic Systems,5055,0.013,False
+Robotics,15,T14335,Educational Robotics and Engineering,4387,0.0113,False
+AI Agents,1,T10462,Reinforcement Learning in Robotics,694,0.0608,True
+AI Agents,2,T13904,Artificial Intelligence Applications,470,0.0412,True
+AI Agents,3,T10883,Ethics and Social Impacts of AI,452,0.0396,True
+AI Agents,4,T10456,Multi-Agent Systems and Negotiation,437,0.0383,True
+AI Agents,5,T11574,Artificial Intelligence in Games,356,0.0312,True
+AI Agents,6,T12128,AI in Service Interactions,313,0.0274,False
+AI Agents,7,T10709,Social Robot Interaction and HRI,310,0.0272,True
+AI Agents,8,T10906,AI-based Problem Solving and Planning,250,0.0219,True
+AI Agents,9,T14414,Artificial Intelligence in Education,239,0.0209,False
+AI Agents,10,T11636,Artificial Intelligence in Healthcare and Education,233,0.0204,False
+AI Agents,11,T12031,Speech and dialogue systems,194,0.017,True
+AI Agents,12,T10525,Human-Automation Interaction and Safety,193,0.0169,False
+AI Agents,13,T10028,Topic Modeling,178,0.0156,True
+AI Agents,14,T11902,Intelligent Tutoring Systems and Adaptive Learning,173,0.0152,False
+AI Agents,15,T14381,"Psychiatry, Mental Health, Neuroscience",163,0.0143,False

@@ -1,0 +1,421 @@
+year,topic_id,topic,area,population,sample_papers,population_share,sample_share
+2019,T10036,Advanced Neural Network Applications,Computer Vision,8438,227,0.07436,0.07943
+2019,T10203,Recommender Systems and Techniques,Machine Learning,4837,132,0.04263,0.04619
+2019,T10028,Topic Modeling,NLP and Language Models,4718,106,0.04158,0.03709
+2019,T10181,Natural Language Processing Techniques,NLP and Language Models,4401,115,0.03878,0.04024
+2019,T10331,Video Surveillance and Tracking Methods,Computer Vision,4155,97,0.03662,0.03394
+2019,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,4133,112,0.03642,0.03919
+2019,T10462,Reinforcement Learning in Robotics,Robotics,3315,74,0.02921,0.02589
+2019,T10201,Speech Recognition and Synthesis,NLP and Language Models,3259,69,0.02872,0.02414
+2019,T10215,Semantic Web and Ontologies,Agents and Knowledge,3056,81,0.02693,0.02834
+2019,T10191,Robotics and Sensor-Based Localization,Robotics,2962,78,0.0261,0.02729
+2019,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2823,72,0.02488,0.02519
+2019,T10320,Neural Networks and Applications,Machine Learning,2733,63,0.02408,0.02204
+2019,T10637,Advanced Clustering Algorithms Research,Machine Learning,2697,74,0.02377,0.02589
+2019,T10601,Handwritten Text Recognition Techniques,Computer Vision,2574,63,0.02268,0.02204
+2019,T11448,Face recognition and analysis,Computer Vision,2529,69,0.02229,0.02414
+2019,T10586,Robotic Path Planning Algorithms,Robotics,2367,55,0.02086,0.01924
+2019,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,2360,63,0.0208,0.02204
+2019,T10709,Social Robot Interaction and HRI,Robotics,2243,58,0.01977,0.02029
+2019,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,2135,48,0.01881,0.01679
+2019,T10531,Advanced Vision and Imaging,Computer Vision,2111,60,0.0186,0.02099
+2019,T10653,Robot Manipulation and Learning,Robotics,2086,51,0.01838,0.01784
+2019,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,2004,36,0.01766,0.0126
+2019,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,2004,48,0.01766,0.01679
+2019,T10824,Image Retrieval and Classification Techniques,Computer Vision,1994,51,0.01757,0.01784
+2019,T10812,Human Pose and Action Recognition,Computer Vision,1918,45,0.0169,0.01575
+2019,T13373,Data Mining and Machine Learning Applications,Machine Learning,1781,49,0.01569,0.01714
+2019,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1757,51,0.01548,0.01784
+2019,T10057,Face and Expression Recognition,Computer Vision,1661,41,0.01464,0.01435
+2019,T11689,Adversarial Robustness in Machine Learning,Machine Learning,1657,39,0.0146,0.01365
+2019,T11550,Text and Document Classification Technologies,NLP and Language Models,1504,37,0.01325,0.01295
+2019,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1467,43,0.01293,0.01505
+2019,T12031,Speech and dialogue systems,NLP and Language Models,1467,30,0.01293,0.0105
+2019,T10879,Robotic Locomotion and Control,Robotics,1464,35,0.0129,0.01225
+2019,T11273,Advanced Graph Neural Networks,Machine Learning,1422,29,0.01253,0.01015
+2019,T11714,Multimodal Machine Learning Applications,NLP and Language Models,1334,35,0.01176,0.01225
+2019,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1306,36,0.01151,0.0126
+2019,T11615,Control and Dynamics of Mobile Robots,Robotics,1294,39,0.0114,0.01365
+2019,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,1222,27,0.01077,0.00945
+2019,T11574,Artificial Intelligence in Games,Agents and Knowledge,1074,28,0.00946,0.0098
+2019,T12535,Machine Learning and Data Classification,Machine Learning,1051,24,0.00926,0.0084
+2019,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1024,31,0.00902,0.01085
+2019,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,1019,33,0.00898,0.01155
+2019,T11652,Imbalanced Data Classification Techniques,Machine Learning,970,27,0.00855,0.00945
+2019,T13904,Artificial Intelligence Applications,Machine Learning,951,29,0.00838,0.01015
+2019,T13083,Advanced Text Analysis Techniques,NLP and Language Models,881,17,0.00776,0.00595
+2019,T13382,Robotics and Automated Systems,Robotics,874,21,0.0077,0.00735
+2019,T11605,Visual Attention and Saliency Detection,Computer Vision,817,25,0.0072,0.00875
+2019,T12072,Machine Learning and Algorithms,Machine Learning,816,15,0.00719,0.00525
+2019,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,770,21,0.00679,0.00735
+2019,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,745,27,0.00657,0.00945
+2019,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,743,21,0.00655,0.00735
+2019,T11901,Bayesian Methods and Mixture Models,Machine Learning,735,16,0.00648,0.0056
+2019,T12676,Machine Learning and ELM,Machine Learning,578,12,0.00509,0.0042
+2019,T12380,Authorship Attribution and Profiling,NLP and Language Models,565,13,0.00498,0.00455
+2019,T11439,Video Analysis and Summarization,Computer Vision,560,15,0.00493,0.00525
+2019,T12611,Neural Networks and Reservoir Computing,Machine Learning,517,12,0.00456,0.0042
+2019,T12784,Modular Robots and Swarm Intelligence,Robotics,504,14,0.00444,0.0049
+2019,T12549,Image and Object Detection Techniques,Computer Vision,497,9,0.00438,0.00315
+2019,T12761,Data Stream Mining Techniques,Machine Learning,396,8,0.00349,0.0028
+2019,T13629,Text Readability and Simplification,NLP and Language Models,203,2,0.00179,0.0007
+2020,T10036,Advanced Neural Network Applications,Computer Vision,10032,237,0.08229,0.08293
+2020,T10028,Topic Modeling,NLP and Language Models,5758,144,0.04723,0.05038
+2020,T10203,Recommender Systems and Techniques,Machine Learning,4975,108,0.04081,0.03779
+2020,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,4932,109,0.04046,0.03814
+2020,T10181,Natural Language Processing Techniques,NLP and Language Models,4797,117,0.03935,0.04094
+2020,T10331,Video Surveillance and Tracking Methods,Computer Vision,3932,77,0.03225,0.02694
+2020,T10462,Reinforcement Learning in Robotics,Robotics,3875,100,0.03179,0.03499
+2020,T10201,Speech Recognition and Synthesis,NLP and Language Models,3500,91,0.02871,0.03184
+2020,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,3114,69,0.02554,0.02414
+2020,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2898,59,0.02377,0.02064
+2020,T10191,Robotics and Sensor-Based Localization,Robotics,2804,67,0.023,0.02344
+2020,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,2783,56,0.02283,0.01959
+2020,T10215,Semantic Web and Ontologies,Agents and Knowledge,2735,65,0.02244,0.02274
+2020,T10320,Neural Networks and Applications,Machine Learning,2671,62,0.02191,0.02169
+2020,T11448,Face recognition and analysis,Computer Vision,2600,61,0.02133,0.02134
+2020,T10586,Robotic Path Planning Algorithms,Robotics,2592,50,0.02126,0.01749
+2020,T10637,Advanced Clustering Algorithms Research,Machine Learning,2529,62,0.02075,0.02169
+2020,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,2510,58,0.02059,0.02029
+2020,T10601,Handwritten Text Recognition Techniques,Computer Vision,2504,60,0.02054,0.02099
+2020,T11689,Adversarial Robustness in Machine Learning,Machine Learning,2473,59,0.02029,0.02064
+2020,T10709,Social Robot Interaction and HRI,Robotics,2339,54,0.01919,0.01889
+2020,T10812,Human Pose and Action Recognition,Computer Vision,2218,54,0.01819,0.01889
+2020,T10653,Robot Manipulation and Learning,Robotics,2153,64,0.01766,0.02239
+2020,T13373,Data Mining and Machine Learning Applications,Machine Learning,2054,50,0.01685,0.01749
+2020,T10531,Advanced Vision and Imaging,Computer Vision,2019,46,0.01656,0.0161
+2020,T11273,Advanced Graph Neural Networks,Machine Learning,1940,40,0.01591,0.014
+2020,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,1777,40,0.01458,0.014
+2020,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1671,49,0.01371,0.01714
+2020,T12031,Speech and dialogue systems,NLP and Language Models,1642,38,0.01347,0.0133
+2020,T10824,Image Retrieval and Classification Techniques,Computer Vision,1599,39,0.01312,0.01365
+2020,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1593,36,0.01307,0.0126
+2020,T11550,Text and Document Classification Technologies,NLP and Language Models,1536,34,0.0126,0.0119
+2020,T11714,Multimodal Machine Learning Applications,NLP and Language Models,1534,34,0.01258,0.0119
+2020,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1520,39,0.01247,0.01365
+2020,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1490,29,0.01222,0.01015
+2020,T10057,Face and Expression Recognition,Computer Vision,1410,44,0.01157,0.0154
+2020,T10879,Robotic Locomotion and Control,Robotics,1310,37,0.01075,0.01295
+2020,T11615,Control and Dynamics of Mobile Robots,Robotics,1215,31,0.00997,0.01085
+2020,T11652,Imbalanced Data Classification Techniques,Machine Learning,1209,23,0.00992,0.00805
+2020,T12535,Machine Learning and Data Classification,Machine Learning,1208,33,0.00991,0.01155
+2020,T13904,Artificial Intelligence Applications,Machine Learning,1193,27,0.00979,0.00945
+2020,T11574,Artificial Intelligence in Games,Agents and Knowledge,1038,27,0.00851,0.00945
+2020,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1019,22,0.00836,0.0077
+2020,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,995,27,0.00816,0.00945
+2020,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,972,21,0.00797,0.00735
+2020,T12072,Machine Learning and Algorithms,Machine Learning,883,18,0.00724,0.0063
+2020,T13083,Advanced Text Analysis Techniques,NLP and Language Models,873,15,0.00716,0.00525
+2020,T13382,Robotics and Automated Systems,Robotics,873,20,0.00716,0.007
+2020,T11605,Visual Attention and Saliency Detection,Computer Vision,787,19,0.00646,0.00665
+2020,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,775,22,0.00636,0.0077
+2020,T11901,Bayesian Methods and Mixture Models,Machine Learning,668,16,0.00548,0.0056
+2020,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,664,14,0.00545,0.0049
+2020,T12611,Neural Networks and Reservoir Computing,Machine Learning,617,11,0.00506,0.00385
+2020,T12380,Authorship Attribution and Profiling,NLP and Language Models,531,8,0.00436,0.0028
+2020,T11439,Video Analysis and Summarization,Computer Vision,520,17,0.00427,0.00595
+2020,T12676,Machine Learning and ELM,Machine Learning,498,9,0.00409,0.00315
+2020,T12784,Modular Robots and Swarm Intelligence,Robotics,459,11,0.00377,0.00385
+2020,T12549,Image and Object Detection Techniques,Computer Vision,455,11,0.00373,0.00385
+2020,T12761,Data Stream Mining Techniques,Machine Learning,416,12,0.00341,0.0042
+2020,T13629,Text Readability and Simplification,NLP and Language Models,217,6,0.00178,0.0021
+2021,T10036,Advanced Neural Network Applications,Computer Vision,12933,264,0.09387,0.09237
+2021,T10028,Topic Modeling,NLP and Language Models,6811,154,0.04943,0.05388
+2021,T10203,Recommender Systems and Techniques,Machine Learning,5521,111,0.04007,0.03884
+2021,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,5411,107,0.03927,0.03744
+2021,T10462,Reinforcement Learning in Robotics,Robotics,4754,101,0.0345,0.03534
+2021,T10181,Natural Language Processing Techniques,NLP and Language Models,4460,84,0.03237,0.02939
+2021,T10331,Video Surveillance and Tracking Methods,Computer Vision,4300,94,0.03121,0.03289
+2021,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,4002,73,0.02905,0.02554
+2021,T10201,Speech Recognition and Synthesis,NLP and Language Models,3934,75,0.02855,0.02624
+2021,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,3598,72,0.02611,0.02519
+2021,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,3218,58,0.02336,0.02029
+2021,T11448,Face recognition and analysis,Computer Vision,3139,59,0.02278,0.02064
+2021,T11689,Adversarial Robustness in Machine Learning,Machine Learning,3132,75,0.02273,0.02624
+2021,T10586,Robotic Path Planning Algorithms,Robotics,3112,69,0.02259,0.02414
+2021,T10191,Robotics and Sensor-Based Localization,Robotics,3090,65,0.02243,0.02274
+2021,T10812,Human Pose and Action Recognition,Computer Vision,2903,54,0.02107,0.01889
+2021,T10601,Handwritten Text Recognition Techniques,Computer Vision,2895,77,0.02101,0.02694
+2021,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2815,56,0.02043,0.01959
+2021,T10320,Neural Networks and Applications,Machine Learning,2791,71,0.02026,0.02484
+2021,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,2630,56,0.01909,0.01959
+2021,T11273,Advanced Graph Neural Networks,Machine Learning,2579,51,0.01872,0.01784
+2021,T10653,Robot Manipulation and Learning,Robotics,2517,59,0.01827,0.02064
+2021,T10637,Advanced Clustering Algorithms Research,Machine Learning,2463,65,0.01788,0.02274
+2021,T10215,Semantic Web and Ontologies,Agents and Knowledge,2456,41,0.01783,0.01435
+2021,T10709,Social Robot Interaction and HRI,Robotics,2321,62,0.01685,0.02169
+2021,T10531,Advanced Vision and Imaging,Computer Vision,2268,40,0.01646,0.014
+2021,T13373,Data Mining and Machine Learning Applications,Machine Learning,2189,40,0.01589,0.014
+2021,T11714,Multimodal Machine Learning Applications,NLP and Language Models,2100,36,0.01524,0.0126
+2021,T12031,Speech and dialogue systems,NLP and Language Models,1818,43,0.0132,0.01505
+2021,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1747,48,0.01268,0.01679
+2021,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1740,35,0.01263,0.01225
+2021,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1645,26,0.01194,0.0091
+2021,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1580,38,0.01147,0.0133
+2021,T11550,Text and Document Classification Technologies,NLP and Language Models,1481,34,0.01075,0.0119
+2021,T10824,Image Retrieval and Classification Techniques,Computer Vision,1439,19,0.01044,0.00665
+2021,T11652,Imbalanced Data Classification Techniques,Machine Learning,1431,20,0.01039,0.007
+2021,T12535,Machine Learning and Data Classification,Machine Learning,1409,27,0.01023,0.00945
+2021,T10879,Robotic Locomotion and Control,Robotics,1396,25,0.01013,0.00875
+2021,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1362,28,0.00989,0.0098
+2021,T11615,Control and Dynamics of Mobile Robots,Robotics,1300,32,0.00944,0.0112
+2021,T13904,Artificial Intelligence Applications,Machine Learning,1259,32,0.00914,0.0112
+2021,T10057,Face and Expression Recognition,Computer Vision,1251,21,0.00908,0.00735
+2021,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1026,14,0.00745,0.0049
+2021,T13382,Robotics and Automated Systems,Robotics,962,16,0.00698,0.0056
+2021,T12072,Machine Learning and Algorithms,Machine Learning,943,28,0.00684,0.0098
+2021,T11574,Artificial Intelligence in Games,Agents and Knowledge,901,26,0.00654,0.0091
+2021,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,897,20,0.00651,0.007
+2021,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,878,17,0.00637,0.00595
+2021,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,853,16,0.00619,0.0056
+2021,T13083,Advanced Text Analysis Techniques,NLP and Language Models,831,16,0.00603,0.0056
+2021,T12611,Neural Networks and Reservoir Computing,Machine Learning,819,20,0.00594,0.007
+2021,T11605,Visual Attention and Saliency Detection,Computer Vision,812,22,0.00589,0.0077
+2021,T11901,Bayesian Methods and Mixture Models,Machine Learning,712,9,0.00517,0.00315
+2021,T11439,Video Analysis and Summarization,Computer Vision,507,12,0.00368,0.0042
+2021,T12380,Authorship Attribution and Profiling,NLP and Language Models,474,13,0.00344,0.00455
+2021,T12761,Data Stream Mining Techniques,Machine Learning,434,9,0.00315,0.00315
+2021,T12549,Image and Object Detection Techniques,Computer Vision,431,3,0.00313,0.00105
+2021,T12676,Machine Learning and ELM,Machine Learning,424,9,0.00308,0.00315
+2021,T12784,Modular Robots and Swarm Intelligence,Robotics,375,8,0.00272,0.0028
+2021,T13629,Text Readability and Simplification,NLP and Language Models,299,3,0.00217,0.00105
+2022,T10036,Advanced Neural Network Applications,Computer Vision,15029,304,0.10525,0.10637
+2022,T10028,Topic Modeling,NLP and Language Models,7033,143,0.04925,0.05003
+2022,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,5974,126,0.04184,0.04409
+2022,T10203,Recommender Systems and Techniques,Machine Learning,5925,129,0.04149,0.04514
+2022,T10462,Reinforcement Learning in Robotics,Robotics,4874,88,0.03413,0.03079
+2022,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,4535,96,0.03176,0.03359
+2022,T10331,Video Surveillance and Tracking Methods,Computer Vision,4297,83,0.03009,0.02904
+2022,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,4153,70,0.02908,0.02449
+2022,T10201,Speech Recognition and Synthesis,NLP and Language Models,4049,90,0.02836,0.03149
+2022,T10181,Natural Language Processing Techniques,NLP and Language Models,4043,82,0.02831,0.02869
+2022,T11689,Adversarial Robustness in Machine Learning,Machine Learning,3494,82,0.02447,0.02869
+2022,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,3391,82,0.02375,0.02869
+2022,T10191,Robotics and Sensor-Based Localization,Robotics,3361,56,0.02354,0.01959
+2022,T10586,Robotic Path Planning Algorithms,Robotics,3239,60,0.02268,0.02099
+2022,T10812,Human Pose and Action Recognition,Computer Vision,3197,72,0.02239,0.02519
+2022,T11448,Face recognition and analysis,Computer Vision,3137,65,0.02197,0.02274
+2022,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,2933,56,0.02054,0.01959
+2022,T11273,Advanced Graph Neural Networks,Machine Learning,2912,55,0.02039,0.01924
+2022,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2832,49,0.01983,0.01714
+2022,T10653,Robot Manipulation and Learning,Robotics,2731,58,0.01913,0.02029
+2022,T13373,Data Mining and Machine Learning Applications,Machine Learning,2676,56,0.01874,0.01959
+2022,T10601,Handwritten Text Recognition Techniques,Computer Vision,2672,48,0.01871,0.01679
+2022,T11714,Multimodal Machine Learning Applications,NLP and Language Models,2616,56,0.01832,0.01959
+2022,T10709,Social Robot Interaction and HRI,Robotics,2513,43,0.0176,0.01505
+2022,T10320,Neural Networks and Applications,Machine Learning,2471,51,0.01731,0.01784
+2022,T10637,Advanced Clustering Algorithms Research,Machine Learning,2348,45,0.01644,0.01575
+2022,T10215,Semantic Web and Ontologies,Agents and Knowledge,2182,40,0.01528,0.014
+2022,T10531,Advanced Vision and Imaging,Computer Vision,2165,39,0.01516,0.01365
+2022,T11512,Anomaly Detection Techniques and Applications,Machine Learning,2018,39,0.01413,0.01365
+2022,T12031,Speech and dialogue systems,NLP and Language Models,1707,35,0.01195,0.01225
+2022,T11652,Imbalanced Data Classification Techniques,Machine Learning,1552,24,0.01087,0.0084
+2022,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1539,29,0.01078,0.01015
+2022,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1499,20,0.0105,0.007
+2022,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1459,34,0.01022,0.0119
+2022,T11550,Text and Document Classification Technologies,NLP and Language Models,1456,30,0.0102,0.0105
+2022,T10879,Robotic Locomotion and Control,Robotics,1387,25,0.00971,0.00875
+2022,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1377,23,0.00964,0.00805
+2022,T13904,Artificial Intelligence Applications,Machine Learning,1347,29,0.00943,0.01015
+2022,T12535,Machine Learning and Data Classification,Machine Learning,1335,37,0.00935,0.01295
+2022,T10824,Image Retrieval and Classification Techniques,Computer Vision,1234,31,0.00864,0.01085
+2022,T11615,Control and Dynamics of Mobile Robots,Robotics,1210,23,0.00847,0.00805
+2022,T10057,Face and Expression Recognition,Computer Vision,1159,32,0.00812,0.0112
+2022,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1001,20,0.00701,0.007
+2022,T13382,Robotics and Automated Systems,Robotics,934,14,0.00654,0.0049
+2022,T12611,Neural Networks and Reservoir Computing,Machine Learning,914,19,0.0064,0.00665
+2022,T12072,Machine Learning and Algorithms,Machine Learning,893,17,0.00625,0.00595
+2022,T11574,Artificial Intelligence in Games,Agents and Knowledge,884,13,0.00619,0.00455
+2022,T11605,Visual Attention and Saliency Detection,Computer Vision,851,17,0.00596,0.00595
+2022,T13083,Advanced Text Analysis Techniques,NLP and Language Models,801,20,0.00561,0.007
+2022,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,742,11,0.0052,0.00385
+2022,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,722,9,0.00506,0.00315
+2022,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,601,11,0.00421,0.00385
+2022,T11901,Bayesian Methods and Mixture Models,Machine Learning,584,16,0.00409,0.0056
+2022,T11439,Video Analysis and Summarization,Computer Vision,460,12,0.00322,0.0042
+2022,T12380,Authorship Attribution and Profiling,NLP and Language Models,440,10,0.00308,0.0035
+2022,T12676,Machine Learning and ELM,Machine Learning,436,7,0.00305,0.00245
+2022,T12549,Image and Object Detection Techniques,Computer Vision,403,5,0.00282,0.00175
+2022,T12784,Modular Robots and Swarm Intelligence,Robotics,403,8,0.00282,0.0028
+2022,T12761,Data Stream Mining Techniques,Machine Learning,362,10,0.00254,0.0035
+2022,T13629,Text Readability and Simplification,NLP and Language Models,299,4,0.00209,0.0014
+2023,T10036,Advanced Neural Network Applications,Computer Vision,18930,299,0.11155,0.10462
+2023,T10028,Topic Modeling,NLP and Language Models,9607,152,0.05661,0.05318
+2023,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,7131,122,0.04202,0.04269
+2023,T10203,Recommender Systems and Techniques,Machine Learning,7010,102,0.04131,0.03569
+2023,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,5907,106,0.03481,0.03709
+2023,T10462,Reinforcement Learning in Robotics,Robotics,5727,101,0.03375,0.03534
+2023,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,5706,120,0.03362,0.04199
+2023,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,4950,89,0.02917,0.03114
+2023,T11689,Adversarial Robustness in Machine Learning,Machine Learning,4523,72,0.02665,0.02519
+2023,T10201,Speech Recognition and Synthesis,NLP and Language Models,4461,83,0.02629,0.02904
+2023,T10181,Natural Language Processing Techniques,NLP and Language Models,4442,68,0.02618,0.02379
+2023,T10331,Video Surveillance and Tracking Methods,Computer Vision,4387,64,0.02585,0.02239
+2023,T11714,Multimodal Machine Learning Applications,NLP and Language Models,3942,63,0.02323,0.02204
+2023,T10191,Robotics and Sensor-Based Localization,Robotics,3905,61,0.02301,0.02134
+2023,T10812,Human Pose and Action Recognition,Computer Vision,3872,73,0.02282,0.02554
+2023,T10586,Robotic Path Planning Algorithms,Robotics,3838,66,0.02262,0.02309
+2023,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,3759,61,0.02215,0.02134
+2023,T11273,Advanced Graph Neural Networks,Machine Learning,3693,57,0.02176,0.01994
+2023,T13373,Data Mining and Machine Learning Applications,Machine Learning,3317,64,0.01955,0.02239
+2023,T11448,Face recognition and analysis,Computer Vision,3276,47,0.0193,0.01645
+2023,T10601,Handwritten Text Recognition Techniques,Computer Vision,3171,54,0.01869,0.01889
+2023,T10653,Robot Manipulation and Learning,Robotics,3154,56,0.01859,0.01959
+2023,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2950,46,0.01738,0.0161
+2023,T10709,Social Robot Interaction and HRI,Robotics,2712,50,0.01598,0.01749
+2023,T13904,Artificial Intelligence Applications,Machine Learning,2595,50,0.01529,0.01749
+2023,T10320,Neural Networks and Applications,Machine Learning,2542,41,0.01498,0.01435
+2023,T11512,Anomaly Detection Techniques and Applications,Machine Learning,2408,41,0.01419,0.01435
+2023,T10637,Advanced Clustering Algorithms Research,Machine Learning,2388,45,0.01407,0.01575
+2023,T10531,Advanced Vision and Imaging,Computer Vision,2348,34,0.01384,0.0119
+2023,T10215,Semantic Web and Ontologies,Agents and Knowledge,2052,46,0.01209,0.0161
+2023,T12031,Speech and dialogue systems,NLP and Language Models,2046,35,0.01206,0.01225
+2023,T11652,Imbalanced Data Classification Techniques,Machine Learning,1865,37,0.01099,0.01295
+2023,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1844,33,0.01087,0.01155
+2023,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1634,22,0.00963,0.0077
+2023,T12535,Machine Learning and Data Classification,Machine Learning,1573,31,0.00927,0.01085
+2023,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1531,32,0.00902,0.0112
+2023,T10879,Robotic Locomotion and Control,Robotics,1521,26,0.00896,0.0091
+2023,T11550,Text and Document Classification Technologies,NLP and Language Models,1510,25,0.0089,0.00875
+2023,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1482,21,0.00873,0.00735
+2023,T11615,Control and Dynamics of Mobile Robots,Robotics,1361,30,0.00802,0.0105
+2023,T12611,Neural Networks and Reservoir Computing,Machine Learning,1133,16,0.00668,0.0056
+2023,T10824,Image Retrieval and Classification Techniques,Computer Vision,1114,14,0.00656,0.0049
+2023,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1005,19,0.00592,0.00665
+2023,T13382,Robotics and Automated Systems,Robotics,997,12,0.00588,0.0042
+2023,T10057,Face and Expression Recognition,Computer Vision,960,10,0.00566,0.0035
+2023,T11574,Artificial Intelligence in Games,Agents and Knowledge,958,16,0.00565,0.0056
+2023,T12072,Machine Learning and Algorithms,Machine Learning,911,10,0.00537,0.0035
+2023,T11605,Visual Attention and Saliency Detection,Computer Vision,831,18,0.0049,0.0063
+2023,T13083,Advanced Text Analysis Techniques,NLP and Language Models,825,16,0.00486,0.0056
+2023,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,793,9,0.00467,0.00315
+2023,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,781,20,0.0046,0.007
+2023,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,707,14,0.00417,0.0049
+2023,T11901,Bayesian Methods and Mixture Models,Machine Learning,558,10,0.00329,0.0035
+2023,T11439,Video Analysis and Summarization,Computer Vision,531,7,0.00313,0.00245
+2023,T12380,Authorship Attribution and Profiling,NLP and Language Models,530,8,0.00312,0.0028
+2023,T12761,Data Stream Mining Techniques,Machine Learning,434,8,0.00256,0.0028
+2023,T12784,Modular Robots and Swarm Intelligence,Robotics,434,4,0.00256,0.0014
+2023,T12549,Image and Object Detection Techniques,Computer Vision,419,8,0.00247,0.0028
+2023,T12676,Machine Learning and ELM,Machine Learning,392,9,0.00231,0.00315
+2023,T13629,Text Readability and Simplification,NLP and Language Models,315,5,0.00186,0.00175
+2024,T10036,Advanced Neural Network Applications,Computer Vision,23879,329,0.11565,0.11512
+2024,T10028,Topic Modeling,NLP and Language Models,15067,215,0.07297,0.07523
+2024,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,8795,127,0.04259,0.04444
+2024,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,8485,112,0.04109,0.03919
+2024,T10203,Recommender Systems and Techniques,Machine Learning,7854,111,0.03804,0.03884
+2024,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,7154,100,0.03465,0.03499
+2024,T10462,Reinforcement Learning in Robotics,Robotics,6842,92,0.03314,0.03219
+2024,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,6518,94,0.03157,0.03289
+2024,T11714,Multimodal Machine Learning Applications,NLP and Language Models,6323,80,0.03062,0.02799
+2024,T11689,Adversarial Robustness in Machine Learning,Machine Learning,6208,71,0.03007,0.02484
+2024,T10181,Natural Language Processing Techniques,NLP and Language Models,5325,68,0.02579,0.02379
+2024,T10201,Speech Recognition and Synthesis,NLP and Language Models,5190,83,0.02514,0.02904
+2024,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,5015,59,0.02429,0.02064
+2024,T13904,Artificial Intelligence Applications,Machine Learning,4617,72,0.02236,0.02519
+2024,T10191,Robotics and Sensor-Based Localization,Robotics,4597,69,0.02226,0.02414
+2024,T10812,Human Pose and Action Recognition,Computer Vision,4573,57,0.02215,0.01994
+2024,T10331,Video Surveillance and Tracking Methods,Computer Vision,4572,56,0.02214,0.01959
+2024,T10586,Robotic Path Planning Algorithms,Robotics,4571,70,0.02214,0.02449
+2024,T11273,Advanced Graph Neural Networks,Machine Learning,4352,54,0.02108,0.01889
+2024,T10653,Robot Manipulation and Learning,Robotics,3872,48,0.01875,0.01679
+2024,T13373,Data Mining and Machine Learning Applications,Machine Learning,3566,53,0.01727,0.01854
+2024,T10444,Context-Aware Activity Recognition Systems,Computer Vision,3298,52,0.01597,0.01819
+2024,T10601,Handwritten Text Recognition Techniques,Computer Vision,3297,49,0.01597,0.01714
+2024,T10709,Social Robot Interaction and HRI,Robotics,3114,42,0.01508,0.0147
+2024,T11448,Face recognition and analysis,Computer Vision,3024,45,0.01465,0.01575
+2024,T11512,Anomaly Detection Techniques and Applications,Machine Learning,3008,42,0.01457,0.0147
+2024,T11652,Imbalanced Data Classification Techniques,Machine Learning,2652,38,0.01284,0.0133
+2024,T10320,Neural Networks and Applications,Machine Learning,2605,36,0.01262,0.0126
+2024,T10637,Advanced Clustering Algorithms Research,Machine Learning,2525,28,0.01223,0.0098
+2024,T10531,Advanced Vision and Imaging,Computer Vision,2458,35,0.0119,0.01225
+2024,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,2251,35,0.0109,0.01225
+2024,T12031,Speech and dialogue systems,NLP and Language Models,2190,24,0.01061,0.0084
+2024,T10215,Semantic Web and Ontologies,Agents and Knowledge,1965,21,0.00952,0.00735
+2024,T10879,Robotic Locomotion and Control,Robotics,1668,31,0.00808,0.01085
+2024,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1668,28,0.00808,0.0098
+2024,T12535,Machine Learning and Data Classification,Machine Learning,1654,25,0.00801,0.00875
+2024,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1648,23,0.00798,0.00805
+2024,T11615,Control and Dynamics of Mobile Robots,Robotics,1500,22,0.00726,0.0077
+2024,T11550,Text and Document Classification Technologies,NLP and Language Models,1497,18,0.00725,0.0063
+2024,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1496,20,0.00725,0.007
+2024,T12611,Neural Networks and Reservoir Computing,Machine Learning,1286,21,0.00623,0.00735
+2024,T11574,Artificial Intelligence in Games,Agents and Knowledge,1203,28,0.00583,0.0098
+2024,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1098,10,0.00532,0.0035
+2024,T13382,Robotics and Automated Systems,Robotics,1042,14,0.00505,0.0049
+2024,T10824,Image Retrieval and Classification Techniques,Computer Vision,939,15,0.00455,0.00525
+2024,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,923,15,0.00447,0.00525
+2024,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,917,10,0.00444,0.0035
+2024,T11605,Visual Attention and Saliency Detection,Computer Vision,917,15,0.00444,0.00525
+2024,T12072,Machine Learning and Algorithms,Machine Learning,890,14,0.00431,0.0049
+2024,T10057,Face and Expression Recognition,Computer Vision,831,10,0.00402,0.0035
+2024,T13083,Advanced Text Analysis Techniques,NLP and Language Models,794,13,0.00385,0.00455
+2024,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,790,11,0.00383,0.00385
+2024,T12380,Authorship Attribution and Profiling,NLP and Language Models,741,10,0.00359,0.0035
+2024,T11901,Bayesian Methods and Mixture Models,Machine Learning,602,9,0.00292,0.00315
+2024,T11439,Video Analysis and Summarization,Computer Vision,510,7,0.00247,0.00245
+2024,T12761,Data Stream Mining Techniques,Machine Learning,474,5,0.0023,0.00175
+2024,T12784,Modular Robots and Swarm Intelligence,Robotics,465,4,0.00225,0.0014
+2024,T12549,Image and Object Detection Techniques,Computer Vision,409,6,0.00198,0.0021
+2024,T13629,Text Readability and Simplification,NLP and Language Models,387,5,0.00187,0.00175
+2024,T12676,Machine Learning and ELM,Machine Learning,369,2,0.00179,0.0007
+2025,T10036,Advanced Neural Network Applications,Computer Vision,28342,292,0.10927,0.10217
+2025,T10028,Topic Modeling,NLP and Language Models,20674,239,0.07971,0.08362
+2025,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,16318,199,0.06291,0.06963
+2025,T11714,Multimodal Machine Learning Applications,NLP and Language Models,10809,120,0.04167,0.04199
+2025,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,9937,123,0.03831,0.04304
+2025,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,9892,108,0.03814,0.03779
+2025,T10203,Recommender Systems and Techniques,Machine Learning,9649,115,0.0372,0.04024
+2025,T10462,Reinforcement Learning in Robotics,Robotics,8926,93,0.03441,0.03254
+2025,T11689,Adversarial Robustness in Machine Learning,Machine Learning,8601,77,0.03316,0.02694
+2025,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,7336,74,0.02828,0.02589
+2025,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,7163,93,0.02762,0.03254
+2025,T13904,Artificial Intelligence Applications,Machine Learning,6936,93,0.02674,0.03254
+2025,T10181,Natural Language Processing Techniques,NLP and Language Models,6228,70,0.02401,0.02449
+2025,T10586,Robotic Path Planning Algorithms,Robotics,5686,75,0.02192,0.02624
+2025,T10201,Speech Recognition and Synthesis,NLP and Language Models,5593,64,0.02156,0.02239
+2025,T10653,Robot Manipulation and Learning,Robotics,5255,72,0.02026,0.02519
+2025,T10191,Robotics and Sensor-Based Localization,Robotics,5024,49,0.01937,0.01714
+2025,T11273,Advanced Graph Neural Networks,Machine Learning,4941,57,0.01905,0.01994
+2025,T10331,Video Surveillance and Tracking Methods,Computer Vision,4910,40,0.01893,0.014
+2025,T10812,Human Pose and Action Recognition,Computer Vision,4770,42,0.01839,0.0147
+2025,T10709,Social Robot Interaction and HRI,Robotics,4048,38,0.01561,0.0133
+2025,T11512,Anomaly Detection Techniques and Applications,Machine Learning,3883,44,0.01497,0.0154
+2025,T11652,Imbalanced Data Classification Techniques,Machine Learning,3735,31,0.0144,0.01085
+2025,T10444,Context-Aware Activity Recognition Systems,Computer Vision,3670,44,0.01415,0.0154
+2025,T10601,Handwritten Text Recognition Techniques,Computer Vision,3649,43,0.01407,0.01505
+2025,T13373,Data Mining and Machine Learning Applications,Machine Learning,3523,42,0.01358,0.0147
+2025,T11448,Face recognition and analysis,Computer Vision,3136,25,0.01209,0.00875
+2025,T10320,Neural Networks and Applications,Machine Learning,2914,21,0.01123,0.00735
+2025,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,2786,26,0.01074,0.0091
+2025,T10531,Advanced Vision and Imaging,Computer Vision,2761,36,0.01065,0.0126
+2025,T10637,Advanced Clustering Algorithms Research,Machine Learning,2698,21,0.0104,0.00735
+2025,T12031,Speech and dialogue systems,NLP and Language Models,2642,28,0.01019,0.0098
+2025,T10215,Semantic Web and Ontologies,Agents and Knowledge,2209,22,0.00852,0.0077
+2025,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,2067,21,0.00797,0.00735
+2025,T12535,Machine Learning and Data Classification,Machine Learning,1904,19,0.00734,0.00665
+2025,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1857,19,0.00716,0.00665
+2025,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1835,21,0.00707,0.00735
+2025,T10879,Robotic Locomotion and Control,Robotics,1814,15,0.00699,0.00525
+2025,T12611,Neural Networks and Reservoir Computing,Machine Learning,1602,23,0.00618,0.00805
+2025,T11615,Control and Dynamics of Mobile Robots,Robotics,1587,22,0.00612,0.0077
+2025,T11550,Text and Document Classification Technologies,NLP and Language Models,1503,18,0.00579,0.0063
+2025,T11574,Artificial Intelligence in Games,Agents and Knowledge,1483,11,0.00572,0.00385
+2025,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,1443,11,0.00556,0.00385
+2025,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,1417,20,0.00546,0.007
+2025,T13382,Robotics and Automated Systems,Robotics,1240,11,0.00478,0.00385
+2025,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1236,13,0.00477,0.00455
+2025,T10824,Image Retrieval and Classification Techniques,Computer Vision,1012,15,0.0039,0.00525
+2025,T12380,Authorship Attribution and Profiling,NLP and Language Models,966,16,0.00372,0.0056
+2025,T11605,Visual Attention and Saliency Detection,Computer Vision,960,15,0.0037,0.00525
+2025,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,925,9,0.00357,0.00315
+2025,T12072,Machine Learning and Algorithms,Machine Learning,826,6,0.00318,0.0021
+2025,T10057,Face and Expression Recognition,Computer Vision,775,11,0.00299,0.00385
+2025,T11901,Bayesian Methods and Mixture Models,Machine Learning,688,5,0.00265,0.00175
+2025,T13083,Advanced Text Analysis Techniques,NLP and Language Models,653,7,0.00252,0.00245
+2025,T12761,Data Stream Mining Techniques,Machine Learning,622,10,0.0024,0.0035
+2025,T11439,Video Analysis and Summarization,Computer Vision,584,5,0.00225,0.00175
+2025,T12784,Modular Robots and Swarm Intelligence,Robotics,544,3,0.0021,0.00105
+2025,T13629,Text Readability and Simplification,NLP and Language Models,459,8,0.00177,0.0028
+2025,T12549,Image and Object Detection Techniques,Computer Vision,377,3,0.00145,0.00105
+2025,T12676,Machine Learning and ELM,Machine Learning,346,5,0.00133,0.00175

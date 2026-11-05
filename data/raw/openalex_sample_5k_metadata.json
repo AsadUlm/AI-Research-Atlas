@@ -1,0 +1,343 @@
+{
+  "dataset": "expansion_5k",
+  "collection_timestamp_utc": "2026-11-05T15:58:29.457833+00:00",
+  "api_base": "https://api.openalex.org",
+  "endpoint": "/works",
+  "selected_fields": [
+    "id",
+    "doi",
+    "title",
+    "publication_year",
+    "publication_date",
+    "type",
+    "language",
+    "abstract_inverted_index",
+    "keywords",
+    "topics",
+    "primary_topic",
+    "referenced_works",
+    "referenced_works_count",
+    "cited_by_count"
+  ],
+  "sampling": {
+    "method": "Nested stages. Each stage draws OpenAlex seeded samples per year, drops papers already held, and tops up with the next seed.",
+    "stage_seed": 5331,
+    "seed_rule": "base seed + draw number",
+    "target_per_year": 715,
+    "paging": "basic paging, per_page=100",
+    "pilot_seed": 331
+  },
+  "query_template": {
+    "url": "https://api.openalex.org/works",
+    "params": {
+      "filter": "see per_year[].filter",
+      "sample": "see draws[].sample_size_requested",
+      "seed": "see draws[].seed",
+      "per_page": 100,
+      "page": "1, 2, ... until the sample is exhausted",
+      "select": "id,doi,title,publication_year,publication_date,type,language,abstract_inverted_index,keywords,topics,primary_topic,referenced_works,referenced_works_count,cited_by_count"
+    }
+  },
+  "definition": {
+    "matched_on": "primary_topic.id",
+    "fingerprint": "648056f12af600814570b6d282aa118645b8c685386f93bfacad12ce9c53d9af",
+    "included_topic_ids": [
+      "T10320",
+      "T12535",
+      "T12072",
+      "T12676",
+      "T11307",
+      "T11689",
+      "T12026",
+      "T11273",
+      "T11652",
+      "T11612",
+      "T12611",
+      "T10637",
+      "T11512",
+      "T12761",
+      "T11303",
+      "T11901",
+      "T12814",
+      "T13904",
+      "T13373",
+      "T10203",
+      "T10181",
+      "T10028",
+      "T10664",
+      "T11550",
+      "T13083",
+      "T12262",
+      "T12380",
+      "T13629",
+      "T10201",
+      "T12031",
+      "T11714",
+      "T10036",
+      "T10331",
+      "T10531",
+      "T10824",
+      "T10627",
+      "T10775",
+      "T11448",
+      "T10057",
+      "T10812",
+      "T10444",
+      "T12549",
+      "T11605",
+      "T10601",
+      "T11439",
+      "T10462",
+      "T10586",
+      "T10653",
+      "T10191",
+      "T10709",
+      "T13382",
+      "T11615",
+      "T10879",
+      "T12784",
+      "T10456",
+      "T10906",
+      "T11574",
+      "T11010",
+      "T10215",
+      "T10883"
+    ],
+    "publication_types": [
+      "article",
+      "conference-paper",
+      "preprint",
+      "review",
+      "book-chapter"
+    ],
+    "language": "en",
+    "retracted_works": "excluded",
+    "abstract_required": false
+  },
+  "per_year": [
+    {
+      "year": 2019,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 113478,
+      "sampling_fraction": 0.006300780768078394,
+      "sampling_weight": 158.7104895104895,
+      "filter": "publication_year:2019,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2020,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 121904,
+      "sampling_fraction": 0.005865271032943956,
+      "sampling_weight": 170.4951048951049,
+      "filter": "publication_year:2020,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2021,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 137778,
+      "sampling_fraction": 0.005189507758858454,
+      "sampling_weight": 192.6965034965035,
+      "filter": "publication_year:2021,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2022,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 142791,
+      "sampling_fraction": 0.005007318388413836,
+      "sampling_weight": 199.7076923076923,
+      "filter": "publication_year:2022,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2023,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 169698,
+      "sampling_fraction": 0.004213367275984396,
+      "sampling_weight": 237.33986013986015,
+      "filter": "publication_year:2023,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2024,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 206480,
+      "sampling_fraction": 0.003462805114296784,
+      "sampling_weight": 288.7832167832168,
+      "filter": "publication_year:2024,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    },
+    {
+      "year": 2025,
+      "target": 715,
+      "collected": 715,
+      "held_before_stage": 100,
+      "added_by_stage": 615,
+      "population_matching_filter": 259369,
+      "sampling_fraction": 0.0027566902752449215,
+      "sampling_weight": 362.75384615384615,
+      "filter": "publication_year:2025,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,primary_topic.id:T10320|T12535|T12072|T12676|T11307|T11689|T12026|T11273|T11652|T11612|T12611|T10637|T11512|T12761|T11303|T11901|T12814|T13904|T13373|T10203|T10181|T10028|T10664|T11550|T13083|T12262|T12380|T13629|T10201|T12031|T11714|T10036|T10331|T10531|T10824|T10627|T10775|T11448|T10057|T10812|T10444|T12549|T11605|T10601|T11439|T10462|T10586|T10653|T10191|T10709|T13382|T11615|T10879|T12784|T10456|T10906|T11574|T11010|T10215|T10883"
+    }
+  ],
+  "draws": [
+    {
+      "year": 2019,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 614,
+      "already_held_or_dropped": 1
+    },
+    {
+      "year": 2019,
+      "draw": 1,
+      "seed": 5332,
+      "sample_size_requested": 1,
+      "records_returned": 1,
+      "new_papers_kept": 1,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2020,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 615,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2021,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 615,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2022,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 615,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2023,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 614,
+      "already_held_or_dropped": 1
+    },
+    {
+      "year": 2023,
+      "draw": 1,
+      "seed": 5332,
+      "sample_size_requested": 1,
+      "records_returned": 1,
+      "new_papers_kept": 1,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2024,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 615,
+      "already_held_or_dropped": 0
+    },
+    {
+      "year": 2025,
+      "draw": 0,
+      "seed": 5331,
+      "sample_size_requested": 615,
+      "records_returned": 615,
+      "new_papers_kept": 615,
+      "already_held_or_dropped": 0
+    }
+  ],
+  "records_added_by_stage": 4305,
+  "records_cumulative": 5005,
+  "raw_files": {
+    "openalex_pilot.jsonl": "24684effaf67815eab11e238d9ba14eed93bead51adb1625a2a220a4d7ff5eb4",
+    "openalex_expansion_5k.jsonl": "f41d0bd31965df2fc475dc6800d4cec769063b64cf979b930f8993b6d587b8c3"
+  },
+  "pilot_reproduction_check": [
+    {
+      "year": 2019,
+      "stored_ids": 100,
+      "ids_also_redrawn": 91,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2020,
+      "stored_ids": 100,
+      "ids_also_redrawn": 87,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2021,
+      "stored_ids": 100,
+      "ids_also_redrawn": 89,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2022,
+      "stored_ids": 100,
+      "ids_also_redrawn": 92,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2023,
+      "stored_ids": 100,
+      "ids_also_redrawn": 91,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2024,
+      "stored_ids": 100,
+      "ids_also_redrawn": 92,
+      "same_ids_same_order": false
+    },
+    {
+      "year": 2025,
+      "stored_ids": 100,
+      "ids_also_redrawn": 87,
+      "same_ids_same_order": false
+    }
+  ],
+  "api_usage": {
+    "network_requests": 95,
+    "cache_hits": 0,
+    "credits_spent": 65.0,
+    "credits_remaining_last_seen": 9097.0,
+    "credits_used_today_before": 838,
+    "credits_used_today_after": 903,
+    "credits_limit": 10000
+  },
+  "limitations": [
+    "Equal yearly quotas cannot show growth in AI research.",
+    "OpenAlex's index changes daily, so a seed cannot reproduce a sample exactly later on. The stored raw files are the reference.",
+    "cited_by_count and topic labels reflect the collection date."
+  ]
+}

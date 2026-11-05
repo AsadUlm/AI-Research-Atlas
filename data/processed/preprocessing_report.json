@@ -1,0 +1,29 @@
+{
+  "version": "atlas-v1.0-20k",
+  "raw_records": 20006,
+  "papers": 20006,
+  "papers_by_stage": {
+    "expansion_20k": 15001,
+    "expansion_5k": 4305,
+    "pilot": 700
+  },
+  "duplicate_records": 0,
+  "invalid_id_records": 0,
+  "record_issues": [],
+  "skipped_reference_ids": 0,
+  "paper_topic_rows": 190472,
+  "citation_edges": 471104,
+  "clustering_documents": 14990,
+  "abstract_status_counts": {
+    "ok": 14990,
+    "missing": 4603,
+    "placeholder": 137,
+    "non_latin": 120,
+    "too_short": 115,
+    "non_english": 41
+  },
+  "performance_seconds": {
+    "load_raw": 3.41,
+    "build_and_write": 12.25
+  }
+}

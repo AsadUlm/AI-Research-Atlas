@@ -1,0 +1,10 @@
+{
+  "retrieved_at_utc": "2026-11-05T15:53:54.847160+00:00",
+  "note": "OpenAlex counts on this date. They change as the index is updated.",
+  "api_usage": {
+    "network_requests": 73,
+    "cache_hits": 6,
+    "credits_spent": 239.0,
+    "credits_remaining_last_seen": 9162.0
+  }
+}

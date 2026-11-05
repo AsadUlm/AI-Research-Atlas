@@ -1,0 +1,87 @@
+{
+  "conformance": {
+    "papers_outside_topic_list": 0,
+    "papers_outside_years": 0,
+    "papers_with_other_type": 0,
+    "papers_with_other_language": 0,
+    "years_off_quota": {}
+  },
+  "text_repeats": {
+    "repeated_abstract_groups": 3,
+    "papers_in_repeated_abstract_groups": 6,
+    "papers_in_repeated_abstract_groups_pct": 0.03,
+    "repeated_title_groups": 21,
+    "papers_in_repeated_title_groups": 62,
+    "most_repeated_titles": {
+      "introduction": 12,
+      "artificial intelligence": 6,
+      "conclusion": 4,
+      "introduction to machine learning": 4,
+      "classification": 3,
+      "neural networks": 3,
+      "unsupervised learning": 2,
+      "neural information processing": 2
+    },
+    "repeated_abstract_examples": [
+      "packed with real world examples industry insights and practical activities this textbook i",
+      "silicon photonics based optical neural network onn is a promising hardware platform that c",
+      "we resolve the min max complexity of distributed stochastic convex optimization up to a lo"
+    ]
+  },
+  "gates": [
+    {
+      "gate": "schema valid",
+      "passed": true,
+      "value": 0,
+      "rule": "0 problems"
+    },
+    {
+      "gate": "unique paper IDs",
+      "passed": true,
+      "value": 0,
+      "rule": "0 duplicates"
+    },
+    {
+      "gate": "yearly quotas met",
+      "passed": true,
+      "value": 0,
+      "rule": "0 years off quota"
+    },
+    {
+      "gate": "definition respected",
+      "passed": true,
+      "value": 0,
+      "rule": "0 papers outside it"
+    },
+    {
+      "gate": "abstract gap to population",
+      "passed": true,
+      "value": 1.26,
+      "rule": "at most 3.0 points in every year"
+    },
+    {
+      "gate": "sample fits population",
+      "passed": true,
+      "value": 0.04247876061969016,
+      "rule": "topic and type p at least 0.001 in every year"
+    },
+    {
+      "gate": "references match population",
+      "passed": true,
+      "value": 2.82,
+      "rule": "within 3.5 standard errors in every year (added after the 5k review)"
+    },
+    {
+      "gate": "usable text",
+      "passed": true,
+      "value": 74.93,
+      "rule": "at least 70.0%"
+    },
+    {
+      "gate": "repeated abstracts",
+      "passed": true,
+      "value": 0.03,
+      "rule": "at most 0.5% of papers"
+    }
+  ]
+}

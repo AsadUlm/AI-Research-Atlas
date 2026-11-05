@@ -1,0 +1,19 @@
+{
+  "raw_file": "openalex_pilot.jsonl",
+  "raw_records": 700,
+  "papers": 700,
+  "duplicate_records": 0,
+  "invalid_id_records": 0,
+  "record_issues": [],
+  "skipped_reference_ids": 0,
+  "paper_topic_rows": 6613,
+  "citation_edges": 16863,
+  "clustering_documents": 525,
+  "abstract_status_counts": {
+    "ok": 525,
+    "missing": 161,
+    "placeholder": 7,
+    "non_latin": 4,
+    "too_short": 3
+  }
+}

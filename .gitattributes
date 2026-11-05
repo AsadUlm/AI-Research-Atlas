@@ -1,0 +1,11 @@
+# Data files are hashed and must stay byte-identical on every OS.
+# Without this, core.autocrlf=true (the Windows default) rewrites line endings
+# and breaks dataset_manifest.json checks and the frozen pilot.
+*.csv -text
+*.jsonl -text
+*.json -text
+*.png binary
+*.zip binary
+*.ipynb text eol=lf
+*.py text eol=lf
+*.md text eol=lf

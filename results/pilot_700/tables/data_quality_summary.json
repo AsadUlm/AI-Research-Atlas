@@ -1,0 +1,102 @@
+{
+  "schema_problems": [],
+  "scope": "Descriptive statistics of the pilot sample, not population estimates.",
+  "paper_count": 700,
+  "papers_per_year": {
+    "2019": 100,
+    "2020": 100,
+    "2021": 100,
+    "2022": 100,
+    "2023": 100,
+    "2024": 100,
+    "2025": 100
+  },
+  "duplicate_paper_ids": 0,
+  "repeated_normalized_titles": 1,
+  "missing_titles": 0,
+  "missing_abstracts": 161,
+  "missing_abstracts_pct": 23.0,
+  "abstract_status_counts": {
+    "ok": 525,
+    "missing": 161,
+    "placeholder": 7,
+    "non_latin": 4,
+    "too_short": 3
+  },
+  "missing_keywords": 0,
+  "missing_keywords_pct": 0.0,
+  "document_length_words": {
+    "basis": "combined_text of clustering-eligible documents",
+    "mean": 180.7,
+    "median": 177.0,
+    "min": 35,
+    "max": 631
+  },
+  "labels_per_paper": {
+    "keywords": {
+      "1": 5,
+      "2": 18,
+      "3": 40,
+      "4": 71,
+      "5": 121,
+      "6": 122,
+      "7": 121,
+      "8": 82,
+      "9": 56,
+      "10": 34,
+      "11": 10,
+      "12": 10,
+      "13": 4,
+      "14": 2,
+      "17": 2,
+      "18": 1,
+      "22": 1
+    },
+    "topics": {
+      "3": 700
+    }
+  },
+  "most_frequent_labels": {
+    "keywords": {
+      "convolutional neural networks": 27,
+      "large language models": 27,
+      "object detection": 24,
+      "sentiment analysis": 17,
+      "recommender systems": 16,
+      "image classification": 15,
+      "deep learning": 14,
+      "data augmentation": 14,
+      "attention mechanism": 13,
+      "self-supervised learning": 13
+    },
+    "topics": {
+      "Advanced Neural Network Applications": 142,
+      "Topic Modeling": 97,
+      "Domain Adaptation and Few-Shot Learning": 87,
+      "Natural Language Processing Techniques": 65,
+      "Reinforcement Learning in Robotics": 54,
+      "Ethics and Social Impacts of AI": 40,
+      "Recommender Systems and Techniques": 39,
+      "Sentiment Analysis and Opinion Mining": 39,
+      "Multimodal Machine Learning Applications": 36,
+      "Advanced Image and Video Retrieval Techniques": 31
+    },
+    "primary_topics": {
+      "Advanced Neural Network Applications": 71,
+      "Reinforcement Learning in Robotics": 39,
+      "Recommender Systems and Techniques": 36,
+      "Topic Modeling": 36,
+      "Ethics and Social Impacts of AI": 29,
+      "Sentiment Analysis and Opinion Mining": 28,
+      "Context-Aware Activity Recognition Systems": 22,
+      "Natural Language Processing Techniques": 21,
+      "Domain Adaptation and Few-Shot Learning": 20,
+      "Handwritten Text Recognition Techniques": 18
+    }
+  },
+  "total_citation_references": 16863,
+  "internal_citation_edges": 1,
+  "external_citation_references": 16862,
+  "isolated_papers": 698,
+  "clustering_eligible_documents": 525
+}

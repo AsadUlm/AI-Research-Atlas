@@ -1,0 +1,107 @@
+{
+  "schema_problems": [],
+  "scope": "Descriptive statistics of the collected sample, not population estimates.",
+  "paper_count": 5005,
+  "papers_per_year": {
+    "2019": 715,
+    "2020": 715,
+    "2021": 715,
+    "2022": 715,
+    "2023": 715,
+    "2024": 715,
+    "2025": 715
+  },
+  "duplicate_paper_ids": 0,
+  "repeated_normalized_titles": 7,
+  "missing_titles": 0,
+  "missing_abstracts": 1176,
+  "missing_abstracts_pct": 23.5,
+  "abstract_status_counts": {
+    "ok": 3725,
+    "missing": 1176,
+    "non_latin": 34,
+    "placeholder": 33,
+    "too_short": 28,
+    "non_english": 9
+  },
+  "missing_keywords": 8,
+  "missing_keywords_pct": 0.16,
+  "document_length_words": {
+    "basis": "combined_text of clustering-eligible documents",
+    "mean": 181.4,
+    "median": 177.0,
+    "min": 35,
+    "max": 631
+  },
+  "labels_per_paper": {
+    "keywords": {
+      "0": 8,
+      "1": 42,
+      "2": 117,
+      "3": 299,
+      "4": 552,
+      "5": 776,
+      "6": 842,
+      "7": 770,
+      "8": 645,
+      "9": 401,
+      "10": 252,
+      "11": 150,
+      "12": 69,
+      "13": 32,
+      "14": 23,
+      "15": 13,
+      "16": 4,
+      "17": 5,
+      "18": 3,
+      "21": 1,
+      "22": 1
+    },
+    "topics": {
+      "3": 5005
+    }
+  },
+  "most_frequent_labels": {
+    "keywords": {
+      "large language models": 174,
+      "convolutional neural networks": 168,
+      "sentiment analysis": 120,
+      "object detection": 120,
+      "attention mechanism": 105,
+      "image classification": 97,
+      "recommender systems": 96,
+      "artificial intelligence": 82,
+      "generative adversarial networks": 79,
+      "class imbalance": 75
+    },
+    "topics": {
+      "Advanced Neural Network Applications": 1009,
+      "Topic Modeling": 710,
+      "Domain Adaptation and Few-Shot Learning": 543,
+      "Natural Language Processing Techniques": 405,
+      "Reinforcement Learning in Robotics": 289,
+      "Sentiment Analysis and Opinion Mining": 284,
+      "Multimodal Machine Learning Applications": 253,
+      "Advanced Image and Video Retrieval Techniques": 253,
+      "Recommender Systems and Techniques": 252,
+      "Video Surveillance and Tracking Methods": 236
+    },
+    "primary_topics": {
+      "Advanced Neural Network Applications": 490,
+      "Topic Modeling": 289,
+      "Recommender Systems and Techniques": 216,
+      "Sentiment Analysis and Opinion Mining": 201,
+      "Ethics and Social Impacts of AI": 164,
+      "Reinforcement Learning in Robotics": 162,
+      "Domain Adaptation and Few-Shot Learning": 150,
+      "Speech Recognition and Synthesis": 141,
+      "Natural Language Processing Techniques": 140,
+      "Generative Adversarial Networks and Image Synthesis": 133
+    }
+  },
+  "total_citation_references": 117365,
+  "internal_citation_edges": 161,
+  "external_citation_references": 117204,
+  "isolated_papers": 4768,
+  "clustering_eligible_documents": 3725
+}

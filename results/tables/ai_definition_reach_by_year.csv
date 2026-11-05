@@ -1,0 +1,43 @@
+area,year,matching_works,works_in_definition,reach
+Machine Learning,2019,49898,9886,0.1981
+Machine Learning,2020,67353,12039,0.1787
+Machine Learning,2021,87436,14568,0.1666
+Machine Learning,2022,104167,15936,0.153
+Machine Learning,2023,133007,19275,0.1449
+Machine Learning,2024,176740,23195,0.1312
+Machine Learning,2025,236509,25818,0.1092
+Natural Language Processing,2019,5833,3454,0.5921
+Natural Language Processing,2020,6948,3880,0.5584
+Natural Language Processing,2021,9361,5262,0.5621
+Natural Language Processing,2022,10102,5313,0.5259
+Natural Language Processing,2023,14156,7321,0.5172
+Natural Language Processing,2024,20403,9865,0.4835
+Natural Language Processing,2025,27424,11439,0.4171
+Large Language Models,2019,20,11,0.55
+Large Language Models,2020,46,28,0.6087
+Large Language Models,2021,134,95,0.709
+Large Language Models,2022,583,383,0.6569
+Large Language Models,2023,8640,4781,0.5534
+Large Language Models,2024,32733,17611,0.538
+Large Language Models,2025,67630,31947,0.4724
+Computer Vision,2019,8437,4255,0.5043
+Computer Vision,2020,9693,4763,0.4914
+Computer Vision,2021,12291,6001,0.4882
+Computer Vision,2022,14073,6748,0.4795
+Computer Vision,2023,17772,8228,0.463
+Computer Vision,2024,21194,9480,0.4473
+Computer Vision,2025,24050,9691,0.403
+Robotics,2019,41215,12999,0.3154
+Robotics,2020,44213,13195,0.2984
+Robotics,2021,47518,14513,0.3054
+Robotics,2022,50204,15312,0.305
+Robotics,2023,56941,17590,0.3089
+Robotics,2024,67430,20501,0.304
+Robotics,2025,80642,24844,0.3081
+AI Agents,2019,698,301,0.4312
+AI Agents,2020,730,323,0.4425
+AI Agents,2021,865,388,0.4486
+AI Agents,2022,841,353,0.4197
+AI Agents,2023,1131,504,0.4456
+AI Agents,2024,1860,781,0.4199
+AI Agents,2025,5295,1864,0.352

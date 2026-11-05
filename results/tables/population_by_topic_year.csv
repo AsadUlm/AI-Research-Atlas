@@ -1,0 +1,421 @@
+year,topic_id,topic,area,population
+2019,T10036,Advanced Neural Network Applications,Computer Vision,8438
+2019,T10203,Recommender Systems and Techniques,Machine Learning,4837
+2019,T10028,Topic Modeling,NLP and Language Models,4718
+2019,T10181,Natural Language Processing Techniques,NLP and Language Models,4401
+2019,T10331,Video Surveillance and Tracking Methods,Computer Vision,4155
+2019,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,4133
+2019,T10462,Reinforcement Learning in Robotics,Robotics,3315
+2019,T10201,Speech Recognition and Synthesis,NLP and Language Models,3259
+2019,T10215,Semantic Web and Ontologies,Agents and Knowledge,3056
+2019,T10191,Robotics and Sensor-Based Localization,Robotics,2962
+2019,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2823
+2019,T10320,Neural Networks and Applications,Machine Learning,2733
+2019,T10637,Advanced Clustering Algorithms Research,Machine Learning,2697
+2019,T10601,Handwritten Text Recognition Techniques,Computer Vision,2574
+2019,T11448,Face recognition and analysis,Computer Vision,2529
+2019,T10586,Robotic Path Planning Algorithms,Robotics,2367
+2019,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,2360
+2019,T10709,Social Robot Interaction and HRI,Robotics,2243
+2019,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,2135
+2019,T10531,Advanced Vision and Imaging,Computer Vision,2111
+2019,T10653,Robot Manipulation and Learning,Robotics,2086
+2019,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,2004
+2019,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,2004
+2019,T10824,Image Retrieval and Classification Techniques,Computer Vision,1994
+2019,T10812,Human Pose and Action Recognition,Computer Vision,1918
+2019,T13373,Data Mining and Machine Learning Applications,Machine Learning,1781
+2019,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1757
+2019,T10057,Face and Expression Recognition,Computer Vision,1661
+2019,T11689,Adversarial Robustness in Machine Learning,Machine Learning,1657
+2019,T11550,Text and Document Classification Technologies,NLP and Language Models,1504
+2019,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1467
+2019,T12031,Speech and dialogue systems,NLP and Language Models,1467
+2019,T10879,Robotic Locomotion and Control,Robotics,1464
+2019,T11273,Advanced Graph Neural Networks,Machine Learning,1422
+2019,T11714,Multimodal Machine Learning Applications,NLP and Language Models,1334
+2019,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1306
+2019,T11615,Control and Dynamics of Mobile Robots,Robotics,1294
+2019,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,1222
+2019,T11574,Artificial Intelligence in Games,Agents and Knowledge,1074
+2019,T12535,Machine Learning and Data Classification,Machine Learning,1051
+2019,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1024
+2019,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,1019
+2019,T11652,Imbalanced Data Classification Techniques,Machine Learning,970
+2019,T13904,Artificial Intelligence Applications,Machine Learning,951
+2019,T13083,Advanced Text Analysis Techniques,NLP and Language Models,881
+2019,T13382,Robotics and Automated Systems,Robotics,874
+2019,T11605,Visual Attention and Saliency Detection,Computer Vision,817
+2019,T12072,Machine Learning and Algorithms,Machine Learning,816
+2019,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,770
+2019,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,745
+2019,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,743
+2019,T11901,Bayesian Methods and Mixture Models,Machine Learning,735
+2019,T12676,Machine Learning and ELM,Machine Learning,578
+2019,T12380,Authorship Attribution and Profiling,NLP and Language Models,565
+2019,T11439,Video Analysis and Summarization,Computer Vision,560
+2019,T12611,Neural Networks and Reservoir Computing,Machine Learning,517
+2019,T12784,Modular Robots and Swarm Intelligence,Robotics,504
+2019,T12549,Image and Object Detection Techniques,Computer Vision,497
+2019,T12761,Data Stream Mining Techniques,Machine Learning,396
+2019,T13629,Text Readability and Simplification,NLP and Language Models,203
+2020,T10036,Advanced Neural Network Applications,Computer Vision,10032
+2020,T10028,Topic Modeling,NLP and Language Models,5758
+2020,T10203,Recommender Systems and Techniques,Machine Learning,4975
+2020,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,4932
+2020,T10181,Natural Language Processing Techniques,NLP and Language Models,4797
+2020,T10331,Video Surveillance and Tracking Methods,Computer Vision,3932
+2020,T10462,Reinforcement Learning in Robotics,Robotics,3875
+2020,T10201,Speech Recognition and Synthesis,NLP and Language Models,3500
+2020,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,3114
+2020,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2898
+2020,T10191,Robotics and Sensor-Based Localization,Robotics,2804
+2020,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,2783
+2020,T10215,Semantic Web and Ontologies,Agents and Knowledge,2735
+2020,T10320,Neural Networks and Applications,Machine Learning,2671
+2020,T11448,Face recognition and analysis,Computer Vision,2600
+2020,T10586,Robotic Path Planning Algorithms,Robotics,2592
+2020,T10637,Advanced Clustering Algorithms Research,Machine Learning,2529
+2020,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,2510
+2020,T10601,Handwritten Text Recognition Techniques,Computer Vision,2504
+2020,T11689,Adversarial Robustness in Machine Learning,Machine Learning,2473
+2020,T10709,Social Robot Interaction and HRI,Robotics,2339
+2020,T10812,Human Pose and Action Recognition,Computer Vision,2218
+2020,T10653,Robot Manipulation and Learning,Robotics,2153
+2020,T13373,Data Mining and Machine Learning Applications,Machine Learning,2054
+2020,T10531,Advanced Vision and Imaging,Computer Vision,2019
+2020,T11273,Advanced Graph Neural Networks,Machine Learning,1940
+2020,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,1777
+2020,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1671
+2020,T12031,Speech and dialogue systems,NLP and Language Models,1642
+2020,T10824,Image Retrieval and Classification Techniques,Computer Vision,1599
+2020,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1593
+2020,T11550,Text and Document Classification Technologies,NLP and Language Models,1536
+2020,T11714,Multimodal Machine Learning Applications,NLP and Language Models,1534
+2020,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1520
+2020,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1490
+2020,T10057,Face and Expression Recognition,Computer Vision,1410
+2020,T10879,Robotic Locomotion and Control,Robotics,1310
+2020,T11615,Control and Dynamics of Mobile Robots,Robotics,1215
+2020,T11652,Imbalanced Data Classification Techniques,Machine Learning,1209
+2020,T12535,Machine Learning and Data Classification,Machine Learning,1208
+2020,T13904,Artificial Intelligence Applications,Machine Learning,1193
+2020,T11574,Artificial Intelligence in Games,Agents and Knowledge,1038
+2020,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1019
+2020,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,995
+2020,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,972
+2020,T12072,Machine Learning and Algorithms,Machine Learning,883
+2020,T13083,Advanced Text Analysis Techniques,NLP and Language Models,873
+2020,T13382,Robotics and Automated Systems,Robotics,873
+2020,T11605,Visual Attention and Saliency Detection,Computer Vision,787
+2020,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,775
+2020,T11901,Bayesian Methods and Mixture Models,Machine Learning,668
+2020,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,664
+2020,T12611,Neural Networks and Reservoir Computing,Machine Learning,617
+2020,T12380,Authorship Attribution and Profiling,NLP and Language Models,531
+2020,T11439,Video Analysis and Summarization,Computer Vision,520
+2020,T12676,Machine Learning and ELM,Machine Learning,498
+2020,T12784,Modular Robots and Swarm Intelligence,Robotics,459
+2020,T12549,Image and Object Detection Techniques,Computer Vision,455
+2020,T12761,Data Stream Mining Techniques,Machine Learning,416
+2020,T13629,Text Readability and Simplification,NLP and Language Models,217
+2021,T10036,Advanced Neural Network Applications,Computer Vision,12933
+2021,T10028,Topic Modeling,NLP and Language Models,6811
+2021,T10203,Recommender Systems and Techniques,Machine Learning,5521
+2021,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,5411
+2021,T10462,Reinforcement Learning in Robotics,Robotics,4754
+2021,T10181,Natural Language Processing Techniques,NLP and Language Models,4460
+2021,T10331,Video Surveillance and Tracking Methods,Computer Vision,4300
+2021,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,4002
+2021,T10201,Speech Recognition and Synthesis,NLP and Language Models,3934
+2021,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,3598
+2021,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,3218
+2021,T11448,Face recognition and analysis,Computer Vision,3139
+2021,T11689,Adversarial Robustness in Machine Learning,Machine Learning,3132
+2021,T10586,Robotic Path Planning Algorithms,Robotics,3112
+2021,T10191,Robotics and Sensor-Based Localization,Robotics,3090
+2021,T10812,Human Pose and Action Recognition,Computer Vision,2903
+2021,T10601,Handwritten Text Recognition Techniques,Computer Vision,2895
+2021,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2815
+2021,T10320,Neural Networks and Applications,Machine Learning,2791
+2021,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,2630
+2021,T11273,Advanced Graph Neural Networks,Machine Learning,2579
+2021,T10653,Robot Manipulation and Learning,Robotics,2517
+2021,T10637,Advanced Clustering Algorithms Research,Machine Learning,2463
+2021,T10215,Semantic Web and Ontologies,Agents and Knowledge,2456
+2021,T10709,Social Robot Interaction and HRI,Robotics,2321
+2021,T10531,Advanced Vision and Imaging,Computer Vision,2268
+2021,T13373,Data Mining and Machine Learning Applications,Machine Learning,2189
+2021,T11714,Multimodal Machine Learning Applications,NLP and Language Models,2100
+2021,T12031,Speech and dialogue systems,NLP and Language Models,1818
+2021,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1747
+2021,T11512,Anomaly Detection Techniques and Applications,Machine Learning,1740
+2021,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1645
+2021,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1580
+2021,T11550,Text and Document Classification Technologies,NLP and Language Models,1481
+2021,T10824,Image Retrieval and Classification Techniques,Computer Vision,1439
+2021,T11652,Imbalanced Data Classification Techniques,Machine Learning,1431
+2021,T12535,Machine Learning and Data Classification,Machine Learning,1409
+2021,T10879,Robotic Locomotion and Control,Robotics,1396
+2021,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1362
+2021,T11615,Control and Dynamics of Mobile Robots,Robotics,1300
+2021,T13904,Artificial Intelligence Applications,Machine Learning,1259
+2021,T10057,Face and Expression Recognition,Computer Vision,1251
+2021,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1026
+2021,T13382,Robotics and Automated Systems,Robotics,962
+2021,T12072,Machine Learning and Algorithms,Machine Learning,943
+2021,T11574,Artificial Intelligence in Games,Agents and Knowledge,901
+2021,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,897
+2021,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,878
+2021,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,853
+2021,T13083,Advanced Text Analysis Techniques,NLP and Language Models,831
+2021,T12611,Neural Networks and Reservoir Computing,Machine Learning,819
+2021,T11605,Visual Attention and Saliency Detection,Computer Vision,812
+2021,T11901,Bayesian Methods and Mixture Models,Machine Learning,712
+2021,T11439,Video Analysis and Summarization,Computer Vision,507
+2021,T12380,Authorship Attribution and Profiling,NLP and Language Models,474
+2021,T12761,Data Stream Mining Techniques,Machine Learning,434
+2021,T12549,Image and Object Detection Techniques,Computer Vision,431
+2021,T12676,Machine Learning and ELM,Machine Learning,424
+2021,T12784,Modular Robots and Swarm Intelligence,Robotics,375
+2021,T13629,Text Readability and Simplification,NLP and Language Models,299
+2022,T10036,Advanced Neural Network Applications,Computer Vision,15029
+2022,T10028,Topic Modeling,NLP and Language Models,7033
+2022,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,5974
+2022,T10203,Recommender Systems and Techniques,Machine Learning,5925
+2022,T10462,Reinforcement Learning in Robotics,Robotics,4874
+2022,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,4535
+2022,T10331,Video Surveillance and Tracking Methods,Computer Vision,4297
+2022,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,4153
+2022,T10201,Speech Recognition and Synthesis,NLP and Language Models,4049
+2022,T10181,Natural Language Processing Techniques,NLP and Language Models,4043
+2022,T11689,Adversarial Robustness in Machine Learning,Machine Learning,3494
+2022,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,3391
+2022,T10191,Robotics and Sensor-Based Localization,Robotics,3361
+2022,T10586,Robotic Path Planning Algorithms,Robotics,3239
+2022,T10812,Human Pose and Action Recognition,Computer Vision,3197
+2022,T11448,Face recognition and analysis,Computer Vision,3137
+2022,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,2933
+2022,T11273,Advanced Graph Neural Networks,Machine Learning,2912
+2022,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2832
+2022,T10653,Robot Manipulation and Learning,Robotics,2731
+2022,T13373,Data Mining and Machine Learning Applications,Machine Learning,2676
+2022,T10601,Handwritten Text Recognition Techniques,Computer Vision,2672
+2022,T11714,Multimodal Machine Learning Applications,NLP and Language Models,2616
+2022,T10709,Social Robot Interaction and HRI,Robotics,2513
+2022,T10320,Neural Networks and Applications,Machine Learning,2471
+2022,T10637,Advanced Clustering Algorithms Research,Machine Learning,2348
+2022,T10215,Semantic Web and Ontologies,Agents and Knowledge,2182
+2022,T10531,Advanced Vision and Imaging,Computer Vision,2165
+2022,T11512,Anomaly Detection Techniques and Applications,Machine Learning,2018
+2022,T12031,Speech and dialogue systems,NLP and Language Models,1707
+2022,T11652,Imbalanced Data Classification Techniques,Machine Learning,1552
+2022,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1539
+2022,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1499
+2022,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1459
+2022,T11550,Text and Document Classification Technologies,NLP and Language Models,1456
+2022,T10879,Robotic Locomotion and Control,Robotics,1387
+2022,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1377
+2022,T13904,Artificial Intelligence Applications,Machine Learning,1347
+2022,T12535,Machine Learning and Data Classification,Machine Learning,1335
+2022,T10824,Image Retrieval and Classification Techniques,Computer Vision,1234
+2022,T11615,Control and Dynamics of Mobile Robots,Robotics,1210
+2022,T10057,Face and Expression Recognition,Computer Vision,1159
+2022,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1001
+2022,T13382,Robotics and Automated Systems,Robotics,934
+2022,T12611,Neural Networks and Reservoir Computing,Machine Learning,914
+2022,T12072,Machine Learning and Algorithms,Machine Learning,893
+2022,T11574,Artificial Intelligence in Games,Agents and Knowledge,884
+2022,T11605,Visual Attention and Saliency Detection,Computer Vision,851
+2022,T13083,Advanced Text Analysis Techniques,NLP and Language Models,801
+2022,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,742
+2022,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,722
+2022,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,601
+2022,T11901,Bayesian Methods and Mixture Models,Machine Learning,584
+2022,T11439,Video Analysis and Summarization,Computer Vision,460
+2022,T12380,Authorship Attribution and Profiling,NLP and Language Models,440
+2022,T12676,Machine Learning and ELM,Machine Learning,436
+2022,T12549,Image and Object Detection Techniques,Computer Vision,403
+2022,T12784,Modular Robots and Swarm Intelligence,Robotics,403
+2022,T12761,Data Stream Mining Techniques,Machine Learning,362
+2022,T13629,Text Readability and Simplification,NLP and Language Models,299
+2023,T10036,Advanced Neural Network Applications,Computer Vision,18930
+2023,T10028,Topic Modeling,NLP and Language Models,9607
+2023,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,7131
+2023,T10203,Recommender Systems and Techniques,Machine Learning,7010
+2023,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,5907
+2023,T10462,Reinforcement Learning in Robotics,Robotics,5727
+2023,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,5706
+2023,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,4950
+2023,T11689,Adversarial Robustness in Machine Learning,Machine Learning,4523
+2023,T10201,Speech Recognition and Synthesis,NLP and Language Models,4461
+2023,T10181,Natural Language Processing Techniques,NLP and Language Models,4442
+2023,T10331,Video Surveillance and Tracking Methods,Computer Vision,4387
+2023,T11714,Multimodal Machine Learning Applications,NLP and Language Models,3942
+2023,T10191,Robotics and Sensor-Based Localization,Robotics,3905
+2023,T10812,Human Pose and Action Recognition,Computer Vision,3872
+2023,T10586,Robotic Path Planning Algorithms,Robotics,3838
+2023,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,3759
+2023,T11273,Advanced Graph Neural Networks,Machine Learning,3693
+2023,T13373,Data Mining and Machine Learning Applications,Machine Learning,3317
+2023,T11448,Face recognition and analysis,Computer Vision,3276
+2023,T10601,Handwritten Text Recognition Techniques,Computer Vision,3171
+2023,T10653,Robot Manipulation and Learning,Robotics,3154
+2023,T10444,Context-Aware Activity Recognition Systems,Computer Vision,2950
+2023,T10709,Social Robot Interaction and HRI,Robotics,2712
+2023,T13904,Artificial Intelligence Applications,Machine Learning,2595
+2023,T10320,Neural Networks and Applications,Machine Learning,2542
+2023,T11512,Anomaly Detection Techniques and Applications,Machine Learning,2408
+2023,T10637,Advanced Clustering Algorithms Research,Machine Learning,2388
+2023,T10531,Advanced Vision and Imaging,Computer Vision,2348
+2023,T10215,Semantic Web and Ontologies,Agents and Knowledge,2052
+2023,T12031,Speech and dialogue systems,NLP and Language Models,2046
+2023,T11652,Imbalanced Data Classification Techniques,Machine Learning,1865
+2023,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,1844
+2023,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1634
+2023,T12535,Machine Learning and Data Classification,Machine Learning,1573
+2023,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1531
+2023,T10879,Robotic Locomotion and Control,Robotics,1521
+2023,T11550,Text and Document Classification Technologies,NLP and Language Models,1510
+2023,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1482
+2023,T11615,Control and Dynamics of Mobile Robots,Robotics,1361
+2023,T12611,Neural Networks and Reservoir Computing,Machine Learning,1133
+2023,T10824,Image Retrieval and Classification Techniques,Computer Vision,1114
+2023,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1005
+2023,T13382,Robotics and Automated Systems,Robotics,997
+2023,T10057,Face and Expression Recognition,Computer Vision,960
+2023,T11574,Artificial Intelligence in Games,Agents and Knowledge,958
+2023,T12072,Machine Learning and Algorithms,Machine Learning,911
+2023,T11605,Visual Attention and Saliency Detection,Computer Vision,831
+2023,T13083,Advanced Text Analysis Techniques,NLP and Language Models,825
+2023,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,793
+2023,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,781
+2023,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,707
+2023,T11901,Bayesian Methods and Mixture Models,Machine Learning,558
+2023,T11439,Video Analysis and Summarization,Computer Vision,531
+2023,T12380,Authorship Attribution and Profiling,NLP and Language Models,530
+2023,T12761,Data Stream Mining Techniques,Machine Learning,434
+2023,T12784,Modular Robots and Swarm Intelligence,Robotics,434
+2023,T12549,Image and Object Detection Techniques,Computer Vision,419
+2023,T12676,Machine Learning and ELM,Machine Learning,392
+2023,T13629,Text Readability and Simplification,NLP and Language Models,315
+2024,T10036,Advanced Neural Network Applications,Computer Vision,23879
+2024,T10028,Topic Modeling,NLP and Language Models,15067
+2024,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,8795
+2024,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,8485
+2024,T10203,Recommender Systems and Techniques,Machine Learning,7854
+2024,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,7154
+2024,T10462,Reinforcement Learning in Robotics,Robotics,6842
+2024,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,6518
+2024,T11714,Multimodal Machine Learning Applications,NLP and Language Models,6323
+2024,T11689,Adversarial Robustness in Machine Learning,Machine Learning,6208
+2024,T10181,Natural Language Processing Techniques,NLP and Language Models,5325
+2024,T10201,Speech Recognition and Synthesis,NLP and Language Models,5190
+2024,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,5015
+2024,T13904,Artificial Intelligence Applications,Machine Learning,4617
+2024,T10191,Robotics and Sensor-Based Localization,Robotics,4597
+2024,T10812,Human Pose and Action Recognition,Computer Vision,4573
+2024,T10331,Video Surveillance and Tracking Methods,Computer Vision,4572
+2024,T10586,Robotic Path Planning Algorithms,Robotics,4571
+2024,T11273,Advanced Graph Neural Networks,Machine Learning,4352
+2024,T10653,Robot Manipulation and Learning,Robotics,3872
+2024,T13373,Data Mining and Machine Learning Applications,Machine Learning,3566
+2024,T10444,Context-Aware Activity Recognition Systems,Computer Vision,3298
+2024,T10601,Handwritten Text Recognition Techniques,Computer Vision,3297
+2024,T10709,Social Robot Interaction and HRI,Robotics,3114
+2024,T11448,Face recognition and analysis,Computer Vision,3024
+2024,T11512,Anomaly Detection Techniques and Applications,Machine Learning,3008
+2024,T11652,Imbalanced Data Classification Techniques,Machine Learning,2652
+2024,T10320,Neural Networks and Applications,Machine Learning,2605
+2024,T10637,Advanced Clustering Algorithms Research,Machine Learning,2525
+2024,T10531,Advanced Vision and Imaging,Computer Vision,2458
+2024,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,2251
+2024,T12031,Speech and dialogue systems,NLP and Language Models,2190
+2024,T10215,Semantic Web and Ontologies,Agents and Knowledge,1965
+2024,T10879,Robotic Locomotion and Control,Robotics,1668
+2024,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,1668
+2024,T12535,Machine Learning and Data Classification,Machine Learning,1654
+2024,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1648
+2024,T11615,Control and Dynamics of Mobile Robots,Robotics,1500
+2024,T11550,Text and Document Classification Technologies,NLP and Language Models,1497
+2024,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1496
+2024,T12611,Neural Networks and Reservoir Computing,Machine Learning,1286
+2024,T11574,Artificial Intelligence in Games,Agents and Knowledge,1203
+2024,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1098
+2024,T13382,Robotics and Automated Systems,Robotics,1042
+2024,T10824,Image Retrieval and Classification Techniques,Computer Vision,939
+2024,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,923
+2024,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,917
+2024,T11605,Visual Attention and Saliency Detection,Computer Vision,917
+2024,T12072,Machine Learning and Algorithms,Machine Learning,890
+2024,T10057,Face and Expression Recognition,Computer Vision,831
+2024,T13083,Advanced Text Analysis Techniques,NLP and Language Models,794
+2024,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,790
+2024,T12380,Authorship Attribution and Profiling,NLP and Language Models,741
+2024,T11901,Bayesian Methods and Mixture Models,Machine Learning,602
+2024,T11439,Video Analysis and Summarization,Computer Vision,510
+2024,T12761,Data Stream Mining Techniques,Machine Learning,474
+2024,T12784,Modular Robots and Swarm Intelligence,Robotics,465
+2024,T12549,Image and Object Detection Techniques,Computer Vision,409
+2024,T13629,Text Readability and Simplification,NLP and Language Models,387
+2024,T12676,Machine Learning and ELM,Machine Learning,369
+2025,T10036,Advanced Neural Network Applications,Computer Vision,28342
+2025,T10028,Topic Modeling,NLP and Language Models,20674
+2025,T10883,Ethics and Social Impacts of AI,AI Ethics and Society,16318
+2025,T11714,Multimodal Machine Learning Applications,NLP and Language Models,10809
+2025,T10775,Generative Adversarial Networks and Image Synthesis,Computer Vision,9937
+2025,T10664,Sentiment Analysis and Opinion Mining,NLP and Language Models,9892
+2025,T10203,Recommender Systems and Techniques,Machine Learning,9649
+2025,T10462,Reinforcement Learning in Robotics,Robotics,8926
+2025,T11689,Adversarial Robustness in Machine Learning,Machine Learning,8601
+2025,T11307,Domain Adaptation and Few-Shot Learning,Machine Learning,7336
+2025,T12026,Explainable Artificial Intelligence (XAI),Machine Learning,7163
+2025,T13904,Artificial Intelligence Applications,Machine Learning,6936
+2025,T10181,Natural Language Processing Techniques,NLP and Language Models,6228
+2025,T10586,Robotic Path Planning Algorithms,Robotics,5686
+2025,T10201,Speech Recognition and Synthesis,NLP and Language Models,5593
+2025,T10653,Robot Manipulation and Learning,Robotics,5255
+2025,T10191,Robotics and Sensor-Based Localization,Robotics,5024
+2025,T11273,Advanced Graph Neural Networks,Machine Learning,4941
+2025,T10331,Video Surveillance and Tracking Methods,Computer Vision,4910
+2025,T10812,Human Pose and Action Recognition,Computer Vision,4770
+2025,T10709,Social Robot Interaction and HRI,Robotics,4048
+2025,T11512,Anomaly Detection Techniques and Applications,Machine Learning,3883
+2025,T11652,Imbalanced Data Classification Techniques,Machine Learning,3735
+2025,T10444,Context-Aware Activity Recognition Systems,Computer Vision,3670
+2025,T10601,Handwritten Text Recognition Techniques,Computer Vision,3649
+2025,T13373,Data Mining and Machine Learning Applications,Machine Learning,3523
+2025,T11448,Face recognition and analysis,Computer Vision,3136
+2025,T10320,Neural Networks and Applications,Machine Learning,2914
+2025,T12262,Hate Speech and Cyberbullying Detection,NLP and Language Models,2786
+2025,T10531,Advanced Vision and Imaging,Computer Vision,2761
+2025,T10637,Advanced Clustering Algorithms Research,Machine Learning,2698
+2025,T12031,Speech and dialogue systems,NLP and Language Models,2642
+2025,T10215,Semantic Web and Ontologies,Agents and Knowledge,2209
+2025,T11612,Stochastic Gradient Optimization Techniques,Machine Learning,2067
+2025,T12535,Machine Learning and Data Classification,Machine Learning,1904
+2025,T11010,"Logic, Reasoning, and Knowledge",Agents and Knowledge,1857
+2025,T10627,Advanced Image and Video Retrieval Techniques,Computer Vision,1835
+2025,T10879,Robotic Locomotion and Control,Robotics,1814
+2025,T12611,Neural Networks and Reservoir Computing,Machine Learning,1602
+2025,T11615,Control and Dynamics of Mobile Robots,Robotics,1587
+2025,T11550,Text and Document Classification Technologies,NLP and Language Models,1503
+2025,T11574,Artificial Intelligence in Games,Agents and Knowledge,1483
+2025,T10456,Multi-Agent Systems and Negotiation,Agents and Knowledge,1443
+2025,T10906,AI-based Problem Solving and Planning,Agents and Knowledge,1417
+2025,T13382,Robotics and Automated Systems,Robotics,1240
+2025,T11303,Bayesian Modeling and Causal Inference,Machine Learning,1236
+2025,T10824,Image Retrieval and Classification Techniques,Computer Vision,1012
+2025,T12380,Authorship Attribution and Profiling,NLP and Language Models,966
+2025,T11605,Visual Attention and Saliency Detection,Computer Vision,960
+2025,T12814,Gaussian Processes and Bayesian Inference,Machine Learning,925
+2025,T12072,Machine Learning and Algorithms,Machine Learning,826
+2025,T10057,Face and Expression Recognition,Computer Vision,775
+2025,T11901,Bayesian Methods and Mixture Models,Machine Learning,688
+2025,T13083,Advanced Text Analysis Techniques,NLP and Language Models,653
+2025,T12761,Data Stream Mining Techniques,Machine Learning,622
+2025,T11439,Video Analysis and Summarization,Computer Vision,584
+2025,T12784,Modular Robots and Swarm Intelligence,Robotics,544
+2025,T13629,Text Readability and Simplification,NLP and Language Models,459
+2025,T12549,Image and Object Detection Techniques,Computer Vision,377
+2025,T12676,Machine Learning and ELM,Machine Learning,346

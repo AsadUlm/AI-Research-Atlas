@@ -218,3 +218,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AI Research Atlas: data policy
+# Tracked: the small pilot dataset, and the metadata and manifests that identify
+# every larger version. The API cache and the larger datasets stay local.
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/openalex_pilot.jsonl
+!data/raw/openalex_pilot_metadata.json
+!data/raw/openalex_sample_5k_metadata.json
+!data/raw/openalex_main_metadata.json
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/dataset_manifest.json
+!data/processed/preprocessing_report.json
+!data/processed/pilot_700/
+!data/processed/sample_5k/
+data/processed/sample_5k/*.csv
+
+# Credentials, in any location
+.env.*
+!.env.example
+*.key
+
+# Built release archives and checksums
+dist/

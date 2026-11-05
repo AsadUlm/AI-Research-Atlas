@@ -1,0 +1,8 @@
+graph,works,credits,free_plan_days,expected_internal_edges,edges_low,edges_high,mean_out_degree,density,memory_mb_sparse
+Whole definition (not collected),1151498,11515,1.3,7578899,7059194,8208194,6.58,5.715840754385272e-06,70.0
+AI Ethics and Society only (not collected),44245,443,0.0,140058,81218,227275,3.17,7.154665552717453e-05,1.0
+Agents and Knowledge only (not collected),48473,485,0.1,74947,42812,113317,1.55,3.1897997148478144e-05,1.0
+Computer Vision only (not collected),325430,3255,0.4,1905270,1591118,2267091,5.85,1.799047753591026e-05,18.0
+Machine Learning only (not collected),317314,3174,0.4,1292933,939382,1681174,4.07,1.284100223107179e-05,13.0
+NLP and Language Models only (not collected),255384,2554,0.3,1603368,1332464,1903439,6.28,2.458371669655551e-05,15.0
+Robotics only (not collected),160652,1607,0.2,713960,558284,880645,4.44,2.7663320670113658e-05,7.0

@@ -1,0 +1,13 @@
+# Python 3.11 or newer. Tested on 3.12.
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+numpy>=1.26,<3
+pandas>=2.2,<4
+matplotlib>=3.9,<4
+
+# Testing and notebook execution
+pytest>=8,<10
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+nbconvert>=7.16,<8
+ipykernel>=6.29,<8

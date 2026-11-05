@@ -1,0 +1,205 @@
+{
+  "scope": "Descriptive statistics of the collected sample, not population estimates.",
+  "kmeans": {
+    "usable_documents": 14990,
+    "usable_share_pct": 74.93,
+    "usable_per_year": {
+      "2019": 1974,
+      "2020": 2073,
+      "2021": 2116,
+      "2022": 2164,
+      "2023": 2208,
+      "2024": 2268,
+      "2025": 2187
+    },
+    "eligible_share_by_type_pct": {
+      "article": 71.0,
+      "book-chapter": 44.8,
+      "conference-paper": 77.9,
+      "preprint": 89.4,
+      "review": 88.1
+    },
+    "document_length_percentiles": {
+      "p5": 97.0,
+      "p25": 144.0,
+      "p50": 176.0,
+      "p75": 213.0,
+      "p95": 279.0
+    },
+    "vocabulary_all_terms": 58980,
+    "vocabulary_df_at_least_2": 23773,
+    "vocabulary_df_at_least_5": 12803,
+    "matrix_terms_df_2_to_50pct": 23757,
+    "matrix_density_pct": 0.385,
+    "note": "Terms counted before stop-word removal."
+  },
+  "apriori": {
+    "keywords": {
+      "transactions": 19979,
+      "transactions_with_2_plus_labels": 19816,
+      "mean_labels_per_transaction": 6.53,
+      "unique_labels": 40873,
+      "labels_seen_once": 25993,
+      "labels_seen_once_pct": 63.59,
+      "labels_in_at_least_1pct_of_papers": 28,
+      "labels_in_at_least_2pct_of_papers": 4,
+      "labels_in_at_least_5pct_of_papers": 0,
+      "label_pairs_in_at_least_5_papers": 2748,
+      "label_pairs_in_at_least_10_papers": 649,
+      "label_pairs_in_at_least_0_1pct_of_papers": 145,
+      "label_pairs_in_at_least_0_5pct_of_papers": 0,
+      "label_pairs_in_at_least_1pct_of_papers": 0
+    },
+    "topics": {
+      "transactions": 20006,
+      "transactions_with_2_plus_labels": 20006,
+      "mean_labels_per_transaction": 3.0,
+      "unique_labels": 1269,
+      "labels_seen_once": 412,
+      "labels_seen_once_pct": 32.47,
+      "labels_in_at_least_1pct_of_papers": 67,
+      "labels_in_at_least_2pct_of_papers": 43,
+      "labels_in_at_least_5pct_of_papers": 7,
+      "label_pairs_in_at_least_5_papers": 1722,
+      "label_pairs_in_at_least_10_papers": 980,
+      "label_pairs_in_at_least_0_1pct_of_papers": 490,
+      "label_pairs_in_at_least_0_5pct_of_papers": 104,
+      "label_pairs_in_at_least_1pct_of_papers": 27
+    },
+    "keywords_discovery_2019_2023": {
+      "transactions": 14267,
+      "transactions_with_2_plus_labels": 14147,
+      "mean_labels_per_transaction": 6.39,
+      "unique_labels": 32038,
+      "labels_seen_once": 21101,
+      "labels_seen_once_pct": 65.86,
+      "labels_in_at_least_1pct_of_papers": 28,
+      "labels_in_at_least_2pct_of_papers": 4,
+      "labels_in_at_least_5pct_of_papers": 0,
+      "label_pairs_in_at_least_5_papers": 1520,
+      "label_pairs_in_at_least_10_papers": 327,
+      "label_pairs_in_at_least_0_1pct_of_papers": 124,
+      "label_pairs_in_at_least_0_5pct_of_papers": 1,
+      "label_pairs_in_at_least_1pct_of_papers": 0
+    },
+    "keywords_holdout_2024_2025": {
+      "transactions": 5712,
+      "transactions_with_2_plus_labels": 5669,
+      "mean_labels_per_transaction": 6.87,
+      "unique_labels": 17602,
+      "labels_seen_once": 12621,
+      "labels_seen_once_pct": 71.7,
+      "labels_in_at_least_1pct_of_papers": 40,
+      "labels_in_at_least_2pct_of_papers": 7,
+      "labels_in_at_least_5pct_of_papers": 1,
+      "label_pairs_in_at_least_5_papers": 490,
+      "label_pairs_in_at_least_10_papers": 97,
+      "label_pairs_in_at_least_0_1pct_of_papers": 313,
+      "label_pairs_in_at_least_0_5pct_of_papers": 4,
+      "label_pairs_in_at_least_1pct_of_papers": 0
+    },
+    "topics_discovery_2019_2023": {
+      "transactions": 14290,
+      "transactions_with_2_plus_labels": 14290,
+      "mean_labels_per_transaction": 3.0,
+      "unique_labels": 1136,
+      "labels_seen_once": 419,
+      "labels_seen_once_pct": 36.88,
+      "labels_in_at_least_1pct_of_papers": 69,
+      "labels_in_at_least_2pct_of_papers": 43,
+      "labels_in_at_least_5pct_of_papers": 8,
+      "label_pairs_in_at_least_5_papers": 1353,
+      "label_pairs_in_at_least_10_papers": 722,
+      "label_pairs_in_at_least_0_1pct_of_papers": 480,
+      "label_pairs_in_at_least_0_5pct_of_papers": 101,
+      "label_pairs_in_at_least_1pct_of_papers": 29
+    },
+    "topics_holdout_2024_2025": {
+      "transactions": 5716,
+      "transactions_with_2_plus_labels": 5716,
+      "mean_labels_per_transaction": 3.0,
+      "unique_labels": 821,
+      "labels_seen_once": 294,
+      "labels_seen_once_pct": 35.81,
+      "labels_in_at_least_1pct_of_papers": 66,
+      "labels_in_at_least_2pct_of_papers": 34,
+      "labels_in_at_least_5pct_of_papers": 9,
+      "label_pairs_in_at_least_5_papers": 652,
+      "label_pairs_in_at_least_10_papers": 327,
+      "label_pairs_in_at_least_0_1pct_of_papers": 549,
+      "label_pairs_in_at_least_0_5pct_of_papers": 103,
+      "label_pairs_in_at_least_1pct_of_papers": 32
+    },
+    "keyword_labels_shared_by_both_periods": 8767,
+    "keyword_variant_groups": 6,
+    "keyword_variant_examples": [
+      [
+        "CLIP",
+        "CLIPS"
+      ],
+      [
+        "RDF",
+        "RDFS"
+      ],
+      [
+        "VITS",
+        "ViT"
+      ],
+      [
+        "dynamic model",
+        "dynamics model"
+      ],
+      [
+        "dynamic modeling",
+        "dynamics modeling"
+      ],
+      [
+        "point of interest",
+        "points of interest"
+      ]
+    ]
+  },
+  "pagerank": {
+    "records_with_references": 15339,
+    "records_with_references_pct": 76.67,
+    "records_without_references": 4667,
+    "references_per_paper_mean": 23.5,
+    "references_per_citing_paper_median": 26.0,
+    "internal_edges": 2628,
+    "isolated_nodes": 16690,
+    "isolated_nodes_pct": 83.42,
+    "internal_graph_density": 6.5663879941241325e-06,
+    "largest_internal_component": 1044,
+    "distinct_external_works": 267047,
+    "external_works_cited_by_2_plus_sample_papers": 56033,
+    "external_works_cited_by_5_plus_sample_papers": 11007,
+    "max_sample_citations_to_one_external_work": 1701,
+    "graph_with_external_nodes": {
+      "nodes": 287053,
+      "edges": 471104
+    },
+    "population_matching_definition": 1151498,
+    "sample_fraction_of_population": 0.017373890358472182,
+    "upper_bound_expected_internal_edges": 8184.9
+  },
+  "temporal": {
+    "smallest_year_papers": 2858,
+    "margin_of_error_95pct_points": {
+      "for_a_50pct_share": 1.83,
+      "for_a_5pct_share": 0.8,
+      "for_a_1pct_share": 0.36
+    },
+    "primary_topics_with_10_plus_papers_every_year": 48,
+    "primary_topics_with_30_plus_papers_every_year": 22,
+    "keywords_with_10_plus_papers_every_year": 82,
+    "keywords_per_paper_by_year": {
+      "2019": 6.18,
+      "2020": 6.25,
+      "2021": 6.37,
+      "2022": 6.48,
+      "2023": 6.64,
+      "2024": 6.7,
+      "2025": 7.03
+    }
+  }
+}
