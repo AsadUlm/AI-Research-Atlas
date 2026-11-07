@@ -1,0 +1,5 @@
+﻿run,seed,kind,n_frequent_itemsets,n_rules
+0,42,observed,219,78
+1,42,randomized,129,0
+2,43,randomized,127,0
+3,44,randomized,129,0
