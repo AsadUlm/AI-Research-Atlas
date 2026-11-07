@@ -1,0 +1,40 @@
+{
+  "dataset": "main",
+  "source_dataset_version": "atlas-v1.0-20k",
+  "label_source": "topics",
+  "n_papers": 20006,
+  "n_discovery": 14290,
+  "n_heldout": 5716,
+  "n_frequent_itemsets": 219,
+  "n_rules": 78,
+  "n_persistent_rules": 58,
+  "persistence_rate": 0.7435897435897436,
+  "n_baselines": 3,
+  "baseline_mean_rules": 0.0,
+  "config": {
+    "label_source": "topics",
+    "min_support": 0.005,
+    "min_confidence": 0.4,
+    "min_lift": 1.0,
+    "max_size": 3,
+    "support_values": [
+      0.0025,
+      0.005,
+      0.01
+    ],
+    "n_baselines": 3,
+    "swaps_per_label": 2.0,
+    "seed": 42
+  },
+  "input_sha256": {
+    "papers.csv": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3",
+    "paper_topics.csv": "cb5e1a2cbcb87bc845fc62c3367834099b097f34aab2ac57abd9177659ad1b2a"
+  },
+  "limitations": [
+    "Only the chosen label source is used. Topics and keywords are not mixed.",
+    "OpenAlex assigns current labels to historical papers; classification is not historical ground truth.",
+    "Yearly sample sizes are fixed; raw counts do not establish field growth.",
+    "Topics have exactly three labels per paper, limiting topic itemsets to size three.",
+    "Thresholds must be chosen using discovery data only; held-out is evaluation only."
+  ]
+}

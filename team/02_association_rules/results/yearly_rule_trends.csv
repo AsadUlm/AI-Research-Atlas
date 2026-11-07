@@ -1,0 +1,36 @@
+﻿rule,year,n_papers,count,support,confidence,lift
+Topic Modeling -> Natural Language Processing Techniques,2019,2858,176,0.0615815255423373,0.5365853658536586,6.443533510965362
+Topic Modeling -> Natural Language Processing Techniques,2020,2858,196,0.06857942617214835,0.5384615384615384,5.873752201996477
+Topic Modeling -> Natural Language Processing Techniques,2021,2858,175,0.06123163051084675,0.4861111111111111,6.147369714847591
+Topic Modeling -> Natural Language Processing Techniques,2022,2858,170,0.05948215535339398,0.46070460704607047,6.29997017673526
+Topic Modeling -> Natural Language Processing Techniques,2023,2858,171,0.05983205038488453,0.4362244897959184,5.825839214190349
+Topic Modeling -> Natural Language Processing Techniques,2024,2858,213,0.07452764170748775,0.4551282051282051,5.223921326330965
+Topic Modeling -> Natural Language Processing Techniques,2025,2858,244,0.08537438768369489,0.47470817120622566,4.828170652339477
+Natural Language Processing Techniques -> Topic Modeling,2019,2858,176,0.0615815255423373,0.7394957983193278,6.443533510965362
+Natural Language Processing Techniques -> Topic Modeling,2020,2858,196,0.06857942617214835,0.7480916030534351,5.873752201996477
+Natural Language Processing Techniques -> Topic Modeling,2021,2858,175,0.06123163051084675,0.7743362831858407,6.147369714847591
+Natural Language Processing Techniques -> Topic Modeling,2022,2858,170,0.05948215535339398,0.8133971291866029,6.299970176735261
+Natural Language Processing Techniques -> Topic Modeling,2023,2858,171,0.05983205038488453,0.7990654205607477,5.82583921419035
+Natural Language Processing Techniques -> Topic Modeling,2024,2858,213,0.07452764170748775,0.8554216867469879,5.223921326330965
+Natural Language Processing Techniques -> Topic Modeling,2025,2858,244,0.08537438768369489,0.8683274021352313,4.828170652339477
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2019,2858,144,0.05038488453463961,0.676056338028169,4.025352112676057
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2020,2858,133,0.046536039188243526,0.5833333333333334,3.3477242302543506
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2021,2858,177,0.061931420573827854,0.6103448275862069,3.002350287850911
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2022,2858,199,0.06962911126662001,0.6141975308641975,2.675878876844324
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2023,2858,228,0.07977606717984605,0.628099173553719,2.822495971724102
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2024,2858,197,0.06892932120363891,0.6459016393442623,2.822609916278137
+Domain Adaptation and Few-Shot Learning -> Advanced Neural Network Applications,2025,2858,160,0.05598320503848846,0.547945205479452,2.8165960382379027
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2019,2858,81,0.02834149755073478,0.50625,3.014296875
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2020,2858,73,0.025542337298810357,0.5658914728682171,3.2476261635690045
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2021,2858,93,0.032540237928621416,0.5636363636363636,2.772586449694883
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2022,2858,103,0.03603918824352694,0.6518987341772152,2.8401319851806113
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2023,2858,75,0.026242127361791462,0.6147540983606558,2.7625270646458397
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2024,2858,94,0.032890132960111965,0.7401574803149606,3.234510823761709
+Video Surveillance and Tracking Methods -> Advanced Neural Network Applications,2025,2858,59,0.020643806857942617,0.6555555555555556,3.3697442046362913
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2019,2858,78,0.02729181245626312,0.4875,4.247789634146341
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2020,2858,93,0.032540237928621416,0.5670731707317073,4.452459126239614
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2021,2858,80,0.02799160251924423,0.47904191616766467,3.8030605455755158
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2022,2858,81,0.02834149755073478,0.47368421052631576,3.668806161745828
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2023,2858,89,0.0311406578026592,0.49444444444444446,3.6049036281179143
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2024,2858,86,0.030090972708187544,0.5308641975308642,3.241901445605149
+Sentiment Analysis and Opinion Mining -> Topic Modeling,2025,2858,63,0.022043386983904827,0.45985401459854014,2.5569314663864353

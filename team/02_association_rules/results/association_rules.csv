@@ -1,0 +1,79 @@
+﻿antecedent,consequent,count,support,confidence,lift
+Advanced Neural Network Applications | Handwritten Text Recognition Techniques,Vehicle License Plate Recognition,81,0.005668299510146956,0.5625,43.924180327868854
+Vehicle License Plate Recognition,Advanced Neural Network Applications | Handwritten Text Recognition Techniques,81,0.005668299510146956,0.4426229508196721,43.924180327868854
+Biometric Identification and Security,Face and Expression Recognition | Face recognition and analysis,127,0.008887333799860042,0.6105769230769231,34.35096153846154
+Face and Expression Recognition | Face recognition and analysis,Biometric Identification and Security,127,0.008887333799860042,0.5,34.35096153846154
+Handwritten Text Recognition Techniques,Vehicle License Plate Recognition,164,0.011476557032890133,0.41836734693877553,32.66923162707707
+Vehicle License Plate Recognition,Handwritten Text Recognition Techniques,164,0.011476557032890133,0.8961748633879781,32.66923162707706
+Advanced Neural Network Applications | Vehicle License Plate Recognition,Handwritten Text Recognition Techniques,81,0.005668299510146956,0.8617021276595744,31.412559704732956
+Graph Theory and Algorithms,Advanced Graph Neural Networks,115,0.008047585724282715,0.8712121212121212,30.664091655470965
+Biometric Identification and Security | Face recognition and analysis,Face and Expression Recognition,127,0.008887333799860042,0.8819444444444444,29.309270025839794
+Security and Verification in Computing,Adversarial Robustness in Machine Learning,123,0.0086074177746676,1.0,28.752515090543262
+"Digitalization, Law, and Regulation",Ethics and Social Impacts of AI,82,0.005738278516445067,0.9879518072289156,28.406099246078885
+Biometric Identification and Security | Face and Expression Recognition,Face recognition and analysis,127,0.008887333799860042,0.9844961240310077,27.21170137795571
+Advanced Bandit Algorithms Research | Recommender Systems and Techniques,Information Retrieval and Search Behavior,127,0.008887333799860042,0.7559523809523809,26.283599814621713
+Information Retrieval and Search Behavior | Recommender Systems and Techniques,Advanced Bandit Algorithms Research,127,0.008887333799860042,0.4810606060606061,25.84344383686489
+Advanced Bandit Algorithms Research,Information Retrieval and Search Behavior | Recommender Systems and Techniques,127,0.008887333799860042,0.4774436090225564,25.84344383686489
+Complex Network Analysis Techniques,Advanced Graph Neural Networks,97,0.006787963610916725,0.7238805970149254,25.478457466362766
+Inertial Sensor and Navigation,Robotics and Sensor-Based Localization,78,0.005458362491252624,0.9069767441860465,25.215365125328024
+Phonetics and Phonology Research,Speech Recognition and Synthesis,80,0.005598320503848845,0.9876543209876543,24.760667099848384
+Speech and Audio Processing,Speech Recognition and Synthesis,342,0.023932820153953815,0.957983193277311,24.016806722689076
+Speech Recognition and Synthesis,Speech and Audio Processing,342,0.023932820153953815,0.6,24.016806722689076
+Bayesian Methods and Mixture Models,Advanced Clustering Algorithms Research,103,0.007207837648705389,0.6358024691358025,22.601038019777658
+Hand Gesture Recognition Systems,Human Pose and Action Recognition,176,0.01231630510846746,0.7553648068669528,21.502316912607082
+Advanced Bandit Algorithms Research | Information Retrieval and Search Behavior,Recommender Systems and Techniques,127,0.008887333799860042,1.0,21.233283803863298
+3D Surveying and Cultural Heritage,Robotics and Sensor-Based Localization,137,0.009587123862841147,0.7569060773480663,21.04316701420986
+AI in Service Interactions,Social Robot Interaction and HRI,73,0.0051084674597620715,0.474025974025974,20.715080027006632
+Biometric Identification and Security,Face and Expression Recognition,129,0.009027291812456264,0.6201923076923077,20.610576923076923
+Biometric Identification and Security,Face recognition and analysis,144,0.010076976906927921,0.6923076923076923,19.135545305758072
+AI in Service Interactions,Speech and dialogue systems,91,0.006368089573128062,0.5909090909090909,18.68161705551086
+Robotic Locomotion and Control,Control and Dynamics of Mobile Robots,77,0.005388383484954513,0.4010416666666667,18.021652253668762
+Adaptive Dynamic Programming Control,Reinforcement Learning in Robotics,128,0.008957312806158153,0.9922480620155039,17.701903628216666
+Digital Media Forensic Detection,Adversarial Robustness in Machine Learning,128,0.008957312806158153,0.5844748858447488,16.80512297529469
+Advanced Bandit Algorithms Research,Information Retrieval and Search Behavior,127,0.008887333799860042,0.4774436090225564,16.600168303971607
+Face and Expression Recognition,Face recognition and analysis,254,0.017774667599720084,0.5906976744186047,16.327020826773428
+Face recognition and analysis,Face and Expression Recognition,254,0.017774667599720084,0.4912959381044487,16.327020826773424
+Information Retrieval and Data Mining,Recommender Systems and Techniques,84,0.0058782365290412876,0.75,15.924962852897474
+3D Surveying and Cultural Heritage,Advanced Vision and Imaging,82,0.005738278516445067,0.4530386740331492,15.020702208662883
+Hate Speech and Cyberbullying Detection | Topic Modeling,Sentiment Analysis and Opinion Mining,99,0.006927921623512946,0.8608695652173913,14.610244758855726
+Information Retrieval and Search Behavior,Recommender Systems and Techniques,264,0.01847445766270119,0.6423357664233577,13.6388976258392
+Advanced Bandit Algorithms Research,Recommender Systems and Techniques,168,0.011756473058082575,0.631578947368421,13.410495034018924
+Hate Speech and Cyberbullying Detection,Sentiment Analysis and Opinion Mining,248,0.017354793561931422,0.7402985074626866,12.563973481759847
+Machine Learning and ELM,Neural Networks and Applications,97,0.006787963610916725,0.5078534031413613,11.611560209424084
+Advanced Clustering Algorithms Research,Data Mining and Machine Learning Applications,186,0.013016095171448566,0.4626865671641791,11.579318817471313
+"Syntax, Semantics, Linguistic Variation",Natural Language Processing Techniques,102,0.007137858642407278,0.8095238095238095,10.06796800530482
+Imbalanced Data Classification Techniques,Machine Learning and Data Classification,96,0.0067179846046186145,0.4729064039408867,9.85106780220885
+Emotion and Mood Recognition,Sentiment Analysis and Opinion Mining,137,0.009587123862841147,0.5684647302904564,9.647697144715703
+Image Retrieval and Classification Techniques,Advanced Image and Video Retrieval Techniques,232,0.01623512946116165,0.48945147679324896,9.338132981809784
+Speech Recognition and Synthesis | Topic Modeling,Natural Language Processing Techniques,92,0.006438068579426172,0.736,9.153559617058312
+Computational and Text Analysis Methods,Sentiment Analysis and Opinion Mining,83,0.005808257522743177,0.532051282051282,9.029706437663682
+Artificial Intelligence in Games,Reinforcement Learning in Robotics,106,0.00741777466759972,0.4732142857142857,8.442237381844123
+Speech and dialogue systems | Topic Modeling,Natural Language Processing Techniques,86,0.006018194541637508,0.6515151515151515,8.102829865231953
+Multimodal Machine Learning Applications | Natural Language Processing Techniques,Topic Modeling,101,0.007067879636109167,0.9099099099099099,7.1718767857764
+Advanced Neural Network Applications | Machine Learning and Data Classification,Domain Adaptation and Few-Shot Learning,165,0.011546536039188244,0.7081545064377682,7.136479476019541
+Natural Language Processing Techniques | Sentiment Analysis and Opinion Mining,Topic Modeling,99,0.006927921623512946,0.868421052631579,6.844863123058611
+Advanced Text Analysis Techniques | Natural Language Processing Techniques,Topic Modeling,98,0.006857942617214835,0.8596491228070176,6.775723091512565
+Multimodal Machine Learning Applications | Topic Modeling,Natural Language Processing Techniques,101,0.007067879636109167,0.531578947368421,6.611195089551554
+Advanced Text Analysis Techniques | Topic Modeling,Natural Language Processing Techniques,98,0.006857942617214835,0.5104166666666666,6.348001885697707
+Topic Modeling,Natural Language Processing Techniques,888,0.062141357592722185,0.4897959183673469,6.091543667075185
+Natural Language Processing Techniques,Topic Modeling,888,0.062141357592722185,0.7728459530026109,6.091543667075184
+Advanced Text Analysis Techniques,Topic Modeling,192,0.013435969209237229,0.7619047619047619,6.005305597142331
+Advanced Text Analysis Techniques,Natural Language Processing Techniques,114,0.007977606717984604,0.4523809523809524,5.6262174147291635
+Natural Language Processing Techniques | Speech Recognition and Synthesis,Topic Modeling,92,0.006438068579426172,0.6524822695035462,5.142841495425082
+Natural Language Processing Techniques | Speech and dialogue systems,Topic Modeling,86,0.006018194541637508,0.5620915032679739,4.43038476651922
+Advanced Image and Video Retrieval Techniques | Domain Adaptation and Few-Shot Learning,Advanced Neural Network Applications,134,0.009377186843946816,0.8701298701298701,4.361331407981706
+Remote-Sensing Image Classification,Advanced Neural Network Applications,118,0.008257522743177047,0.8137931034482758,4.078955962215314
+Sentiment Analysis and Opinion Mining,Topic Modeling,421,0.029461161651504548,0.5,3.940981798124655
+Visual Attention and Saliency Detection,Advanced Neural Network Applications,273,0.019104268719384185,0.7647058823529411,3.8329172426599536
+Industrial Vision Systems and Defect Detection,Advanced Neural Network Applications,89,0.00622813156053184,0.7007874015748031,3.5125401502995217
+Domain Adaptation and Few-Shot Learning | Machine Learning and Data Classification,Advanced Neural Network Applications,165,0.011546536039188244,0.6707317073170732,3.361892703458778
+Medical Image Segmentation Techniques,Advanced Neural Network Applications,76,0.005318404478656403,0.6666666666666666,3.341517596165088
+Autonomous Vehicle Technology and Safety | Video Surveillance and Tracking Methods,Advanced Neural Network Applications,75,0.005248425472358292,0.6521739130434783,3.268875909291934
+Smart Agriculture and AI,Advanced Neural Network Applications,73,0.0051084674597620715,0.6517857142857143,3.2669301498221173
+Text and Document Classification Technologies,Topic Modeling,180,0.012596221133659902,0.40816326530612246,3.217127998469106
+Domain Adaptation and Few-Shot Learning,Advanced Neural Network Applications,881,0.06165150454863541,0.6212976022566996,3.1141153055939097
+Video Surveillance and Tracking Methods,Advanced Neural Network Applications,425,0.02974107767669699,0.5790190735694822,2.902203634271449
+Autonomous Vehicle Technology and Safety,Advanced Neural Network Applications,194,0.01357592722183345,0.563953488372093,2.8266907572210482
+Advanced Image and Video Retrieval Techniques,Advanced Neural Network Applications,395,0.027641707487753672,0.527369826435247,2.6433233320798593
+Vehicle License Plate Recognition,Advanced Neural Network Applications,94,0.006578026592022394,0.5136612021857924,2.574611918356707
+Handwritten Text Recognition Techniques | Vehicle License Plate Recognition,Advanced Neural Network Applications,81,0.005668299510146956,0.49390243902439024,2.475575536183282

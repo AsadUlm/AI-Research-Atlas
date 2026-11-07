@@ -1,80 +1,108 @@
-# Team Member 2: Apriori and Trend Analysis
+# Team 2 — Apriori and Trend Analysis
 
-**Branch:** `feature/apriori`
+**Course:** SCE331 Data Mining  
+**Project:** AI Research Atlas  
+**My part:** Association Rules using Apriori  
+**Working branch:** `feature/apriori`
 
-## Responsibilities
+## 1. About my part
 
-- Keyword and topic preparation
-- Transaction dataset construction
-- Apriori, frequent itemsets and association rules
-- Temporal trend analysis
-- Evaluation with Support, Confidence, Lift and baselines
+For this team project, I worked on finding relationships between AI research topics and keywords. I used **Apriori** to find labels that often appear together in the same paper and made association rules using **Support, Confidence, and Lift**.
 
-**Algorithm status:** planned only. No Apriori code exists yet.
+I also checked whether rules found in older papers were still observed in more recent papers. The program has been implemented and tested using the main dataset of **20,006 papers**.
 
-## Input
+## 2. Data used
 
-`data/processed/paper_topics.csv`, with one row per paper-label pair. Use `paper_id` to link to `data/processed/papers.csv`.
+The program reads two shared files:
 
-The main dataset has 190,472 rows.
+- `data/processed/papers.csv`: paper information, including publication year
+- `data/processed/paper_topics.csv`: paper-label relationships, with 190,472 rows in the main dataset
 
-| `topic_source` | Meaning |
+The `topic_source` column has three types of labels:
+
+| Value | Meaning |
 |---|---|
-| `primary_topic` | The paper's main OpenAlex topic |
-| `topic` | Its other OpenAlex topics |
-| `keyword` | OpenAlex keywords |
+| `primary_topic` | Main Topic of a paper |
+| `topic` | Other Topics assigned by OpenAlex |
+| `keyword` | Keyword assigned to a paper |
 
-## Building transactions
+I treated one paper as one **transaction**, using the set of unique labels linked by `paper_id`. Topics (`primary_topic` + `topic`) and Keywords (`keyword`) were analyzed separately because their label distributions are different.
 
-Each transaction is the set of labels for one paper.
+A simple example of building Topic transactions is:
 
 ```python
 import pandas as pd
 
 labels = pd.read_csv("data/processed/paper_topics.csv", keep_default_na=False)
-topics = labels[labels["topic_source"].isin(["topic", "primary_topic"])]
+topics = labels[labels["topic_source"].isin(["primary_topic", "topic"])]
 transactions = topics.groupby("paper_id")["topic"].agg(set)
 ```
 
-Keep keywords and topics apart unless you have a stated reason to combine them. They are different systems. A keyword and a topic with identical text are still separate labels.
+The full pipeline also uses `papers.csv` so that papers without labels are included in the total number of transactions.
 
-## Planned association mining
+## 3. How I analyzed the data
 
-1. Choose and justify a label source.
-2. Find frequent itemsets with Apriori.
-3. Generate rules, with Support, Confidence and Lift.
-4. Repeat across a range of minimum support values.
+I divided the data into two periods:
 
-## Temporal evaluation
-
-| Period | Years | Role |
+| Period | Years | Purpose |
 |---|---|---|
-| Discovery | 2019–2023 | Mine rules and tune thresholds |
-| Held-out | 2024–2025 | Evaluate only, with no tuning |
+| Discovery | 2019–2023 | Find frequent itemsets and association rules |
+| Validation | 2024–2025 | Check existing rules without adjusting the thresholds |
 
-**Baseline:** permute labels across papers while keeping each label's frequency, then mine again to see how many rules appear by chance.
+The main steps were to prepare transactions, run Apriori, generate rules, compare several Minimum Support values, and evaluate the rules on the later period. I also ran three randomized comparisons to check how many rules appear when label connections are shuffled while paper-level label counts and label frequencies are preserved.
 
-## Expected outputs
+The main Topics experiment used Minimum Support **0.5%**, Minimum Confidence **40%**, Minimum Lift **1.0**, and maximum itemset size **3**. Keywords were analyzed with a lower Minimum Support of **0.1%**.
 
-Save to `results/` in this workspace.
+## 4. How to run
 
-**Tables:** `frequent_itemsets.csv`, `association_rules.csv`, `min_support_sensitivity.csv`, `temporal_rule_validation.csv`, `baseline_comparison.csv`
+Run these commands from the repository root after installing dependencies and the full GitHub Release dataset:
 
-**Figures:** `support_confidence_scatter.png`, `rule_network.png`, `min_support_sensitivity.png`, `rule_persistence.png`
+```bash
+python -m pip install -r requirements.txt
+python -m src.shared.dataset_comparison --verify
+python -m pytest team/02_association_rules/tests -q
+python team/02_association_rules/src/apriori_pipeline.py --dataset main --label-source topics
+python team/02_association_rules/src/apriori_pipeline.py --dataset main --label-source keywords
+```
 
-## Connection to the shared pipeline
+For a quick test using the sample dataset:
 
-Label extraction lives in `src/shared/preprocessing.py`. Build transactions in this workspace's `src/`, and do not edit labels in the shared data. If you normalize labels, keep the mapping in this workspace and document it.
+```bash
+python team/02_association_rules/src/apriori_pipeline.py --dataset pilot_700
+```
 
-## Watch out for
+Please read [`HOW_TO_RUN.md`](HOW_TO_RUN.md) for the dataset installation instructions, parameters, output files, and Git workflow.
 
-Full details are in `docs/dataset_suitability.md`.
+## 5. Main results
 
-- **Keywords need low support.** 63.6% appear only once. 145 keyword pairs reach 0.1% support (20 papers), and none reaches 0.5%.
-- **Topics are stronger.** 104 topic pairs reach 0.5% support, and that count held steady as the dataset grew.
-- **Every paper has exactly 3 topics.** Topic-only itemsets cannot exceed size 3, and a pair may reflect the classifier as much as real overlap.
-- **Keyword counts rise over time,** from 6.18 per paper in 2019 to 7.03 in 2025, so raw support is not comparable across years.
-- **Labels are current.** A 2019 paper's label was assigned recently, which limits claims about what changed when.
-- **Counts by year are fixed at 2,858.** Topic shares within a year are usable, with a margin of about ±0.4 points at a 1% share. Paper counts cannot show growth.
-- **For growth, use the population tables** in `results/tables/`, such as `population_by_topic_year.csv`. They count every matching work, so they have no sampling error. `docs/data_collection.md` explains which source answers which question.
-- **The discovery period is 2.5 times larger than the held-out period,** so compare rates, not counts.
+These results are from the **20,006-paper dataset**, not the smaller test data.
+
+| Result | Topics | Keywords |
+|---|---:|---:|
+| Frequent itemsets | 219 | 920 |
+| Association rules | 78 | 47 |
+| Rules still meeting the thresholds in 2024–2025 | 58 | 19 |
+| Retained ratio | 74.36% | 40.43% |
+
+One example of the Topic rules was **Topic Modeling → Natural Language Processing Techniques** (Support 6.21%, Confidence 48.98%, Lift 6.09). For Keywords, one example was **collaborative filtering → recommender systems** (Support 0.48%, Confidence 54.84%, Lift 31.86).
+
+The analysis suggests that several Topics appear together consistently across the two periods. However, association rules do not show a cause-and-effect relationship, and the retained ratio should not be called prediction accuracy.
+
+## 6. My folder and output files
+
+- Main code: `src/apriori_pipeline.py`
+- Tests: `tests/`
+- Optional notebook: `notebooks/Apriori_Analysis.ipynb`
+- Topic results: `results/`
+- Keyword results: `results/keywords/`
+- Korean analysis report: [`APRIORI_REPORT.md`](APRIORI_REPORT.md)
+
+The generated outputs include `frequent_itemsets.csv`, `association_rules.csv`, `temporal_rule_validation.csv`, `baseline_comparison.csv`, `min_support_sensitivity.csv`, and several graphs in PNG format.
+
+## 7. Limitations and status
+
+OpenAlex provides three Topics per paper, so some Topic relationships may be affected by its classification system. Also, current labels are applied to older papers. Since the dataset has exactly 2,858 sampled papers each year, the sample counts cannot be used to calculate the growth of all AI research papers.
+
+I kept the changes within `team/02_association_rules/` and did not edit shared input files.
+
+**Current status:** The Apriori implementation, analysis, and tests on the main dataset are complete. The Pull Request and final submission have not been completed yet.

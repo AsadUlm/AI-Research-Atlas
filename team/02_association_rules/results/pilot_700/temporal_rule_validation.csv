@@ -1,0 +1,121 @@
+﻿antecedent,consequent,discovery_count,discovery_support,discovery_confidence,discovery_lift,heldout_count,heldout_support,heldout_confidence,heldout_lift,persistent
+Advanced Graph Neural Networks | Complex Network Analysis Techniques,Graph Theory and Algorithms,3,0.006,1.0,125.0,0,0.0,0.0,0.0,False
+Graph Theory and Algorithms,Advanced Graph Neural Networks | Complex Network Analysis Techniques,3,0.006,0.75,125.0,0,0.0,0.0,0.0,False
+Distributed Control Multi-Agent Systems,Modular Robots and Swarm Intelligence,4,0.008,1.0,83.33333333333333,0,0.0,0.0,0.0,False
+Modular Robots and Swarm Intelligence,Distributed Control Multi-Agent Systems,4,0.008,0.6666666666666666,83.33333333333333,0,0.0,0.0,0.0,False
+Graph Theory and Algorithms,Advanced Graph Neural Networks,4,0.008,1.0,55.55555555555556,3,0.015,1.0,66.66666666666667,True
+Advanced Algebra and Logic,"Logic, Reasoning, and Knowledge",3,0.006,1.0,55.55555555555556,0,0.0,0.0,0.0,False
+Complex Network Analysis Techniques | Graph Theory and Algorithms,Advanced Graph Neural Networks,3,0.006,1.0,55.55555555555556,0,0.0,0.0,0.0,False
+Advanced Graph Neural Networks,Graph Theory and Algorithms,4,0.008,0.4444444444444444,55.55555555555555,3,0.015,1.0,66.66666666666667,True
+Advanced Graph Neural Networks | Graph Theory and Algorithms,Complex Network Analysis Techniques,3,0.006,0.75,53.57142857142857,0,0.0,0.0,0.0,False
+Graph Theory and Algorithms,Complex Network Analysis Techniques,3,0.006,0.75,53.57142857142857,0,0.0,0.0,0.0,False
+Complex Network Analysis Techniques,Advanced Graph Neural Networks | Graph Theory and Algorithms,3,0.006,0.42857142857142855,53.57142857142857,0,0.0,0.0,0.0,False
+Complex Network Analysis Techniques,Graph Theory and Algorithms,3,0.006,0.42857142857142855,53.57142857142857,0,0.0,0.0,0.0,False
+Advanced Neural Network Applications | Handwritten Text Recognition Techniques,Vehicle License Plate Recognition,5,0.01,0.8333333333333334,52.083333333333336,0,0.0,0.0,0.0,False
+Vehicle License Plate Recognition,Advanced Neural Network Applications | Handwritten Text Recognition Techniques,5,0.01,0.625,52.083333333333336,0,0.0,0.0,0.0,False
+Speech and Audio Processing,Speech Recognition and Synthesis,6,0.012,1.0,50.0,5,0.025,1.0,25.0,True
+Speech Recognition and Synthesis,Speech and Audio Processing,6,0.012,0.6,50.0,5,0.025,0.625,25.0,True
+Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications,Bayesian Methods and Mixture Models,3,0.006,0.6,42.857142857142854,1,0.005,0.5,100.0,True
+Innovative Human-Technology Interaction,Social Robot Interaction and HRI,3,0.006,0.6,42.857142857142854,0,0.0,0.0,0.0,False
+Bayesian Methods and Mixture Models,Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications,3,0.006,0.42857142857142855,42.857142857142854,1,0.005,1.0,100.0,True
+Social Robot Interaction and HRI,Innovative Human-Technology Interaction,3,0.006,0.42857142857142855,42.857142857142854,0,0.0,0.0,0.0,False
+Sparse and Compressive Sensing Techniques,Stochastic Gradient Optimization Techniques,3,0.006,1.0,41.666666666666664,0,0.0,0.0,0.0,False
+Biomedical Text Mining and Ontologies,Semantic Web and Ontologies,4,0.008,1.0,35.714285714285715,2,0.01,0.6666666666666666,66.66666666666666,True
+Bayesian Methods and Mixture Models,Advanced Clustering Algorithms Research,7,0.014,1.0,31.25,1,0.005,1.0,100.0,True
+AI in Service Interactions,Speech and dialogue systems,3,0.006,1.0,31.25,0,0.0,0.0,0.0,False
+Bayesian Methods and Mixture Models | Data Mining and Machine Learning Applications,Advanced Clustering Algorithms Research,3,0.006,1.0,31.25,1,0.005,1.0,100.0,True
+Advanced Clustering Algorithms Research,Bayesian Methods and Mixture Models,7,0.014,0.4375,31.25,1,0.005,0.5,100.0,True
+Security and Verification in Computing,Adversarial Robustness in Machine Learning,4,0.008,1.0,29.41176470588235,1,0.005,1.0,25.0,True
+Misinformation and Its Impacts | Sentiment Analysis and Opinion Mining,Hate Speech and Cyberbullying Detection,3,0.006,1.0,29.41176470588235,0,0.0,0.0,0.0,False
+Vehicle License Plate Recognition,Handwritten Text Recognition Techniques,8,0.016,1.0,26.315789473684212,0,0.0,0.0,0.0,False
+Advanced Neural Network Applications | Vehicle License Plate Recognition,Handwritten Text Recognition Techniques,5,0.01,1.0,26.315789473684212,0,0.0,0.0,0.0,False
+Biometric Identification and Security | Face and Expression Recognition,Face recognition and analysis,3,0.006,1.0,26.315789473684212,1,0.005,1.0,66.66666666666667,True
+Handwritten Text Recognition Techniques,Vehicle License Plate Recognition,8,0.016,0.42105263157894735,26.31578947368421,0,0.0,0.0,0.0,False
+Misinformation and Its Impacts,Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining,3,0.006,0.6,25.0,0,0.0,0.0,0.0,False
+Complex Network Analysis Techniques,Advanced Graph Neural Networks,3,0.006,0.42857142857142855,23.80952380952381,0,0.0,0.0,0.0,False
+Ergonomics and Musculoskeletal Disorders,Human Pose and Action Recognition,3,0.006,1.0,23.809523809523807,0,0.0,0.0,0.0,False
+Misinformation and Its Impacts,Hate Speech and Cyberbullying Detection,4,0.008,0.8,23.52941176470588,0,0.0,0.0,0.0,False
+Information Retrieval and Search Behavior,Advanced Bandit Algorithms Research | Recommender Systems and Techniques,5,0.01,0.4166666666666667,23.148148148148152,2,0.01,0.4,40.0,True
+Advanced Bandit Algorithms Research | Recommender Systems and Techniques,Information Retrieval and Search Behavior,5,0.01,0.5555555555555556,23.14814814814815,2,0.01,1.0,40.0,True
+Video Analysis and Summarization,Image Retrieval and Classification Techniques,3,0.006,0.6,23.076923076923077,0,0.0,0.0,0.0,False
+Cognitive Computing and Networks,Neural Networks and Applications,3,0.006,0.75,22.058823529411764,0,0.0,0.0,0.0,False
+"Digitalization, Law, and Regulation",Ethics and Social Impacts of AI,3,0.006,1.0,20.833333333333332,2,0.01,1.0,12.5,True
+3D Surveying and Cultural Heritage,Robotics and Sensor-Based Localization,3,0.006,0.5,20.833333333333332,3,0.015,1.0,22.22222222222222,True
+Hand Gesture Recognition Systems,Human Pose and Action Recognition,5,0.01,0.8333333333333334,19.841269841269842,1,0.005,0.5,33.333333333333336,True
+Robotic Mechanisms and Dynamics,Robot Manipulation and Learning,4,0.008,0.5,19.23076923076923,3,0.015,0.6,10.0,True
+Reinforcement Learning in Robotics | Robotics and Sensor-Based Localization,Robotic Path Planning Algorithms,3,0.006,0.6,18.75,0,0.0,0.0,0.0,False
+Reinforcement Learning in Robotics | Robotic Path Planning Algorithms,Robotics and Sensor-Based Localization,3,0.006,0.42857142857142855,17.857142857142854,0,0.0,0.0,0.0,False
+Video Analysis and Summarization,Multimodal Machine Learning Applications,3,0.006,0.6,16.666666666666668,2,0.01,1.0,11.11111111111111,True
+Information Retrieval and Search Behavior | Recommender Systems and Techniques,Advanced Bandit Algorithms Research,5,0.01,0.5,16.666666666666668,2,0.01,0.5,50.0,True
+Advanced Bandit Algorithms Research | Information Retrieval and Search Behavior,Recommender Systems and Techniques,5,0.01,1.0,16.129032258064516,2,0.01,1.0,25.0,True
+Biometric Identification and Security,Face recognition and analysis,6,0.012,0.6,15.789473684210526,1,0.005,0.5,33.333333333333336,True
+Biometric Identification and Security | Face recognition and analysis,Face and Expression Recognition,3,0.006,0.5,13.88888888888889,1,0.005,1.0,66.66666666666667,True
+Information Retrieval and Search Behavior,Advanced Bandit Algorithms Research,5,0.01,0.4166666666666667,13.88888888888889,2,0.01,0.4,40.0,True
+Information Retrieval and Search Behavior,Recommender Systems and Techniques,10,0.02,0.8333333333333334,13.440860215053764,4,0.02,0.8,20.0,True
+Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models,Data Mining and Machine Learning Applications,3,0.006,0.42857142857142855,13.392857142857142,1,0.005,1.0,33.333333333333336,True
+Bayesian Methods and Mixture Models,Data Mining and Machine Learning Applications,3,0.006,0.42857142857142855,13.392857142857142,1,0.005,1.0,33.333333333333336,True
+Adaptive Dynamic Programming Control,Reinforcement Learning in Robotics,7,0.014,1.0,12.5,1,0.005,1.0,14.285714285714285,True
+Robotic Path Planning Algorithms | Robotics and Sensor-Based Localization,Reinforcement Learning in Robotics,3,0.006,1.0,12.5,0,0.0,0.0,0.0,False
+"Syntax, Semantics, Linguistic Variation",Natural Language Processing Techniques,7,0.014,1.0,12.195121951219512,1,0.005,1.0,8.333333333333334,True
+Mobile and Web Applications,Recommender Systems and Techniques,3,0.006,0.75,12.096774193548388,0,0.0,0.0,0.0,False
+Advanced Vision and Imaging,Video Surveillance and Tracking Methods,5,0.01,0.45454545454545453,11.961722488038278,0,0.0,0.0,0.0,False
+Human Pose and Action Recognition,Context-Aware Activity Recognition Systems,9,0.018,0.42857142857142855,11.904761904761905,1,0.005,0.3333333333333333,8.333333333333332,False
+Context-Aware Activity Recognition Systems,Human Pose and Action Recognition,9,0.018,0.5,11.904761904761903,1,0.005,0.125,8.333333333333334,False
+Hate Speech and Cyberbullying Detection | Misinformation and Its Impacts,Sentiment Analysis and Opinion Mining,3,0.006,0.75,11.71875,0,0.0,0.0,0.0,False
+Face and Expression Recognition,Face recognition and analysis,8,0.016,0.4444444444444444,11.695906432748538,2,0.01,0.6666666666666666,44.44444444444444,True
+Face recognition and analysis,Face and Expression Recognition,8,0.016,0.42105263157894735,11.695906432748538,2,0.01,0.6666666666666666,44.44444444444444,True
+Information Retrieval and Data Mining,Recommender Systems and Techniques,5,0.01,0.7142857142857143,11.520737327188941,2,0.01,1.0,25.0,True
+Image Retrieval and Classification Techniques,Advanced Image and Video Retrieval Techniques,7,0.014,0.5384615384615384,11.217948717948717,1,0.005,0.3333333333333333,9.523809523809522,False
+Hate Speech and Cyberbullying Detection,Sentiment Analysis and Opinion Mining,12,0.024,0.7058823529411765,11.029411764705882,3,0.015,0.6,17.142857142857142,True
+Hate Speech and Cyberbullying Detection | Topic Modeling,Sentiment Analysis and Opinion Mining,5,0.01,0.625,9.765625,3,0.015,1.0,28.57142857142857,True
+Advanced Bandit Algorithms Research,Recommender Systems and Techniques,9,0.018,0.6,9.67741935483871,2,0.01,1.0,25.0,True
+Online Learning and Analytics,Recommender Systems and Techniques,3,0.006,0.6,9.67741935483871,1,0.005,1.0,25.0,True
+Simulation Techniques and Applications,Reinforcement Learning in Robotics,3,0.006,0.75,9.375,0,0.0,0.0,0.0,False
+Misinformation and Its Impacts,Sentiment Analysis and Opinion Mining,3,0.006,0.6,9.375,0,0.0,0.0,0.0,False
+Complex Network Analysis Techniques,Recommender Systems and Techniques,4,0.008,0.5714285714285714,9.216589861751151,0,0.0,0.0,0.0,False
+Remote-Sensing Image Classification,Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,4,0.008,0.6666666666666666,8.547008547008547,0,0.0,0.0,0.0,False
+Advanced Text Analysis Techniques,Natural Language Processing Techniques | Topic Modeling,3,0.006,0.5,8.333333333333334,1,0.005,1.0,10.526315789473685,True
+Advanced Text Analysis Techniques | Natural Language Processing Techniques,Topic Modeling,3,0.006,1.0,7.8125,1,0.005,1.0,6.0606060606060606,True
+Multimodal Machine Learning Applications | Natural Language Processing Techniques,Topic Modeling,3,0.006,1.0,7.8125,6,0.03,1.0,6.0606060606060606,True
+Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies,Topic Modeling,3,0.006,1.0,7.8125,0,0.0,0.0,0.0,False
+Computational and Text Analysis Methods,Sentiment Analysis and Opinion Mining,3,0.006,0.5,7.8125,1,0.005,1.0,28.57142857142857,True
+Advanced Text Analysis Techniques | Topic Modeling,Natural Language Processing Techniques,3,0.006,0.6,7.317073170731707,1,0.005,1.0,8.333333333333334,True
+Advanced Neural Network Applications | Machine Learning and Data Classification,Domain Adaptation and Few-Shot Learning,9,0.018,0.8181818181818182,6.818181818181819,1,0.005,1.0,7.4074074074074066,True
+Advanced Neural Network Applications | Multimodal Machine Learning Applications,Domain Adaptation and Few-Shot Learning,4,0.008,0.8,6.666666666666667,0,0.0,0.0,0.0,False
+Advanced Neural Network Applications | Remote-Sensing Image Classification,Domain Adaptation and Few-Shot Learning,4,0.008,0.8,6.666666666666667,0,0.0,0.0,0.0,False
+Advanced Text Analysis Techniques,Topic Modeling,5,0.01,0.8333333333333334,6.510416666666667,1,0.005,1.0,6.0606060606060606,True
+Artificial Intelligence in Games,Reinforcement Learning in Robotics,6,0.012,0.5,6.25,2,0.01,1.0,14.285714285714285,True
+Advanced Text Analysis Techniques,Natural Language Processing Techniques,3,0.006,0.5,6.097560975609756,1,0.005,1.0,8.333333333333334,True
+Natural Language Processing Techniques | Sentiment Analysis and Opinion Mining,Topic Modeling,3,0.006,0.75,5.859375,0,0.0,0.0,0.0,False
+Advanced Bandit Algorithms Research,Reinforcement Learning in Robotics,7,0.014,0.4666666666666667,5.833333333333333,0,0.0,0.0,0.0,False
+Robot Manipulation and Learning,Reinforcement Learning in Robotics,6,0.012,0.46153846153846156,5.769230769230769,5,0.025,0.4166666666666667,5.952380952380952,True
+Natural Language Processing Techniques,Topic Modeling,30,0.06,0.7317073170731707,5.716463414634146,19,0.095,0.7916666666666666,4.797979797979798,True
+Topic Modeling,Natural Language Processing Techniques,30,0.06,0.46875,5.716463414634146,19,0.095,0.5757575757575758,4.7979797979797985,True
+Remote-Sensing Image Classification,Domain Adaptation and Few-Shot Learning,4,0.008,0.6666666666666666,5.555555555555555,0,0.0,0.0,0.0,False
+Smart Agriculture and AI,Advanced Neural Network Applications,7,0.014,1.0,5.4945054945054945,1,0.005,0.5,1.9607843137254901,True
+Advanced Image and Video Retrieval Techniques | Domain Adaptation and Few-Shot Learning,Advanced Neural Network Applications,6,0.012,1.0,5.4945054945054945,3,0.015,1.0,3.9215686274509802,True
+Domain Adaptation and Few-Shot Learning | Multimodal Machine Learning Applications,Advanced Neural Network Applications,4,0.008,1.0,5.4945054945054945,0,0.0,0.0,0.0,False
+Domain Adaptation and Few-Shot Learning | Remote-Sensing Image Classification,Advanced Neural Network Applications,4,0.008,1.0,5.4945054945054945,0,0.0,0.0,0.0,False
+Robotic Path Planning Algorithms,Reinforcement Learning in Robotics,7,0.014,0.4375,5.46875,2,0.01,0.3333333333333333,4.761904761904761,False
+Text and Document Classification Technologies,Topic Modeling,8,0.016,0.6666666666666666,5.208333333333333,0,0.0,0.0,0.0,False
+Robotics and Sensor-Based Localization,Reinforcement Learning in Robotics,5,0.01,0.4166666666666667,5.208333333333333,0,0.0,0.0,0.0,False
+Remote-Sensing Image Classification,Advanced Neural Network Applications,5,0.01,0.8333333333333334,4.578754578754579,3,0.015,1.0,3.9215686274509802,True
+Advanced Image and Video Retrieval Techniques | Advanced Neural Network Applications,Domain Adaptation and Few-Shot Learning,6,0.012,0.5454545454545454,4.545454545454545,3,0.015,0.5,3.7037037037037033,True
+Visual Attention and Saliency Detection,Advanced Neural Network Applications,9,0.018,0.8181818181818182,4.495504495504496,5,0.025,1.0,3.9215686274509802,True
+Medical Image Segmentation Techniques,Advanced Neural Network Applications,4,0.008,0.8,4.395604395604396,0,0.0,0.0,0.0,False
+Data Stream Mining Techniques,Domain Adaptation and Few-Shot Learning,3,0.006,0.5,4.166666666666667,1,0.005,1.0,7.4074074074074066,True
+Sentiment Analysis and Opinion Mining,Topic Modeling,17,0.034,0.53125,4.150390625,5,0.025,0.7142857142857143,4.329004329004329,True
+Domain Adaptation and Few-Shot Learning | Machine Learning and Data Classification,Advanced Neural Network Applications,9,0.018,0.75,4.120879120879121,1,0.005,0.5,1.9607843137254901,True
+Machine Learning and Data Classification,Domain Adaptation and Few-Shot Learning,12,0.024,0.48,4.0,2,0.01,0.5,3.7037037037037033,True
+Hate Speech and Cyberbullying Detection,Topic Modeling,8,0.016,0.47058823529411764,3.676470588235294,3,0.015,0.6,3.6363636363636362,True
+Generative Adversarial Networks and Image Synthesis,Domain Adaptation and Few-Shot Learning,7,0.014,0.4375,3.6458333333333335,3,0.015,0.25,1.8518518518518516,False
+Domain Adaptation and Few-Shot Learning,Advanced Neural Network Applications,39,0.078,0.65,3.5714285714285716,18,0.09,0.6666666666666666,2.61437908496732,True
+Advanced Neural Network Applications,Domain Adaptation and Few-Shot Learning,39,0.078,0.42857142857142855,3.571428571428571,18,0.09,0.35294117647058826,2.6143790849673203,False
+Multimodal Machine Learning Applications,Topic Modeling,8,0.016,0.4444444444444444,3.472222222222222,7,0.035,0.3888888888888889,2.356902356902357,False
+Autonomous Vehicle Technology and Safety,Advanced Neural Network Applications,5,0.01,0.625,3.4340659340659343,6,0.03,0.6666666666666666,2.61437908496732,True
+Handwritten Text Recognition Techniques | Vehicle License Plate Recognition,Advanced Neural Network Applications,5,0.01,0.625,3.4340659340659343,0,0.0,0.0,0.0,False
+Vehicle License Plate Recognition,Advanced Neural Network Applications,5,0.01,0.625,3.4340659340659343,1,0.005,1.0,3.9215686274509802,True
+Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining,Topic Modeling,5,0.01,0.4166666666666667,3.2552083333333335,3,0.015,1.0,6.0606060606060606,True
+Video Surveillance and Tracking Methods,Advanced Neural Network Applications,10,0.02,0.5263157894736842,2.891844997108155,5,0.025,1.0,3.9215686274509802,True
+Advanced Image and Video Retrieval Techniques,Advanced Neural Network Applications,11,0.022,0.4583333333333333,2.5183150183150182,6,0.03,0.8571428571428571,3.3613445378151257,True
+Machine Learning and Data Classification,Advanced Neural Network Applications,11,0.022,0.44,2.417582417582418,1,0.005,0.25,0.9803921568627451,False

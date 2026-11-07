@@ -1,0 +1,243 @@
+﻿size,itemset,count,support
+1,Advanced Neural Network Applications,91,0.182
+1,Topic Modeling,64,0.128
+1,Domain Adaptation and Few-Shot Learning,60,0.12
+1,Natural Language Processing Techniques,41,0.082
+1,Reinforcement Learning in Robotics,40,0.08
+1,Sentiment Analysis and Opinion Mining,32,0.064
+1,Recommender Systems and Techniques,31,0.062
+1,Machine Learning and Data Classification,25,0.05
+1,Advanced Image and Video Retrieval Techniques,24,0.048
+1,Ethics and Social Impacts of AI,24,0.048
+1,Human Pose and Action Recognition,21,0.042
+1,Face recognition and analysis,19,0.038
+1,Handwritten Text Recognition Techniques,19,0.038
+1,Video Surveillance and Tracking Methods,19,0.038
+1,Context-Aware Activity Recognition Systems,18,0.036
+1,Face and Expression Recognition,18,0.036
+1,Multimodal Machine Learning Applications,18,0.036
+1,Adversarial Robustness in Machine Learning,17,0.034
+1,Hate Speech and Cyberbullying Detection,17,0.034
+1,Neural Networks and Applications,17,0.034
+1,Advanced Clustering Algorithms Research,16,0.032
+1,Data Mining and Machine Learning Applications,16,0.032
+1,Generative Adversarial Networks and Image Synthesis,16,0.032
+1,Robotic Path Planning Algorithms,16,0.032
+1,Speech and dialogue systems,16,0.032
+1,Advanced Bandit Algorithms Research,15,0.03
+1,Semantic Web and Ontologies,14,0.028
+1,Explainable Artificial Intelligence (XAI),13,0.026
+1,Image Retrieval and Classification Techniques,13,0.026
+1,Robot Manipulation and Learning,13,0.026
+1,Artificial Intelligence in Games,12,0.024
+1,Information Retrieval and Search Behavior,12,0.024
+1,Robotics and Sensor-Based Localization,12,0.024
+1,Stochastic Gradient Optimization Techniques,12,0.024
+1,Text and Document Classification Technologies,12,0.024
+1,Advanced Vision and Imaging,11,0.022
+1,Artificial Intelligence Applications,11,0.022
+1,Visual Attention and Saliency Detection,11,0.022
+1,Biometric Identification and Security,10,0.02
+1,Speech Recognition and Synthesis,10,0.02
+1,Advanced Graph Neural Networks,9,0.018
+1,Control and Dynamics of Mobile Robots,9,0.018
+1,"Logic, Reasoning, and Knowledge",9,0.018
+1,Autonomous Vehicle Technology and Safety,8,0.016
+1,Emotion and Mood Recognition,8,0.016
+1,Machine Learning and Algorithms,8,0.016
+1,Robotic Mechanisms and Dynamics,8,0.016
+1,Robotics and Automated Systems,8,0.016
+1,Vehicle License Plate Recognition,8,0.016
+1,Adaptive Dynamic Programming Control,7,0.014
+1,Bayesian Methods and Mixture Models,7,0.014
+1,Complex Network Analysis Techniques,7,0.014
+1,Information Retrieval and Data Mining,7,0.014
+1,Machine Learning and ELM,7,0.014
+1,Robotic Locomotion and Control,7,0.014
+1,Smart Agriculture and AI,7,0.014
+1,Social Robot Interaction and HRI,7,0.014
+1,"Syntax, Semantics, Linguistic Variation",7,0.014
+1,3D Surveying and Cultural Heritage,6,0.012
+1,Advanced Text Analysis Techniques,6,0.012
+1,Computational and Text Analysis Methods,6,0.012
+1,Data Stream Mining Techniques,6,0.012
+1,Gaussian Processes and Bayesian Inference,6,0.012
+1,Hand Gesture Recognition Systems,6,0.012
+1,Modular Robots and Swarm Intelligence,6,0.012
+1,Multi-Agent Systems and Negotiation,6,0.012
+1,Privacy-Preserving Technologies in Data,6,0.012
+1,Remote-Sensing Image Classification,6,0.012
+1,Speech and Audio Processing,6,0.012
+1,AI-based Problem Solving and Planning,5,0.01
+1,Cybernetics and Technology in Society,5,0.01
+1,Innovative Human-Technology Interaction,5,0.01
+1,Medical Image Segmentation Techniques,5,0.01
+1,Metaheuristic Optimization Algorithms Research,5,0.01
+1,Misinformation and Its Impacts,5,0.01
+1,Online Learning and Analytics,5,0.01
+1,Statistical Methods and Inference,5,0.01
+1,Video Analysis and Summarization,5,0.01
+1,3D Shape Modeling and Analysis,4,0.008
+1,Anomaly Detection Techniques and Applications,4,0.008
+1,Artificial Intelligence in Healthcare and Education,4,0.008
+1,Bayesian Modeling and Causal Inference,4,0.008
+1,Biomedical Text Mining and Ontologies,4,0.008
+1,Cognitive Computing and Networks,4,0.008
+1,Computer Graphics and Visualization Techniques,4,0.008
+1,Data Quality and Management,4,0.008
+1,Distributed Control Multi-Agent Systems,4,0.008
+1,Graph Theory and Algorithms,4,0.008
+1,Imbalanced Data Classification Techniques,4,0.008
+1,Mobile and Web Applications,4,0.008
+1,Model Reduction and Neural Networks,4,0.008
+1,Prosthetics and Rehabilitation Robotics,4,0.008
+1,Security and Verification in Computing,4,0.008
+1,Simulation Techniques and Applications,4,0.008
+1,Software Testing and Debugging Techniques,4,0.008
+1,AI in Service Interactions,3,0.006
+1,Advanced Algebra and Logic,3,0.006
+1,Advanced Database Systems and Queries,3,0.006
+1,Digital Marketing and Social Media,3,0.006
+1,Digital Media Forensic Detection,3,0.006
+1,"Digitalization, Law, and Regulation",3,0.006
+1,Ergonomics and Musculoskeletal Disorders,3,0.006
+1,Fault Detection and Control Systems,3,0.006
+1,Fuzzy Logic and Control Systems,3,0.006
+1,Human Mobility and Location-Based Analysis,3,0.006
+1,Human Motion and Animation,3,0.006
+1,Human-Automation Interaction and Safety,3,0.006
+1,Industrial Vision Systems and Defect Detection,3,0.006
+1,Infrastructure Maintenance and Monitoring,3,0.006
+1,Internet of Things and AI,3,0.006
+1,IoT-based Smart Home Systems,3,0.006
+1,Model-Driven Software Engineering Techniques,3,0.006
+1,Second Language Acquisition and Learning,3,0.006
+1,Sparse and Compressive Sensing Techniques,3,0.006
+1,Statistical Methods and Applications,3,0.006
+2,Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,39,0.078
+2,Natural Language Processing Techniques | Topic Modeling,30,0.06
+2,Sentiment Analysis and Opinion Mining | Topic Modeling,17,0.034
+2,Domain Adaptation and Few-Shot Learning | Machine Learning and Data Classification,12,0.024
+2,Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining,12,0.024
+2,Advanced Image and Video Retrieval Techniques | Advanced Neural Network Applications,11,0.022
+2,Advanced Neural Network Applications | Machine Learning and Data Classification,11,0.022
+2,Advanced Neural Network Applications | Video Surveillance and Tracking Methods,10,0.02
+2,Information Retrieval and Search Behavior | Recommender Systems and Techniques,10,0.02
+2,Advanced Bandit Algorithms Research | Recommender Systems and Techniques,9,0.018
+2,Advanced Neural Network Applications | Visual Attention and Saliency Detection,9,0.018
+2,Context-Aware Activity Recognition Systems | Human Pose and Action Recognition,9,0.018
+2,Face and Expression Recognition | Face recognition and analysis,8,0.016
+2,Handwritten Text Recognition Techniques | Vehicle License Plate Recognition,8,0.016
+2,Hate Speech and Cyberbullying Detection | Topic Modeling,8,0.016
+2,Multimodal Machine Learning Applications | Topic Modeling,8,0.016
+2,Text and Document Classification Technologies | Topic Modeling,8,0.016
+2,Adaptive Dynamic Programming Control | Reinforcement Learning in Robotics,7,0.014
+2,Advanced Bandit Algorithms Research | Reinforcement Learning in Robotics,7,0.014
+2,Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models,7,0.014
+2,Advanced Image and Video Retrieval Techniques | Image Retrieval and Classification Techniques,7,0.014
+2,Advanced Neural Network Applications | Smart Agriculture and AI,7,0.014
+2,Domain Adaptation and Few-Shot Learning | Generative Adversarial Networks and Image Synthesis,7,0.014
+2,Domain Adaptation and Few-Shot Learning | Reinforcement Learning in Robotics,7,0.014
+2,"Natural Language Processing Techniques | Syntax, Semantics, Linguistic Variation",7,0.014
+2,Reinforcement Learning in Robotics | Robotic Path Planning Algorithms,7,0.014
+2,Advanced Image and Video Retrieval Techniques | Domain Adaptation and Few-Shot Learning,6,0.012
+2,Advanced Neural Network Applications | Handwritten Text Recognition Techniques,6,0.012
+2,Artificial Intelligence in Games | Reinforcement Learning in Robotics,6,0.012
+2,Biometric Identification and Security | Face recognition and analysis,6,0.012
+2,Natural Language Processing Techniques | Speech and dialogue systems,6,0.012
+2,Reinforcement Learning in Robotics | Robot Manipulation and Learning,6,0.012
+2,Speech Recognition and Synthesis | Speech and Audio Processing,6,0.012
+2,Speech and dialogue systems | Topic Modeling,6,0.012
+2,Advanced Bandit Algorithms Research | Information Retrieval and Search Behavior,5,0.01
+2,Advanced Clustering Algorithms Research | Data Mining and Machine Learning Applications,5,0.01
+2,Advanced Neural Network Applications | Autonomous Vehicle Technology and Safety,5,0.01
+2,Advanced Neural Network Applications | Face recognition and analysis,5,0.01
+2,Advanced Neural Network Applications | Multimodal Machine Learning Applications,5,0.01
+2,Advanced Neural Network Applications | Remote-Sensing Image Classification,5,0.01
+2,Advanced Neural Network Applications | Vehicle License Plate Recognition,5,0.01
+2,Advanced Text Analysis Techniques | Topic Modeling,5,0.01
+2,Advanced Vision and Imaging | Video Surveillance and Tracking Methods,5,0.01
+2,Hand Gesture Recognition Systems | Human Pose and Action Recognition,5,0.01
+2,Handwritten Text Recognition Techniques | Topic Modeling,5,0.01
+2,Information Retrieval and Data Mining | Recommender Systems and Techniques,5,0.01
+2,Reinforcement Learning in Robotics | Robotics and Sensor-Based Localization,5,0.01
+2,Advanced Clustering Algorithms Research | Face and Expression Recognition,4,0.008
+2,Advanced Graph Neural Networks | Graph Theory and Algorithms,4,0.008
+2,Advanced Neural Network Applications | Adversarial Robustness in Machine Learning,4,0.008
+2,Advanced Neural Network Applications | Medical Image Segmentation Techniques,4,0.008
+2,Adversarial Robustness in Machine Learning | Security and Verification in Computing,4,0.008
+2,Biomedical Text Mining and Ontologies | Semantic Web and Ontologies,4,0.008
+2,Complex Network Analysis Techniques | Recommender Systems and Techniques,4,0.008
+2,Distributed Control Multi-Agent Systems | Modular Robots and Swarm Intelligence,4,0.008
+2,Domain Adaptation and Few-Shot Learning | Multimodal Machine Learning Applications,4,0.008
+2,Domain Adaptation and Few-Shot Learning | Remote-Sensing Image Classification,4,0.008
+2,Ethics and Social Impacts of AI | Explainable Artificial Intelligence (XAI),4,0.008
+2,Ethics and Social Impacts of AI | Hate Speech and Cyberbullying Detection,4,0.008
+2,Hate Speech and Cyberbullying Detection | Misinformation and Its Impacts,4,0.008
+2,Human Pose and Action Recognition | Video Surveillance and Tracking Methods,4,0.008
+2,Natural Language Processing Techniques | Sentiment Analysis and Opinion Mining,4,0.008
+2,Robot Manipulation and Learning | Robotic Mechanisms and Dynamics,4,0.008
+2,Semantic Web and Ontologies | Topic Modeling,4,0.008
+2,3D Surveying and Cultural Heritage | Robotics and Sensor-Based Localization,3,0.006
+2,AI in Service Interactions | Speech and dialogue systems,3,0.006
+2,"Advanced Algebra and Logic | Logic, Reasoning, and Knowledge",3,0.006
+2,Advanced Graph Neural Networks | Complex Network Analysis Techniques,3,0.006
+2,Advanced Image and Video Retrieval Techniques | Face and Expression Recognition,3,0.006
+2,Advanced Image and Video Retrieval Techniques | Visual Attention and Saliency Detection,3,0.006
+2,Advanced Neural Network Applications | Explainable Artificial Intelligence (XAI),3,0.006
+2,Advanced Neural Network Applications | Generative Adversarial Networks and Image Synthesis,3,0.006
+2,Advanced Neural Network Applications | Image Retrieval and Classification Techniques,3,0.006
+2,Advanced Neural Network Applications | Neural Networks and Applications,3,0.006
+2,Advanced Neural Network Applications | Stochastic Gradient Optimization Techniques,3,0.006
+2,Advanced Text Analysis Techniques | Natural Language Processing Techniques,3,0.006
+2,Advanced Vision and Imaging | Robotics and Sensor-Based Localization,3,0.006
+2,Adversarial Robustness in Machine Learning | Domain Adaptation and Few-Shot Learning,3,0.006
+2,Artificial Intelligence Applications | Artificial Intelligence in Games,3,0.006
+2,Artificial Intelligence Applications | Ethics and Social Impacts of AI,3,0.006
+2,Bayesian Methods and Mixture Models | Data Mining and Machine Learning Applications,3,0.006
+2,Biometric Identification and Security | Face and Expression Recognition,3,0.006
+2,Biometric Identification and Security | Handwritten Text Recognition Techniques,3,0.006
+2,Cognitive Computing and Networks | Neural Networks and Applications,3,0.006
+2,Complex Network Analysis Techniques | Graph Theory and Algorithms,3,0.006
+2,Computational and Text Analysis Methods | Sentiment Analysis and Opinion Mining,3,0.006
+2,Data Stream Mining Techniques | Domain Adaptation and Few-Shot Learning,3,0.006
+2,"Digitalization, Law, and Regulation | Ethics and Social Impacts of AI",3,0.006
+2,Domain Adaptation and Few-Shot Learning | Machine Learning and Algorithms,3,0.006
+2,Domain Adaptation and Few-Shot Learning | Natural Language Processing Techniques,3,0.006
+2,Domain Adaptation and Few-Shot Learning | Video Surveillance and Tracking Methods,3,0.006
+2,Emotion and Mood Recognition | Sentiment Analysis and Opinion Mining,3,0.006
+2,Ergonomics and Musculoskeletal Disorders | Human Pose and Action Recognition,3,0.006
+2,Ethics and Social Impacts of AI | Topic Modeling,3,0.006
+2,Face and Expression Recognition | Image Retrieval and Classification Techniques,3,0.006
+2,Image Retrieval and Classification Techniques | Multimodal Machine Learning Applications,3,0.006
+2,Image Retrieval and Classification Techniques | Video Analysis and Summarization,3,0.006
+2,Innovative Human-Technology Interaction | Social Robot Interaction and HRI,3,0.006
+2,Machine Learning and Algorithms | Machine Learning and Data Classification,3,0.006
+2,Misinformation and Its Impacts | Sentiment Analysis and Opinion Mining,3,0.006
+2,Mobile and Web Applications | Recommender Systems and Techniques,3,0.006
+2,Multimodal Machine Learning Applications | Natural Language Processing Techniques,3,0.006
+2,Multimodal Machine Learning Applications | Video Analysis and Summarization,3,0.006
+2,Neural Networks and Applications | Stochastic Gradient Optimization Techniques,3,0.006
+2,Online Learning and Analytics | Recommender Systems and Techniques,3,0.006
+2,Reinforcement Learning in Robotics | Simulation Techniques and Applications,3,0.006
+2,Robot Manipulation and Learning | Robotics and Automated Systems,3,0.006
+2,Robotic Path Planning Algorithms | Robotics and Sensor-Based Localization,3,0.006
+2,Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies,3,0.006
+2,Sparse and Compressive Sensing Techniques | Stochastic Gradient Optimization Techniques,3,0.006
+2,Speech Recognition and Synthesis | Topic Modeling,3,0.006
+3,Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning | Machine Learning and Data Classification,9,0.018
+3,Advanced Image and Video Retrieval Techniques | Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning,6,0.012
+3,Advanced Bandit Algorithms Research | Information Retrieval and Search Behavior | Recommender Systems and Techniques,5,0.01
+3,Advanced Neural Network Applications | Handwritten Text Recognition Techniques | Vehicle License Plate Recognition,5,0.01
+3,Hate Speech and Cyberbullying Detection | Sentiment Analysis and Opinion Mining | Topic Modeling,5,0.01
+3,Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning | Multimodal Machine Learning Applications,4,0.008
+3,Advanced Neural Network Applications | Domain Adaptation and Few-Shot Learning | Remote-Sensing Image Classification,4,0.008
+3,Advanced Clustering Algorithms Research | Bayesian Methods and Mixture Models | Data Mining and Machine Learning Applications,3,0.006
+3,Advanced Graph Neural Networks | Complex Network Analysis Techniques | Graph Theory and Algorithms,3,0.006
+3,Advanced Text Analysis Techniques | Natural Language Processing Techniques | Topic Modeling,3,0.006
+3,Biometric Identification and Security | Face and Expression Recognition | Face recognition and analysis,3,0.006
+3,Hate Speech and Cyberbullying Detection | Misinformation and Its Impacts | Sentiment Analysis and Opinion Mining,3,0.006
+3,Multimodal Machine Learning Applications | Natural Language Processing Techniques | Topic Modeling,3,0.006
+3,Natural Language Processing Techniques | Sentiment Analysis and Opinion Mining | Topic Modeling,3,0.006
+3,Reinforcement Learning in Robotics | Robotic Path Planning Algorithms | Robotics and Sensor-Based Localization,3,0.006
+3,Sentiment Analysis and Opinion Mining | Text and Document Classification Technologies | Topic Modeling,3,0.006

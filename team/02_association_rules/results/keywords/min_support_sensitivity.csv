@@ -1,0 +1,4 @@
+﻿min_support,min_count,n_frequent_itemsets,n_frequent_pairs,n_frequent_triplets,n_rules
+0.0005,8,2329,531,42,204
+0.001,15,920,124,5,47
+0.002,29,348,21,0,8
