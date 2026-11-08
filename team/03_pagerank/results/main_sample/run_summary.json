@@ -1,0 +1,44 @@
+{
+  "graph": "main_sample",
+  "note": "Statistics only. The random sample is too sparse for PageRank.",
+  "dataset_version": "atlas-v1.0-20k",
+  "inputs": {
+    "data/processed/papers.csv": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3",
+    "data/processed/citation_edges.csv": "848d5400ddd7a417dcbe9dd54991aba3b296cda150bdbadc1a953d73d232e588"
+  },
+  "edge_direction": "citing -> cited",
+  "variants": {
+    "full": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": false
+    },
+    "no_time_inverted": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": true,
+      "largest_component_only": false
+    },
+    "largest_component": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": true
+    },
+    "without_external": {
+      "include_external": false,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": false
+    }
+  },
+  "cutoff": "2023-12-31",
+  "python": "3.12.13",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1"
+}
