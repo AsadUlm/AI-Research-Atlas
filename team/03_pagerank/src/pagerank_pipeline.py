@@ -39,6 +39,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import matplotlib.ticker  # noqa: F401  (used as matplotlib.ticker)
 import numpy as np
 import pandas as pd
 
@@ -229,13 +230,14 @@ def plot_core_network(graph, scores, title, path, n_core: int = 60) -> None:
     sizes = 12 + 140 * indeg / max(indeg.max(), 1)
     ax.scatter(x, y, s=sizes, color=BLUE, edgecolors="#fcfcfb", linewidths=1, zorder=3)
     for i in range(min(5, len(core))):
-        ax.annotate(graph.node_ids[core[i]], (x[i], y[i]), xytext=(5, 3),
-                    textcoords="offset points", fontsize=7, color=INK_2)
+        ax.annotate(f"#{i + 1}", (x[i], y[i]), xytext=(6, 2),
+                    textcoords="offset points", fontsize=8, color=INK_2)
+    ax.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
     ax.set_yscale("log")
     ax.set_xlabel("Publication year (jittered)", color=INK)
     ax.set_ylabel(f"PageRank, β = {REFERENCE_BETA} (log scale)", color=INK)
     ax.set_title(f"{title}\nTop {len(core)} papers by PageRank; arrows = citations among them, "
-                 f"size = in-degree", loc="left", color=INK, fontsize=10)
+                 f"size = in-degree\n#1-#5 = PageRank rank (IDs in top_papers.csv)", loc="left", color=INK, fontsize=10)
     style_axes(ax)
     save(fig, path)
 
