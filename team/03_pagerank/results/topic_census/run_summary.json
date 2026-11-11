@@ -1,0 +1,71 @@
+{
+  "graph": "topic_census",
+  "note": "Development run on one small community. Not final project results.",
+  "dataset_version": "atlas-v1.0-20k",
+  "inputs": {
+    "data/processed/citation_feasibility/topic_census_T12262_nodes.csv": "644d4d17dc62ba102633b55934e4d218fa1a3332cd3d2413a7383d6d0cc85241",
+    "data/processed/citation_feasibility/topic_census_T12262_edges.csv": "f67c97fa2229b2a42ed3650e7e6c4a35e66a1628dd9f93f810079afe6632ec33"
+  },
+  "edge_direction": "citing -> cited",
+  "variants": {
+    "full": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": false
+    },
+    "no_time_inverted": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": true,
+      "largest_component_only": false
+    },
+    "largest_component": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": true
+    }
+  },
+  "cutoff": "2023-12-31",
+  "python": "3.12.13",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "betas": [
+    0.5,
+    0.85,
+    0.95
+  ],
+  "reference_beta": 0.85,
+  "eps_l1": 1e-10,
+  "seed": 42,
+  "iterations": {
+    "full|all|0.5": 21,
+    "full|all|0.85": 43,
+    "full|all|0.95": 56,
+    "full|2023-12-31|0.5": 21,
+    "full|2023-12-31|0.85": 42,
+    "full|2023-12-31|0.95": 55,
+    "no_time_inverted|all|0.5": 22,
+    "no_time_inverted|all|0.85": 47,
+    "no_time_inverted|all|0.95": 62,
+    "no_time_inverted|2023-12-31|0.5": 22,
+    "no_time_inverted|2023-12-31|0.85": 46,
+    "no_time_inverted|2023-12-31|0.95": 60,
+    "largest_component|all|0.5": 21,
+    "largest_component|all|0.85": 43,
+    "largest_component|all|0.95": 55,
+    "largest_component|2023-12-31|0.5": 21,
+    "largest_component|2023-12-31|0.85": 42,
+    "largest_component|2023-12-31|0.95": 54
+  },
+  "top_k": [
+    10,
+    50,
+    100
+  ],
+  "tie_break": "equal scores are ordered by node order in the graph (node file order)"
+}
