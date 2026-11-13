@@ -1,0 +1,39 @@
+{
+  "cluster_by_year_chi_square": {
+    "chi2": 670.7721882372655,
+    "dof": 114,
+    "p_value": 1.0031263062843208e-79,
+    "cramers_v": 0.08635969147286396,
+    "n": 14990
+  },
+  "development_vs_heldout_shift": {
+    "jsd_development_vs_heldout_bits": 0.02361486034456444,
+    "null_jsd_mean": 0.001102986498461334,
+    "null_jsd_p95": 0.00173118822398953,
+    "permutation_p_value": 0.000999000999000999,
+    "permutations": 1000
+  },
+  "population_context": {
+    "available": true,
+    "source": "results/tables/population_by_year.csv",
+    "definition": "Works matching the project's AI definition in OpenAlex, counted on 2026-11-05.",
+    "population_definition_by_year": {
+      "2019": 113478,
+      "2020": 121904,
+      "2021": 137778,
+      "2022": 142791,
+      "2023": 169698,
+      "2024": 206480,
+      "2025": 259369
+    },
+    "abstract_share_by_year": {
+      "2019": 0.722,
+      "2020": 0.7364,
+      "2021": 0.7759,
+      "2022": 0.781,
+      "2023": 0.8055,
+      "2024": 0.8103,
+      "2025": 0.7973
+    }
+  }
+}

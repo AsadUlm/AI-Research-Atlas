@@ -1,0 +1,144 @@
+{
+  "representation": "title_abstract_tfidf",
+  "fitted_on": "training years only",
+  "vocabulary_size": 20000,
+  "terms_passing_min_df": 44899,
+  "terms_removed_by_max_df": 0,
+  "vocabulary_size_before_max_features_cap": 44899,
+  "max_document_share_of_any_term": 0.3892158040110484,
+  "bigram_share_of_vocabulary": 0.56055,
+  "top_terms_by_document_frequency": [
+    {
+      "term": "learning",
+      "document_share": 0.3892
+    },
+    {
+      "term": "data",
+      "document_share": 0.3823
+    },
+    {
+      "term": "model",
+      "document_share": 0.3797
+    },
+    {
+      "term": "performance",
+      "document_share": 0.2996
+    },
+    {
+      "term": "network",
+      "document_share": 0.2674
+    },
+    {
+      "term": "different",
+      "document_share": 0.2474
+    },
+    {
+      "term": "information",
+      "document_share": 0.2467
+    },
+    {
+      "term": "neural",
+      "document_share": 0.2387
+    },
+    {
+      "term": "accuracy",
+      "document_share": 0.2308
+    },
+    {
+      "term": "models",
+      "document_share": 0.2308
+    },
+    {
+      "term": "time",
+      "document_share": 0.2105
+    },
+    {
+      "term": "problem",
+      "document_share": 0.2102
+    },
+    {
+      "term": "deep",
+      "document_share": 0.2096
+    },
+    {
+      "term": "state",
+      "document_share": 0.2094
+    },
+    {
+      "term": "algorithm",
+      "document_share": 0.2074
+    },
+    {
+      "term": "experiments",
+      "document_share": 0.2008
+    },
+    {
+      "term": "work",
+      "document_share": 0.1994
+    },
+    {
+      "term": "training",
+      "document_share": 0.1978
+    },
+    {
+      "term": "research",
+      "document_share": 0.1812
+    },
+    {
+      "term": "task",
+      "document_share": 0.1781
+    },
+    {
+      "term": "real",
+      "document_share": 0.1779
+    },
+    {
+      "term": "image",
+      "document_share": 0.1769
+    },
+    {
+      "term": "networks",
+      "document_share": 0.1769
+    },
+    {
+      "term": "datasets",
+      "document_share": 0.1756
+    },
+    {
+      "term": "art",
+      "document_share": 0.1744
+    },
+    {
+      "term": "analysis",
+      "document_share": 0.1735
+    },
+    {
+      "term": "state art",
+      "document_share": 0.1706
+    },
+    {
+      "term": "features",
+      "document_share": 0.17
+    },
+    {
+      "term": "high",
+      "document_share": 0.169
+    },
+    {
+      "term": "classification",
+      "document_share": 0.1678
+    }
+  ],
+  "matrix": {
+    "n_documents": 8327,
+    "n_features": 20000,
+    "nonzeros": 702796,
+    "density": 0.004219983187222289,
+    "sparsity": 0.9957800168127777,
+    "mean_nonzeros_per_document": 84.39966374444577,
+    "empty_documents": 0,
+    "sparse_memory_mb": 8.075,
+    "dense_equivalent_memory_mb": 1270.6
+  },
+  "fit_seconds": 3.554
+}

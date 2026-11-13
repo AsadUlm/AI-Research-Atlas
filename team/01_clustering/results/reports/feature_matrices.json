@@ -1,0 +1,77 @@
+{
+  "title_abstract_tfidf": {
+    "fit_seconds": 3.632,
+    "train": {
+      "n_documents": 8327,
+      "n_features": 20000,
+      "nonzeros": 702796,
+      "density": 0.004219983187222289,
+      "sparsity": 0.9957800168127777,
+      "mean_nonzeros_per_document": 84.39966374444577,
+      "empty_documents": 0,
+      "sparse_memory_mb": 8.075,
+      "dense_equivalent_memory_mb": 1270.6
+    },
+    "validation": {
+      "n_documents": 2208,
+      "n_features": 20000,
+      "nonzeros": 194691,
+      "density": 0.004408763586956522,
+      "sparsity": 0.9955912364130435,
+      "mean_nonzeros_per_document": 88.17527173913044,
+      "empty_documents": 0,
+      "sparse_memory_mb": 2.236,
+      "dense_equivalent_memory_mb": 336.9
+    }
+  },
+  "title_tfidf": {
+    "fit_seconds": 0.274,
+    "train": {
+      "n_documents": 8327,
+      "n_features": 4718,
+      "nonzeros": 68436,
+      "density": 0.0017419597520652364,
+      "sparsity": 0.9982580402479347,
+      "mean_nonzeros_per_document": 8.218566110243785,
+      "empty_documents": 69,
+      "sparse_memory_mb": 0.815,
+      "dense_equivalent_memory_mb": 299.7
+    },
+    "validation": {
+      "n_documents": 2208,
+      "n_features": 4718,
+      "nonzeros": 17881,
+      "density": 0.0017164643886195944,
+      "sparsity": 0.9982835356113804,
+      "mean_nonzeros_per_document": 8.098278985507246,
+      "empty_documents": 11,
+      "sparse_memory_mb": 0.213,
+      "dense_equivalent_memory_mb": 79.5
+    }
+  },
+  "title_abstract_counts": {
+    "fit_seconds": 3.523,
+    "train": {
+      "n_documents": 8327,
+      "n_features": 20000,
+      "nonzeros": 702796,
+      "density": 0.004219983187222289,
+      "sparsity": 0.9957800168127777,
+      "mean_nonzeros_per_document": 84.39966374444577,
+      "empty_documents": 0,
+      "sparse_memory_mb": 8.075,
+      "dense_equivalent_memory_mb": 1270.6
+    },
+    "validation": {
+      "n_documents": 2208,
+      "n_features": 20000,
+      "nonzeros": 194691,
+      "density": 0.004408763586956522,
+      "sparsity": 0.9955912364130435,
+      "mean_nonzeros_per_document": 88.17527173913044,
+      "empty_documents": 0,
+      "sparse_memory_mb": 2.236,
+      "dense_equivalent_memory_mb": 336.9
+    }
+  }
+}

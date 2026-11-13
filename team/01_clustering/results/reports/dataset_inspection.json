@@ -1,0 +1,156 @@
+{
+  "documents_loaded": 14990,
+  "papers_in_sample": 20006,
+  "papers_without_usable_text": 5016,
+  "paper_ids_unique": true,
+  "documents_by_year": {
+    "2019": 1974,
+    "2020": 2073,
+    "2021": 2116,
+    "2022": 2164,
+    "2023": 2208,
+    "2024": 2268,
+    "2025": 2187
+  },
+  "documents_by_split": {
+    "train": 8327,
+    "held_out": 4455,
+    "validation": 2208
+  },
+  "eligibility_by_year": {
+    "2019": {
+      "eligible": 1974,
+      "sampled": 2858,
+      "share": 0.6907
+    },
+    "2020": {
+      "eligible": 2073,
+      "sampled": 2858,
+      "share": 0.7253
+    },
+    "2021": {
+      "eligible": 2116,
+      "sampled": 2858,
+      "share": 0.7404
+    },
+    "2022": {
+      "eligible": 2164,
+      "sampled": 2858,
+      "share": 0.7572
+    },
+    "2023": {
+      "eligible": 2208,
+      "sampled": 2858,
+      "share": 0.7726
+    },
+    "2024": {
+      "eligible": 2268,
+      "sampled": 2858,
+      "share": 0.7936
+    },
+    "2025": {
+      "eligible": 2187,
+      "sampled": 2858,
+      "share": 0.7652
+    }
+  },
+  "eligibility_by_publication_type": {
+    "article": {
+      "eligible": 5637,
+      "sampled": 7943,
+      "share": 0.7097
+    },
+    "book-chapter": {
+      "eligible": 455,
+      "sampled": 1015,
+      "share": 0.4483
+    },
+    "conference-paper": {
+      "eligible": 6602,
+      "sampled": 8479,
+      "share": 0.7786
+    },
+    "preprint": {
+      "eligible": 2237,
+      "sampled": 2502,
+      "share": 0.8941
+    },
+    "review": {
+      "eligible": 59,
+      "sampled": 67,
+      "share": 0.8806
+    }
+  },
+  "abstract_status_counts_all_papers": {
+    "ok": 14990,
+    "missing": 4603,
+    "placeholder": 137,
+    "non_latin": 120,
+    "too_short": 115,
+    "non_english": 41
+  },
+  "document_languages": {
+    "en": 14990
+  },
+  "document_publication_types": {
+    "conference-paper": 6602,
+    "article": 5637,
+    "preprint": 2237,
+    "book-chapter": 455,
+    "review": 59
+  },
+  "empty_titles": 0,
+  "empty_abstracts": 0,
+  "combined_text_words": {
+    "p0": 34.0,
+    "p1": 59.0,
+    "p5": 97.0,
+    "p25": 144.0,
+    "p50": 176.0,
+    "p75": 213.0,
+    "p95": 279.0,
+    "p99": 357.0,
+    "p100": 1005.0,
+    "mean": 181.63
+  },
+  "title_words": {
+    "p0": 1.0,
+    "p1": 3.0,
+    "p5": 5.0,
+    "p25": 8.0,
+    "p50": 10.0,
+    "p75": 12.0,
+    "p95": 16.0,
+    "p99": 20.0,
+    "p100": 37.0,
+    "mean": 10.17
+  },
+  "documents_with_latex_markup": 352,
+  "quality_flag_counts": {
+    "long_text": 27,
+    "non_latin_letters": 8,
+    "low_english_share": 16,
+    "probable_duplicate_copy": 1,
+    "any_flag": 51
+  },
+  "documents_sharing_an_exact_title": 24,
+  "probable_duplicate_groups": 1,
+  "documents_in_duplicate_groups": 2,
+  "duplicate_groups_spanning_splits": 0,
+  "exclusions_from_clustering": 0,
+  "exclusion_policy": "No eligible document is excluded. Flags mark documents for review; a sensitivity refit without flagged documents is reported separately.",
+  "dataset": {
+    "file_sha256": {
+      "clustering_documents.csv": "5e3155d926facfaae1bcab7e79a8bb45d4db9191be8b408e680eed4a871d4bf1",
+      "papers.csv": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3"
+    },
+    "manifest_checked": true,
+    "dataset_version": "atlas-v1.0-20k",
+    "documents_vs_papers": {
+      "documents_not_in_papers": 0,
+      "year_mismatches": 0,
+      "documents_not_marked_eligible": 0,
+      "eligible_papers_missing_from_documents": 0
+    }
+  }
+}

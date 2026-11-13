@@ -1,0 +1,15 @@
+comparison,description,run,n_documents,ari_vs_frozen,ami_vs_frozen
+development_full_other_seed,"fitted on all development papers, different seed",seed=123,4455,0.4854113173603819,0.6487973805685033
+development_full_other_seed,"fitted on all development papers, different seed",seed=2026,4455,0.5948959520441827,0.7009196128401755
+heldout_refit,fitted on the 2024-2025 papers themselves,seed=42,4455,0.2819751279357213,0.5118145786734933
+heldout_refit,fitted on the 2024-2025 papers themselves,seed=123,4455,0.3168892514765456,0.5282468398931414
+heldout_refit,fitted on the 2024-2025 papers themselves,seed=2026,4455,0.3191548002481145,0.5412179150593905
+development_subsample_size_matched,fitted on a random 4455-paper subsample of development papers,subsample=1,4455,0.5430236846760539,0.6718834901148996
+development_subsample_size_matched,fitted on a random 4455-paper subsample of development papers,subsample=2,4455,0.45863733740550455,0.6286999440298335
+development_subsample_size_matched,fitted on a random 4455-paper subsample of development papers,subsample=3,4455,0.4876432922189089,0.6192970667148099
+heldout_refit_pairs,agreement between two such models (not vs frozen),42 vs 123,4455,0.48434065279888905,
+heldout_refit_pairs,agreement between two such models (not vs frozen),42 vs 2026,4455,0.4531512919137292,
+heldout_refit_pairs,agreement between two such models (not vs frozen),123 vs 2026,4455,0.4695668246907035,
+development_subsample_pairs,agreement between two such models (not vs frozen),1 vs 2,4455,0.49451550836500724,
+development_subsample_pairs,agreement between two such models (not vs frozen),1 vs 3,4455,0.4815244429515525,
+development_subsample_pairs,agreement between two such models (not vs frozen),2 vs 3,4455,0.44670520878856373,

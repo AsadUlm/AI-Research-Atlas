@@ -1,0 +1,6 @@
+# Extra dependencies for the K-Means component (team/01_clustering) only.
+# Install after the root requirements:
+#   python -m pip install -r requirements.txt -r team/01_clustering/requirements.txt
+# Tested with scikit-learn 1.9.1 and scipy 1.18.1 on Python 3.12.
+scikit-learn>=1.5,<2
+scipy>=1.13,<2

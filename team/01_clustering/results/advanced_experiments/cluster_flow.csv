@@ -1,0 +1,291 @@
+model,baseline_cluster,alt_cluster,documents,share_of_baseline_cluster,share_of_alt_cluster,alt_cluster_top_terms
+tfidf_k15_s42,0,0,1049,0.39025297619047616,0.5697990222705052,human; robot; data; social; systems; research; robots; agent; ontology; interaction
+tfidf_k15_s42,0,1,1189,0.44233630952380953,0.6945093457943925,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,0,6,166,0.061755952380952384,0.15704824976348156,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k15_s42,1,3,1565,0.7705563761693747,0.8917378917378918,language; text; models; model; natural language; natural; word; task; translation; language models
+tfidf_k15_s42,1,14,309,0.15214180206794684,0.6959459459459459,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+tfidf_k15_s42,2,3,64,0.05099601593625498,0.036467236467236465,language; text; models; model; natural language; natural; word; task; translation; language models
+tfidf_k15_s42,2,4,274,0.21832669322709164,0.2125678820791311,detection; object; object detection; video; network; tracking; objects; feature; accuracy; features
+tfidf_k15_s42,2,5,238,0.18964143426294822,0.2222222222222222,image; images; face; recognition; face recognition; features; feature; facial; generative; learning
+tfidf_k15_s42,2,6,556,0.44302788844621516,0.5260170293282876,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k15_s42,3,0,358,0.358,0.1944595328625747,human; robot; data; social; systems; research; robots; agent; ontology; interaction
+tfidf_k15_s42,3,7,591,0.591,0.6451965065502183,robot; planning; robots; path; control; mobile; path planning; motion; trajectory; mobile robot
+tfidf_k15_s42,4,2,662,0.8838451268357811,0.4648876404494382,neural; networks; network; neural networks; neural network; deep; convolutional; convolutional neural; cnn; learning
+tfidf_k15_s42,5,0,72,0.10315186246418338,0.03910917979359044,human; robot; data; social; systems; research; robots; agent; ontology; interaction
+tfidf_k15_s42,5,1,42,0.06017191977077364,0.02453271028037383,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,5,2,39,0.055873925501432664,0.027387640449438203,neural; networks; network; neural networks; neural network; deep; convolutional; convolutional neural; cnn; learning
+tfidf_k15_s42,5,4,97,0.13896848137535817,0.07525213343677269,detection; object; object detection; video; network; tracking; objects; feature; accuracy; features
+tfidf_k15_s42,5,5,382,0.5472779369627507,0.3566760037348273,image; images; face; recognition; face recognition; features; feature; facial; generative; learning
+tfidf_k15_s42,5,14,35,0.050143266475644696,0.07882882882882883,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+tfidf_k15_s42,6,4,743,0.9599483204134367,0.5764158262218774,detection; object; object detection; video; network; tracking; objects; feature; accuracy; features
+tfidf_k15_s42,7,8,588,0.9116279069767442,0.8546511627906976,3d; estimation; pose; camera; localization; depth; pose estimation; slam; lidar; visual
+tfidf_k15_s42,8,2,463,0.7516233766233766,0.32514044943820225,neural; networks; network; neural networks; neural network; deep; convolutional; convolutional neural; cnn; learning
+tfidf_k15_s42,8,4,59,0.09577922077922078,0.045771916214119475,detection; object; object detection; video; network; tracking; objects; feature; accuracy; features
+tfidf_k15_s42,8,5,54,0.08766233766233766,0.05042016806722689,image; images; face; recognition; face recognition; features; feature; facial; generative; learning
+tfidf_k15_s42,9,0,117,0.2027729636048527,0.06355241716458447,human; robot; data; social; systems; research; robots; agent; ontology; interaction
+tfidf_k15_s42,9,12,420,0.7279029462738301,0.8467741935483871,graph; graphs; knowledge graph; knowledge; node; nodes; graph neural; information; networks; network
+tfidf_k15_s42,10,0,52,0.06573957016434892,0.028245518739815317,human; robot; data; social; systems; research; robots; agent; ontology; interaction
+tfidf_k15_s42,10,11,726,0.9178255372945638,0.9577836411609498,ai; intelligence; artificial intelligence; artificial; intelligence ai; ethical; human; systems; research; technologies
+tfidf_k15_s42,11,10,513,0.957089552238806,0.9642857142857143,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; negative; opinion
+tfidf_k15_s42,12,9,491,0.9515503875968992,0.9059040590405905,reinforcement; reinforcement learning; learning; policy; rl; agent; agents; deep reinforcement; reward; control
+tfidf_k15_s42,13,13,455,0.9722222222222222,0.978494623655914,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; collaborative
+tfidf_k15_s42,14,1,282,0.8294117647058824,0.1647196261682243,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,15,1,19,0.057057057057057055,0.011098130841121495,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,15,5,206,0.6186186186186187,0.19234360410831,image; images; face; recognition; face recognition; features; feature; facial; generative; learning
+tfidf_k15_s42,15,6,48,0.14414414414414414,0.04541154210028382,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k15_s42,16,7,292,0.9182389937106918,0.31877729257641924,robot; planning; robots; path; control; mobile; path planning; motion; trajectory; mobile robot
+tfidf_k15_s42,17,1,20,0.07751937984496124,0.011682242990654205,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,17,2,153,0.5930232558139535,0.1074438202247191,neural; networks; network; neural networks; neural network; deep; convolutional; convolutional neural; cnn; learning
+tfidf_k15_s42,17,3,13,0.050387596899224806,0.007407407407407408,language; text; models; model; natural language; natural; word; task; translation; language models
+tfidf_k15_s42,17,5,16,0.06201550387596899,0.014939309056956116,image; images; face; recognition; face recognition; features; feature; facial; generative; learning
+tfidf_k15_s42,17,6,25,0.09689922480620156,0.023651844843897825,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k15_s42,18,3,12,0.06217616580310881,0.006837606837606838,language; text; models; model; natural language; natural; word; task; translation; language models
+tfidf_k15_s42,18,6,155,0.8031088082901554,0.1466414380321665,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k15_s42,19,1,107,0.5245098039215687,0.0625,data; clustering; machine; learning; algorithm; machine learning; classification; algorithms; model; analysis
+tfidf_k15_s42,19,4,47,0.23039215686274508,0.03646237393328161,detection; object; object detection; video; network; tracking; objects; feature; accuracy; features
+tfidf_k15_s42,19,6,19,0.09313725490196079,0.017975402081362345,learning; supervised; data; domain; training; label; labels; model; performance; adaptation
+tfidf_k20_s42,0,0,2688,1.0,1.0,data; learning; machine; machine learning; classification; model; algorithm; models; algorithms; analysis
+tfidf_k20_s42,1,1,2031,1.0,1.0,language; text; speech; models; model; word; task; natural language; natural; translation
+tfidf_k20_s42,2,2,1255,1.0,1.0,image; learning; semantic; feature; attention; features; segmentation; network; visual; images
+tfidf_k20_s42,3,3,1000,1.0,1.0,robot; robots; control; human; robotic; mobile; motion; interaction; design; human robot
+tfidf_k20_s42,4,4,749,1.0,1.0,neural; networks; neural networks; network; neural network; deep; deep neural; training; learning; model
+tfidf_k20_s42,5,5,698,1.0,1.0,recognition; face; face recognition; facial; image; human; features; accuracy; images; video
+tfidf_k20_s42,6,6,774,1.0,1.0,detection; object; object detection; tracking; objects; target; network; accuracy; algorithm; model
+tfidf_k20_s42,7,7,645,1.0,1.0,estimation; 3d; pose; camera; localization; slam; pose estimation; depth; lidar; mapping
+tfidf_k20_s42,8,8,616,1.0,1.0,convolutional; cnn; convolutional neural; neural; network; neural network; image; classification; networks; recognition
+tfidf_k20_s42,9,9,577,1.0,1.0,graph; knowledge; graphs; knowledge graph; ontology; node; information; semantic; data; nodes
+tfidf_k20_s42,10,10,791,1.0,1.0,ai; intelligence; artificial intelligence; artificial; intelligence ai; ethical; human; systems; research; technologies
+tfidf_k20_s42,11,11,536,1.0,1.0,sentiment; sentiment analysis; analysis; social; media; social media; twitter; tweets; opinion; negative
+tfidf_k20_s42,12,12,516,1.0,1.0,reinforcement learning; reinforcement; learning; policy; rl; agent; agents; reward; deep reinforcement; control
+tfidf_k20_s42,13,13,468,1.0,1.0,recommendation; user; users; recommender; recommendations; items; recommender systems; item; systems; collaborative
+tfidf_k20_s42,14,14,340,1.0,1.0,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+tfidf_k20_s42,15,15,333,1.0,1.0,generative; adversarial; generative adversarial; gan; image; adversarial networks; images; gans; generation; adversarial network
+tfidf_k20_s42,16,16,318,1.0,1.0,planning; path; path planning; algorithm; robot; obstacles; environment; collision; robots; motion
+tfidf_k20_s42,17,17,258,1.0,1.0,adversarial; attacks; attack; adversarial attacks; adversarial examples; examples; perturbations; defense; robustness; adversarial training
+tfidf_k20_s42,18,18,193,1.0,1.0,domain; adaptation; domain adaptation; source; target; target domain; domains; source domain; unsupervised domain; unsupervised
+tfidf_k20_s42,19,19,204,1.0,1.0,anomaly; anomaly detection; detection; anomalies; data; outlier; abnormal; time series; anomalous; series
+tfidf_k25_s42,0,0,795,0.29575892857142855,0.6658291457286433,ontology; data; knowledge; research; information; logic; systems; analysis; semantic; web
+tfidf_k25_s42,0,4,763,0.2838541666666667,0.8006295907660022,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+tfidf_k25_s42,0,6,613,0.22805059523809523,0.703788748564868,data; model; models; learning; gradient; algorithm; optimization; gaussian; distribution; bayesian
+tfidf_k25_s42,0,7,136,0.050595238095238096,0.18915159944367177,learning; supervised; label; labels; training; data; model; tasks; task; classification
+tfidf_k25_s42,0,10,173,0.06436011904761904,0.3596673596673597,activity; recognition; detection; human; activities; activity recognition; sensor; data; time; monitoring
+tfidf_k25_s42,1,0,115,0.05662235352043329,0.09631490787269682,ontology; data; knowledge; research; information; logic; systems; analysis; semantic; web
+tfidf_k25_s42,1,1,1324,0.6518956179222059,0.9012933968686181,language; text; models; natural language; model; natural; language models; task; question; word
+tfidf_k25_s42,1,14,300,0.14771048744460857,0.704225352112676,speech; speech recognition; speaker; recognition; voice; asr; language; automatic; text; audio
+tfidf_k25_s42,1,22,189,0.0930576070901034,0.945,translation; machine translation; english; languages; machine; language; neural machine; cross lingual; lingual; multilingual
+tfidf_k25_s42,2,3,690,0.549800796812749,0.6205035971223022,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,2,7,437,0.34820717131474105,0.60778859527121,learning; supervised; label; labels; training; data; model; tasks; task; classification
+tfidf_k25_s42,3,5,913,0.913,0.9827771797631862,robot; robots; control; human; robotic; mobile; motion; design; interaction; controller
+tfidf_k25_s42,4,2,541,0.7222963951935915,0.525242718446602,neural; network; networks; neural networks; neural network; convolutional; convolutional neural; deep; cnn; classification
+tfidf_k25_s42,4,6,129,0.17222963951935916,0.14810562571756603,data; model; models; learning; gradient; algorithm; optimization; gaussian; distribution; bayesian
+tfidf_k25_s42,5,0,38,0.054441260744985676,0.031825795644891124,ontology; data; knowledge; research; information; logic; systems; analysis; semantic; web
+tfidf_k25_s42,5,3,115,0.16475644699140402,0.10341726618705036,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,5,10,157,0.22492836676217765,0.3264033264033264,activity; recognition; detection; human; activities; activity recognition; sensor; data; time; monitoring
+tfidf_k25_s42,5,14,37,0.05300859598853868,0.08685446009389672,speech; speech recognition; speaker; recognition; voice; asr; language; automatic; text; audio
+tfidf_k25_s42,5,19,268,0.3839541547277937,0.9337979094076655,face; face recognition; recognition; facial; faces; images; image; face detection; detection; attendance
+tfidf_k25_s42,6,9,575,0.7428940568475452,0.8956386292834891,detection; object; object detection; network; objects; images; accuracy; model; algorithm; target
+tfidf_k25_s42,6,23,118,0.1524547803617571,0.6145833333333334,tracking; object; object tracking; target; tracker; detection; video; trackers; algorithm; occlusion
+tfidf_k25_s42,7,3,41,0.06356589147286822,0.0368705035971223,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,7,8,551,0.8542635658914729,0.9214046822742475,estimation; 3d; pose; localization; camera; depth; pose estimation; slam; lidar; mapping
+tfidf_k25_s42,8,2,433,0.702922077922078,0.4203883495145631,neural; network; networks; neural networks; neural network; convolutional; convolutional neural; deep; cnn; classification
+tfidf_k25_s42,8,3,49,0.07954545454545454,0.044064748201438846,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,8,9,39,0.0633116883116883,0.06074766355140187,detection; object; object detection; network; objects; images; accuracy; model; algorithm; target
+tfidf_k25_s42,9,0,125,0.21663778162911612,0.10469011725293133,ontology; data; knowledge; research; information; logic; systems; analysis; semantic; web
+tfidf_k25_s42,9,15,403,0.6984402079722704,0.9035874439461884,graph; graphs; knowledge graph; knowledge; node; nodes; graph neural; information; network; embedding
+tfidf_k25_s42,10,0,42,0.05309734513274336,0.035175879396984924,ontology; data; knowledge; research; information; logic; systems; analysis; semantic; web
+tfidf_k25_s42,10,11,708,0.8950695322376738,0.979253112033195,ai; intelligence; artificial intelligence; artificial; intelligence ai; ethical; human; systems; ethics; research
+tfidf_k25_s42,11,12,483,0.9011194029850746,0.9797160243407708,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; opinion; negative
+tfidf_k25_s42,12,18,295,0.5717054263565892,0.8676470588235294,reinforcement; reinforcement learning; learning; deep reinforcement; rl; policy; control; deep; reward; agents
+tfidf_k25_s42,12,21,210,0.4069767441860465,0.8267716535433071,agent; reinforcement; reinforcement learning; multi agent; policy; agents; rl; learning; multi; decision
+tfidf_k25_s42,13,13,445,0.9508547008547008,0.9758771929824561,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; filtering
+tfidf_k25_s42,14,17,310,0.9117647058823529,0.9810126582278481,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+tfidf_k25_s42,15,3,81,0.24324324324324326,0.07284172661870504,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,15,6,40,0.12012012012012012,0.045924225028702644,data; model; models; learning; gradient; algorithm; optimization; gaussian; distribution; bayesian
+tfidf_k25_s42,15,7,20,0.06006006006006006,0.027816411682892908,learning; supervised; label; labels; training; data; model; tasks; task; classification
+tfidf_k25_s42,15,16,134,0.4024024024024024,0.3392405063291139,adversarial; attacks; attack; generative; generative adversarial; adversarial attacks; networks; adversarial examples; image; gan
+tfidf_k25_s42,16,20,302,0.949685534591195,1.0,planning; path; path planning; algorithm; robot; obstacles; environment; collision; robots; motion planning
+tfidf_k25_s42,17,16,245,0.9496124031007752,0.620253164556962,adversarial; attacks; attack; generative; generative adversarial; adversarial attacks; networks; adversarial examples; image; gan
+tfidf_k25_s42,18,7,10,0.05181347150259067,0.013908205841446454,learning; supervised; label; labels; training; data; model; tasks; task; classification
+tfidf_k25_s42,18,24,159,0.8238341968911918,0.9814814814814815,domain; adaptation; domain adaptation; source; target; target domain; source domain; unsupervised domain; domains; unsupervised
+tfidf_k25_s42,19,3,20,0.09803921568627451,0.017985611510791366,image; features; images; feature; video; attention; network; segmentation; information; visual
+tfidf_k25_s42,19,4,43,0.2107843137254902,0.04512067156348373,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+tfidf_k25_s42,19,6,23,0.11274509803921569,0.02640642939150402,data; model; models; learning; gradient; algorithm; optimization; gaussian; distribution; bayesian
+tfidf_k25_s42,19,7,16,0.0784313725490196,0.022253129346314324,learning; supervised; label; labels; training; data; model; tasks; task; classification
+tfidf_k25_s42,19,10,71,0.3480392156862745,0.14760914760914762,activity; recognition; detection; human; activities; activity recognition; sensor; data; time; monitoring
+tfidf_k20_s123,0,2,930,0.34598214285714285,0.6803218727139722,data; ontology; systems; research; human; knowledge; agent; information; social; agents
+tfidf_k20_s123,0,3,776,0.28869047619047616,0.7926455566905005,machine; machine learning; learning; data; classification; accuracy; algorithms; model; algorithm; models
+tfidf_k20_s123,0,6,605,0.22507440476190477,0.657608695652174,data; algorithm; model; gradient; models; optimization; learning; gaussian; time; distribution
+tfidf_k20_s123,1,4,639,0.31462333825701627,0.6998904709748083,text; word; model; translation; words; task; language; sentence; models; english
+tfidf_k20_s123,1,8,946,0.465780403741999,0.8545618789521229,language; natural language; natural; models; language models; question; text; language processing; answering; model
+tfidf_k20_s123,1,15,306,0.15066469719350073,0.7034482758620689,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+tfidf_k20_s123,2,1,405,0.32270916334661354,0.2751358695652174,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,2,4,80,0.06374501992031872,0.08762322015334063,text; word; model; translation; words; task; language; sentence; models; english
+tfidf_k20_s123,2,7,437,0.34820717131474105,0.5368550368550369,learning; domain; label; labels; supervised; data; training; adaptation; image; model
+tfidf_k20_s123,2,10,163,0.1298804780876494,0.31047619047619046,video; videos; recognition; action; temporal; human; action recognition; frames; activity; activity recognition
+tfidf_k20_s123,3,2,50,0.05,0.036576444769568395,data; ontology; systems; research; human; knowledge; agent; information; social; agents
+tfidf_k20_s123,3,5,913,0.913,0.9610526315789474,robot; robots; control; mobile; human; robotic; motion; design; controller; interaction
+tfidf_k20_s123,4,0,578,0.7716955941255007,0.4522691705790297,neural; networks; neural networks; network; neural network; deep; convolutional; convolutional neural; adversarial; training
+tfidf_k20_s123,4,6,92,0.12283044058744993,0.1,data; algorithm; model; gradient; models; optimization; learning; gaussian; time; distribution
+tfidf_k20_s123,5,1,83,0.11891117478510028,0.05638586956521739,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,5,3,39,0.055873925501432664,0.03983656792645557,machine; machine learning; learning; data; classification; accuracy; algorithms; model; algorithm; models
+tfidf_k20_s123,5,4,42,0.06017191977077364,0.04600219058050383,text; word; model; translation; words; task; language; sentence; models; english
+tfidf_k20_s123,5,10,170,0.24355300859598855,0.3238095238095238,video; videos; recognition; action; temporal; human; action recognition; frames; activity; activity recognition
+tfidf_k20_s123,5,15,36,0.05157593123209169,0.08275862068965517,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+tfidf_k20_s123,5,18,278,0.3982808022922636,0.879746835443038,face; face recognition; recognition; facial; faces; image; images; face detection; detection; mask
+tfidf_k20_s123,6,1,682,0.8811369509043928,0.4633152173913043,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,6,10,41,0.05297157622739018,0.07809523809523809,video; videos; recognition; action; temporal; human; action recognition; frames; activity; activity recognition
+tfidf_k20_s123,7,1,43,0.06666666666666667,0.029211956521739132,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,7,9,563,0.8728682170542635,0.8377976190476191,3d; estimation; pose; camera; depth; localization; lidar; pose estimation; slam; point
+tfidf_k20_s123,8,0,405,0.6574675324675324,0.31690140845070425,neural; networks; neural networks; network; neural network; deep; convolutional; convolutional neural; adversarial; training
+tfidf_k20_s123,8,1,96,0.15584415584415584,0.06521739130434782,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,8,10,32,0.05194805194805195,0.06095238095238095,video; videos; recognition; action; temporal; human; action recognition; frames; activity; activity recognition
+tfidf_k20_s123,9,2,120,0.20797227036395147,0.08778346744696415,data; ontology; systems; research; human; knowledge; agent; information; social; agents
+tfidf_k20_s123,9,16,391,0.6776429809358753,0.8967889908256881,graph; graphs; knowledge graph; knowledge; node; nodes; graph neural; information; network; networks
+tfidf_k20_s123,10,2,57,0.07206068268015171,0.04169714703730797,data; ontology; systems; research; human; knowledge; agent; information; social; agents
+tfidf_k20_s123,10,13,697,0.8811630847029077,0.973463687150838,ai; intelligence; artificial intelligence; artificial; intelligence ai; ethical; human; systems; research; ethics
+tfidf_k20_s123,11,12,494,0.9216417910447762,0.9821073558648111,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; opinion; negative
+tfidf_k20_s123,12,11,485,0.939922480620155,0.9454191033138402,reinforcement learning; reinforcement; learning; policy; rl; agent; agents; deep reinforcement; reward; control
+tfidf_k20_s123,13,14,443,0.9465811965811965,0.977924944812362,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; filtering
+tfidf_k20_s123,14,17,312,0.9176470588235294,0.975,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+tfidf_k20_s123,15,0,55,0.16516516516516516,0.04303599374021909,neural; networks; neural networks; network; neural network; deep; convolutional; convolutional neural; adversarial; training
+tfidf_k20_s123,15,1,53,0.15915915915915915,0.036005434782608696,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,15,4,36,0.10810810810810811,0.03943044906900329,text; word; model; translation; words; task; language; sentence; models; english
+tfidf_k20_s123,15,6,58,0.17417417417417416,0.06304347826086956,data; algorithm; model; gradient; models; optimization; learning; gaussian; time; distribution
+tfidf_k20_s123,15,7,43,0.12912912912912913,0.052825552825552825,learning; domain; label; labels; supervised; data; training; adaptation; image; model
+tfidf_k20_s123,16,19,298,0.9371069182389937,0.9900332225913622,planning; path; path planning; algorithm; robot; collision; obstacles; environment; motion; motion planning
+tfidf_k20_s123,17,0,163,0.6317829457364341,0.12754303599374023,neural; networks; neural networks; network; neural network; deep; convolutional; convolutional neural; adversarial; training
+tfidf_k20_s123,17,3,20,0.07751937984496124,0.020429009193054137,machine; machine learning; learning; data; classification; accuracy; algorithms; model; algorithm; models
+tfidf_k20_s123,17,7,18,0.06976744186046512,0.022113022113022112,learning; domain; label; labels; supervised; data; training; adaptation; image; model
+tfidf_k20_s123,17,8,14,0.05426356589147287,0.012646793134598013,language; natural language; natural; models; language models; question; text; language processing; answering; model
+tfidf_k20_s123,18,7,160,0.8290155440414507,0.19656019656019655,learning; domain; label; labels; supervised; data; training; adaptation; image; model
+tfidf_k20_s123,19,1,13,0.06372549019607843,0.008831521739130434,detection; object; image; images; object detection; feature; network; features; objects; accuracy
+tfidf_k20_s123,19,3,31,0.15196078431372548,0.031664964249233915,machine; machine learning; learning; data; classification; accuracy; algorithms; model; algorithm; models
+tfidf_k20_s123,19,6,94,0.46078431372549017,0.10217391304347827,data; algorithm; model; gradient; models; optimization; learning; gaussian; time; distribution
+tfidf_k20_s123,19,10,28,0.13725490196078433,0.05333333333333334,video; videos; recognition; action; temporal; human; action recognition; frames; activity; activity recognition
+tfidf_k20_s2026,0,0,1797,0.6685267857142857,0.7044296354370835,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,0,5,621,0.23102678571428573,0.7831021437578815,machine; machine learning; learning; classification; data; accuracy; algorithms; support vector; vector; algorithm
+tfidf_k20_s2026,1,0,171,0.08419497784342689,0.06703253626029008,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,1,4,1201,0.5913343180699163,0.9036869826937547,language; text; models; natural language; natural; model; question; language models; task; answering
+tfidf_k20_s2026,1,15,299,0.14721811915312655,0.696969696969697,speech; speech recognition; speaker; recognition; voice; asr; language; automatic; model; automatic speech
+tfidf_k20_s2026,1,18,241,0.11866075824716889,0.9525691699604744,translation; machine translation; languages; language; english; machine; multilingual; cross lingual; neural machine; lingual
+tfidf_k20_s2026,2,1,862,0.6868525896414343,0.6394658753709199,image; learning; domain; images; training; model; label; data; supervised; semantic
+tfidf_k20_s2026,2,6,182,0.1450199203187251,0.23544631306597671,video; videos; human; temporal; pose; action; recognition; 3d; estimation; frames
+tfidf_k20_s2026,2,7,78,0.062151394422310755,0.09558823529411764,detection; object; object detection; network; feature; objects; target; images; image; accuracy
+tfidf_k20_s2026,3,3,913,0.913,0.9661375661375662,robot; robots; control; human; robotic; mobile; motion; design; interaction; human robot
+tfidf_k20_s2026,3,8,56,0.056,0.08974358974358974,planning; path; path planning; robot; navigation; environment; algorithm; slam; localization; autonomous
+tfidf_k20_s2026,4,0,61,0.0814419225634179,0.02391219129753038,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,4,2,606,0.8090787716955942,0.5246753246753246,neural; network; networks; neural networks; neural network; convolutional; convolutional neural; deep; cnn; learning
+tfidf_k20_s2026,5,0,59,0.08452722063037249,0.023128185025480204,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,5,6,172,0.24641833810888253,0.222509702457956,video; videos; human; temporal; pose; action; recognition; 3d; estimation; frames
+tfidf_k20_s2026,5,15,36,0.05157593123209169,0.08391608391608392,speech; speech recognition; speaker; recognition; voice; asr; language; automatic; model; automatic speech
+tfidf_k20_s2026,5,17,275,0.3939828080229226,0.9136212624584718,face; face recognition; recognition; facial; faces; images; image; face detection; detection; mask
+tfidf_k20_s2026,5,19,79,0.11318051575931232,0.42473118279569894,character; recognition; handwritten; characters; character recognition; text; ocr; optical character; optical; image
+tfidf_k20_s2026,6,6,81,0.10465116279069768,0.10478654592496765,video; videos; human; temporal; pose; action; recognition; 3d; estimation; frames
+tfidf_k20_s2026,6,7,659,0.851421188630491,0.8075980392156863,detection; object; object detection; network; feature; objects; target; images; image; accuracy
+tfidf_k20_s2026,7,0,94,0.14573643410852713,0.03684829478635829,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,7,1,46,0.07131782945736434,0.03412462908011869,image; learning; domain; images; training; model; label; data; supervised; semantic
+tfidf_k20_s2026,7,6,205,0.3178294573643411,0.2652005174644243,video; videos; human; temporal; pose; action; recognition; 3d; estimation; frames
+tfidf_k20_s2026,7,8,247,0.3829457364341085,0.3958333333333333,planning; path; path planning; robot; navigation; environment; algorithm; slam; localization; autonomous
+tfidf_k20_s2026,8,2,462,0.75,0.4,neural; network; networks; neural networks; neural network; convolutional; convolutional neural; deep; cnn; learning
+tfidf_k20_s2026,8,19,46,0.07467532467532467,0.24731182795698925,character; recognition; handwritten; characters; character recognition; text; ocr; optical character; optical; image
+tfidf_k20_s2026,9,0,118,0.2045060658578856,0.04625637005096041,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,9,4,29,0.05025996533795494,0.0218209179834462,language; text; models; natural language; natural; model; question; language models; task; answering
+tfidf_k20_s2026,9,13,408,0.707105719237435,0.8831168831168831,graph; graphs; knowledge graph; knowledge; node; nodes; graph neural; information; networks; network
+tfidf_k20_s2026,10,9,751,0.9494310998735778,0.9727979274611399,ai; intelligence; artificial intelligence; artificial; ethical; intelligence ai; human; systems; research; technologies
+tfidf_k20_s2026,11,5,28,0.05223880597014925,0.03530895334174023,machine; machine learning; learning; classification; data; accuracy; algorithms; support vector; vector; algorithm
+tfidf_k20_s2026,11,11,495,0.9235074626865671,0.9782608695652174,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; opinion; negative
+tfidf_k20_s2026,12,10,495,0.9593023255813954,0.9482758620689655,reinforcement; reinforcement learning; learning; policy; rl; agent; agents; reward; deep reinforcement; control
+tfidf_k20_s2026,13,12,453,0.967948717948718,0.978401727861771,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; collaborative
+tfidf_k20_s2026,14,16,326,0.9588235294117647,0.9702380952380952,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+tfidf_k20_s2026,15,0,40,0.12012012012012012,0.01568012544100353,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,15,1,62,0.18618618618618618,0.04599406528189911,image; learning; domain; images; training; model; label; data; supervised; semantic
+tfidf_k20_s2026,15,14,176,0.5285285285285285,0.4131455399061033,adversarial; attacks; attack; generative; generative adversarial; gan; networks; image; adversarial attacks; adversarial examples
+tfidf_k20_s2026,16,8,302,0.949685534591195,0.483974358974359,planning; path; path planning; robot; navigation; environment; algorithm; slam; localization; autonomous
+tfidf_k20_s2026,17,14,231,0.8953488372093024,0.5422535211267606,adversarial; attacks; attack; generative; generative adversarial; gan; networks; image; adversarial attacks; adversarial examples
+tfidf_k20_s2026,18,1,149,0.772020725388601,0.11053412462908012,image; learning; domain; images; training; model; label; data; supervised; semantic
+tfidf_k20_s2026,19,0,100,0.49019607843137253,0.03920031360250882,data; model; algorithm; time; learning; models; analysis; information; problem; detection
+tfidf_k20_s2026,19,1,15,0.07352941176470588,0.01112759643916914,image; learning; domain; images; training; model; label; data; supervised; semantic
+tfidf_k20_s2026,19,5,29,0.14215686274509803,0.03656998738965952,machine; machine learning; learning; classification; data; accuracy; algorithms; support vector; vector; algorithm
+tfidf_k20_s2026,19,6,26,0.12745098039215685,0.03363518758085381,video; videos; human; temporal; pose; action; recognition; 3d; estimation; frames
+lsa100_k20_s42,0,3,805,0.2994791666666667,0.7938856015779092,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa100_k20_s42,0,4,225,0.08370535714285714,0.21634615384615385,learning; data; training; domain; supervised; label; labels; model; performance; adaptation
+lsa100_k20_s42,0,5,668,0.24851190476190477,0.6837256908904811,ontology; data; knowledge; agent; systems; agents; research; human; logic; information
+lsa100_k20_s42,0,9,481,0.17894345238095238,0.7411402157164869,gradient; gaussian; optimization; convergence; model; algorithm; stochastic; models; data; learning
+lsa100_k20_s42,1,0,1482,0.7296898079763663,0.9097605893186004,language; text; models; model; natural language; natural; word; task; translation; english
+lsa100_k20_s42,1,14,320,0.15755785327424915,0.6971677559912854,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+lsa100_k20_s42,2,1,665,0.5298804780876494,0.4985007496251874,image; images; features; feature; network; segmentation; attention; information; recognition; visual
+lsa100_k20_s42,2,4,468,0.37290836653386455,0.45,learning; data; training; domain; supervised; label; labels; model; performance; adaptation
+lsa100_k20_s42,3,7,877,0.877,0.9766146993318485,robot; robots; control; human; robotic; mobile; motion; design; controller; human robot
+lsa100_k20_s42,4,2,557,0.7436582109479306,0.5027075812274369,neural; network; networks; neural network; neural networks; convolutional; convolutional neural; cnn; deep; accuracy
+lsa100_k20_s42,4,9,100,0.13351134846461948,0.15408320493066255,gradient; gaussian; optimization; convergence; model; algorithm; stochastic; models; data; learning
+lsa100_k20_s42,5,1,172,0.24641833810888253,0.12893553223388307,image; images; features; feature; network; segmentation; attention; information; recognition; visual
+lsa100_k20_s42,5,2,35,0.050143266475644696,0.0315884476534296,neural; network; networks; neural network; neural networks; convolutional; convolutional neural; cnn; deep; accuracy
+lsa100_k20_s42,5,3,59,0.08452722063037249,0.05818540433925049,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa100_k20_s42,5,5,36,0.05157593123209169,0.0368474923234391,ontology; data; knowledge; agent; systems; agents; research; human; logic; information
+lsa100_k20_s42,5,6,38,0.054441260744985676,0.035381750465549346,detection; object; object detection; objects; tracking; algorithm; network; time; accuracy; target
+lsa100_k20_s42,5,14,39,0.055873925501432664,0.08496732026143791,speech; speech recognition; speaker; recognition; voice; asr; language; text; audio; model
+lsa100_k20_s42,5,18,287,0.41117478510028654,0.9053627760252366,face; face recognition; recognition; facial; faces; images; image; face detection; detection; features
+lsa100_k20_s42,6,6,734,0.9483204134366925,0.6834264432029795,detection; object; object detection; objects; tracking; algorithm; network; time; accuracy; target
+lsa100_k20_s42,7,1,37,0.05736434108527132,0.027736131934032984,image; images; features; feature; network; segmentation; attention; information; recognition; visual
+lsa100_k20_s42,7,8,591,0.9162790697674419,0.8503597122302158,estimation; 3d; pose; camera; localization; depth; pose estimation; slam; lidar; visual
+lsa100_k20_s42,8,1,65,0.10551948051948051,0.04872563718140929,image; images; features; feature; network; segmentation; attention; information; recognition; visual
+lsa100_k20_s42,8,2,453,0.7353896103896104,0.40884476534296027,neural; network; networks; neural network; neural networks; convolutional; convolutional neural; cnn; deep; accuracy
+lsa100_k20_s42,8,6,47,0.0762987012987013,0.043761638733705775,detection; object; object detection; objects; tracking; algorithm; network; time; accuracy; target
+lsa100_k20_s42,9,5,125,0.21663778162911612,0.12794268167860798,ontology; data; knowledge; agent; systems; agents; research; human; logic; information
+lsa100_k20_s42,9,15,413,0.7157712305025996,0.8676470588235294,graph; graphs; knowledge graph; knowledge; node; nodes; graph neural; information; network; embedding
+lsa100_k20_s42,10,10,733,0.9266750948166877,0.9266750948166877,ai; intelligence; artificial intelligence; artificial; ethical; intelligence ai; human; systems; ethics; research
+lsa100_k20_s42,11,11,498,0.9291044776119403,0.930841121495327,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; opinion; negative
+lsa100_k20_s42,12,12,489,0.9476744186046512,0.9296577946768061,reinforcement learning; reinforcement; learning; policy; rl; agent; agents; reward; deep reinforcement; control
+lsa100_k20_s42,13,13,448,0.9572649572649573,0.9471458773784355,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; filtering
+lsa100_k20_s42,14,16,309,0.9088235294117647,0.9566563467492261,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+lsa100_k20_s42,15,1,191,0.5735735735735735,0.1431784107946027,image; images; features; feature; network; segmentation; attention; information; recognition; visual
+lsa100_k20_s42,15,4,31,0.09309309309309309,0.02980769230769231,learning; data; training; domain; supervised; label; labels; model; performance; adaptation
+lsa100_k20_s42,15,9,41,0.12312312312312312,0.06317411402157165,gradient; gaussian; optimization; convergence; model; algorithm; stochastic; models; data; learning
+lsa100_k20_s42,16,17,315,0.9905660377358491,0.8224543080939948,planning; path; path planning; algorithm; robot; collision; environment; obstacles; motion; robots
+lsa100_k20_s42,17,19,254,0.9844961240310077,0.8788927335640139,adversarial; attacks; attack; adversarial attacks; adversarial examples; examples; perturbations; defense; robustness; adversarial training
+lsa100_k20_s42,18,0,11,0.05699481865284974,0.006752608962553714,language; text; models; model; natural language; natural; word; task; translation; english
+lsa100_k20_s42,18,4,157,0.8134715025906736,0.15096153846153845,learning; data; training; domain; supervised; label; labels; model; performance; adaptation
+lsa100_k20_s42,19,3,31,0.15196078431372548,0.03057199211045365,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa100_k20_s42,19,4,14,0.06862745098039216,0.013461538461538462,learning; data; training; domain; supervised; label; labels; model; performance; adaptation
+lsa100_k20_s42,19,6,124,0.6078431372549019,0.1154562383612663,detection; object; object detection; objects; tracking; algorithm; network; time; accuracy; target
+lsa200_k20_s42,0,0,1128,0.41964285714285715,0.7741935483870968,data; model; ontology; time; systems; analysis; information; knowledge; agent; algorithm
+lsa200_k20_s42,0,1,230,0.08556547619047619,0.15384615384615385,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,0,4,876,0.32589285714285715,0.7899008115419297,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa200_k20_s42,1,2,1516,0.7464303298867553,0.9260843005497862,language; text; models; model; natural language; natural; task; translation; word; language models
+lsa200_k20_s42,1,12,321,0.15805022156573117,0.6948051948051948,speech; speech recognition; speaker; recognition; voice; asr; language; text; model; audio
+lsa200_k20_s42,2,1,851,0.6780876494023904,0.5692307692307692,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,2,7,242,0.19282868525896416,0.3002481389578164,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,3,5,903,0.903,0.9836601307189542,robot; robots; control; human; robotic; mobile; interaction; motion; design; human robot
+lsa200_k20_s42,4,3,637,0.8504672897196262,0.5672306322350846,neural; networks; network; neural networks; neural network; convolutional; convolutional neural; deep; cnn; training
+lsa200_k20_s42,5,1,72,0.10315186246418338,0.048160535117056855,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,5,4,72,0.10315186246418338,0.06492335437330929,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa200_k20_s42,5,7,51,0.07306590257879657,0.06327543424317618,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,5,12,38,0.054441260744985676,0.08225108225108226,speech; speech recognition; speaker; recognition; voice; asr; language; text; model; audio
+lsa200_k20_s42,5,16,290,0.4154727793696275,0.9148264984227129,face; face recognition; recognition; facial; faces; images; image; face detection; detection; features
+lsa200_k20_s42,5,19,77,0.11031518624641834,0.39896373056994816,character; characters; recognition; handwritten; character recognition; text; ocr; optical character; optical; handwriting
+lsa200_k20_s42,6,6,739,0.9547803617571059,0.768990634755463,detection; object; object detection; objects; network; tracking; accuracy; target; algorithm; feature
+lsa200_k20_s42,7,7,39,0.06046511627906977,0.04838709677419355,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,7,8,596,0.924031007751938,0.83008356545961,estimation; 3d; pose; camera; depth; localization; slam; pose estimation; lidar; point
+lsa200_k20_s42,8,3,393,0.637987012987013,0.3499554764024933,neural; networks; network; neural networks; neural network; convolutional; convolutional neural; deep; cnn; training
+lsa200_k20_s42,8,6,51,0.08279220779220779,0.053069719042663895,detection; object; object detection; objects; network; tracking; accuracy; target; algorithm; feature
+lsa200_k20_s42,8,7,66,0.10714285714285714,0.08188585607940446,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,8,19,42,0.06818181818181818,0.21761658031088082,character; characters; recognition; handwritten; character recognition; text; ocr; optical character; optical; handwriting
+lsa200_k20_s42,9,0,107,0.1854419410745234,0.07343857240905971,data; model; ontology; time; systems; analysis; information; knowledge; agent; algorithm
+lsa200_k20_s42,9,14,424,0.7348353552859619,0.8688524590163934,graph; graphs; knowledge graph; knowledge; node; nodes; information; graph neural; network; embedding
+lsa200_k20_s42,10,10,733,0.9266750948166877,0.9361430395913155,ai; intelligence; artificial intelligence; artificial; ethical; intelligence ai; human; systems; ethics; research
+lsa200_k20_s42,11,9,508,0.9477611940298507,0.9321100917431193,sentiment; sentiment analysis; analysis; social; twitter; media; social media; tweets; opinion; negative
+lsa200_k20_s42,12,11,487,0.9437984496124031,0.9347408829174664,reinforcement; reinforcement learning; learning; policy; rl; agent; agents; reward; deep reinforcement; control
+lsa200_k20_s42,13,13,454,0.9700854700854701,0.9578059071729957,recommendation; user; recommender; users; recommendations; items; recommender systems; item; systems; filtering
+lsa200_k20_s42,14,15,314,0.9235294117647059,0.9544072948328267,clustering; cluster; clusters; means; data; algorithm; clustering algorithm; algorithms; clustering algorithms; means clustering
+lsa200_k20_s42,15,0,22,0.06606606606606606,0.015099519560741249,data; model; ontology; time; systems; analysis; information; knowledge; agent; algorithm
+lsa200_k20_s42,15,1,31,0.09309309309309309,0.02073578595317726,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,15,7,226,0.6786786786786787,0.2803970223325062,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,16,17,315,0.9905660377358491,0.8583106267029973,planning; path; path planning; algorithm; robot; environment; obstacles; collision; motion; time
+lsa200_k20_s42,17,18,254,0.9844961240310077,0.8850174216027874,adversarial; attacks; attack; adversarial attacks; adversarial examples; examples; perturbations; defense; robustness; adversarial training
+lsa200_k20_s42,18,1,138,0.7150259067357513,0.09230769230769231,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,18,2,11,0.05699481865284974,0.006719609040928528,language; text; models; model; natural language; natural; task; translation; word; language models
+lsa200_k20_s42,18,7,14,0.07253886010362694,0.017369727047146403,image; images; generative; features; generative adversarial; adversarial; feature; retrieval; gan; network
+lsa200_k20_s42,19,0,65,0.31862745098039214,0.04461221688400824,data; model; ontology; time; systems; analysis; information; knowledge; agent; algorithm
+lsa200_k20_s42,19,1,39,0.19117647058823528,0.02608695652173913,learning; data; model; training; state; state art; art; performance; supervised; label
+lsa200_k20_s42,19,4,46,0.22549019607843138,0.04147880973850315,machine; machine learning; learning; data; classification; accuracy; algorithms; algorithm; model; models
+lsa200_k20_s42,19,6,22,0.10784313725490197,0.022892819979188347,detection; object; object detection; objects; network; tracking; accuracy; target; algorithm; feature

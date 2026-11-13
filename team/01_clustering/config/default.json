@@ -1,0 +1,103 @@
+{
+  "description": "K-Means experiment configuration for AI Research Atlas (Team Member 1). Top-level values are the full-mode settings; 'modes.quick' overrides them for fast development runs on the 5k sample.",
+  "dataset": {
+    "expected_version": "atlas-v1.0-20k",
+    "documents_path": "data/processed/clustering_documents.csv",
+    "papers_path": "data/processed/papers.csv",
+    "manifest_path": "data/processed/dataset_manifest.json",
+    "population_by_year_path": "results/tables/population_by_year.csv"
+  },
+  "output_dir": "team/01_clustering/results",
+  "split": {
+    "train_years": [2019, 2022],
+    "validation_years": [2023, 2023],
+    "heldout_years": [2024, 2025]
+  },
+  "inspection": {
+    "long_text_words": 500,
+    "max_non_latin_letter_share": 0.05,
+    "min_english_word_share": 0.15,
+    "duplicate_abstract_prefix_words": 25
+  },
+  "representations": {
+    "title_abstract_tfidf": {"text": "combined", "weighting": "tfidf"},
+    "title_tfidf": {"text": "title", "weighting": "tfidf"},
+    "title_abstract_counts": {"text": "combined", "weighting": "count"}
+  },
+  "primary_representation": "title_abstract_tfidf",
+  "tfidf": {
+    "ngram_range": [1, 2],
+    "min_df": 3,
+    "max_df": 0.9,
+    "max_features": 20000,
+    "sublinear_tf": true,
+    "norm": "l2",
+    "use_boilerplate_stop_words": true,
+    "boilerplate_stop_words": [
+      "paper", "article", "chapter", "propose", "proposed", "proposes",
+      "present", "presents", "presented", "result", "results", "based",
+      "using", "use", "used", "approach", "method", "methods", "study", "novel", "new"
+    ]
+  },
+  "kmeans": {
+    "k_values": [5, 8, 10, 12, 15, 20, 25, 30],
+    "seeds": [42, 123, 2026, 7, 99],
+    "init": "k-means++",
+    "n_init": 10,
+    "max_iter": 300,
+    "tol": 0.0001
+  },
+  "evaluation": {
+    "silhouette_metric": "cosine",
+    "silhouette_sample_size": 2000,
+    "evaluation_sample_seed": 20260101,
+    "baseline_repeats": 5,
+    "resample_fraction": 0.8,
+    "resample_seeds": [11, 22, 33, 44, 55]
+  },
+  "selection": {
+    "rule": "Admissible K: K <= max_interpretable_k, median smallest training-cluster share >= min_cluster_share, mean pairwise seed ARI on validation >= min_mean_seed_ari. Among admissible K, take the best mean validation silhouette s* and its seed standard deviation sd*; select the smallest admissible K whose mean validation silhouette >= s* - sd* (one-standard-deviation parsimony rule).",
+    "max_interpretable_k": 20,
+    "min_cluster_share": 0.01,
+    "min_mean_seed_ari": 0.5,
+    "representation_rule": "Keep the primary representation unless an alternative has a higher mean seed ARI AND a higher mean topic NMI over admissible K AND no larger share of empty document vectors. Silhouette values are not compared across representations because each lives in a different feature space."
+  },
+  "final": {
+    "seed": 42
+  },
+  "interpretation": {
+    "top_terms": 15,
+    "representative_papers": 5,
+    "outlier_papers": 3,
+    "top_topics": 5,
+    "composition_top_terms": 20
+  },
+  "trends": {
+    "permutations": 1000,
+    "permutation_seed": 20260102,
+    "confidence_level": 0.95
+  },
+  "sensitivity": {
+    "tfidf_variants": {
+      "unigrams_only": {"ngram_range": [1, 1]},
+      "min_df_10": {"min_df": 10},
+      "no_feature_cap": {"max_features": null},
+      "no_boilerplate_stop_words": {"use_boilerplate_stop_words": false}
+    },
+    "exclude_quality_flags": ["long_text", "non_latin_letters", "low_english_share", "probable_duplicate_copy"]
+  },
+  "modes": {
+    "quick": {
+      "dataset": {
+        "expected_version": "atlas-v1.0-5k",
+        "documents_path": "data/processed/sample_5k/clustering_documents.csv",
+        "papers_path": "data/processed/sample_5k/papers.csv",
+        "manifest_path": "data/processed/sample_5k/dataset_manifest.json"
+      },
+      "output_dir": "team/01_clustering/results/quick",
+      "kmeans": {"k_values": [5, 8], "seeds": [42, 123], "n_init": 3},
+      "evaluation": {"silhouette_sample_size": 500, "baseline_repeats": 2, "resample_seeds": [11, 22]},
+      "trends": {"permutations": 100}
+    }
+  }
+}

@@ -1,0 +1,161 @@
+cluster_id,role,rank,paper_id,year,dataset_split,cosine_similarity_to_centroid,title
+0,representative,1,W2954936648,2019,development,0.25983932809873955,Effectiveness analysis of machine learning classification models for predicting personalized context-aware smartphone usage
+0,representative,2,W4386883444,2023,development,0.2569704147453949,Classifying YouTube Videos Based on Their Quality: A Comparative Study of Seven Machine Learning Algorithms
+0,representative,3,W4389544777,2023,development,0.2555322994587401,Machine Learning based Gender Prediction by Exploring Diverse Audio Features
+0,representative,4,W2913070902,2019,development,0.24583444581746533,Performance Comparison of Machine Learning Platforms
+0,representative,5,W4318812304,2022,development,0.24139698545382537,Fast Stochastic Recursive Momentum Methods for Imbalanced Data Mining
+0,far_from_centroid,1,W3046758904,2019,development,0.028357390977825546,Avoiding Improper Treatment of Dementia Patients by Care Robots
+0,far_from_centroid,2,W4232456569,2021,development,0.04016185854270771,Resistance Is Futile
+0,far_from_centroid,3,W2971272927,2019,development,0.04056312171194866,DISCOVERY OF CUSTOMER SATISFACTION DIMENSION FROM TWEETS USING LATENT DIRICHLET ALLOCATION
+1,representative,1,W4294133266,2022,development,0.33236349346174704,From Word Embeddings to Pre-Trained Language Models: A State-of-the-Art Walkthrough
+1,representative,2,W4292199287,2022,development,0.33040496278644244,A pre-trained BERT for Korean medical natural language processing
+1,representative,3,W4319591946,2023,development,0.3135463855333644,A Comprehensive Comparison of Pre-training Language Models
+1,representative,4,W4391021666,2023,development,0.2934891668375374,On Decoder-Only Architecture For Speech-to-Text and Large Language Model Integration
+1,representative,5,W4362631754,2023,development,0.2888159595233546,MiniRBT: A Two-stage Distilled Small Chinese Pre-trained Model
+1,far_from_centroid,1,W7144039297,2022,development,0.08157348329959452,Attempt to Develop An Approach Based on BERT for Task of NTCIR-16 QA Lab-Poliinfo-3 Budget Argument Mining
+1,far_from_centroid,2,W4364357373,2023,development,0.08920643669527742,Transforming Dublin Core (X)HTML Descriptions to RDF Model Using RDF Mapping Language
+1,far_from_centroid,3,W7106691775,2025,held_out,0.09159251206251451,For Those Who May Find Themselves on the Red Team
+2,representative,1,W4380303571,2023,development,0.31794635974432783,Deep Semantic-Aware Proxy Hashing for Multi-Label Cross-Modal Retrieval
+2,representative,2,W4291653109,2022,development,0.30082061645762664,Deep Object Co-Segmentation and Co-Saliency Detection via High-Order Spatial-Semantic Network Modulation
+2,representative,3,W3192829953,2021,development,0.2912916748559309,MGSeg: Multiple Granularity-Based Real-Time Semantic Segmentation Network
+2,representative,4,W4384024451,2023,development,0.28690151115896695,Attention Guided Enhancement Network for Weakly Supervised Semantic Segmentation
+2,representative,5,W4221149563,2022,development,0.2850179453729459,Fully Self-Supervised Learning for Semantic Segmentation
+2,far_from_centroid,1,W4398211028,2024,held_out,0.10694631933825867,A Brief Analysis of iColoriT for Interactive Image Colorization
+2,far_from_centroid,2,W4402982682,2024,held_out,0.11576557269256588,Video-Driven Sketch Animation Via Cyclic Reconstruction Mechanism
+2,far_from_centroid,3,W4312558330,2022,development,0.11581911281288118,Image Segmentation-Based Bicycle Riding Side Identification Method
+3,representative,1,W2909019673,2019,development,0.33706018066311794,Motion Control and Velocity-Based Dynamic Compensation for Mobile Robots
+3,representative,2,W4388909739,2023,development,0.31208323112534514,Adaptive Admittance Control for Safety-Critical Physical Human Robot Collaboration
+3,representative,3,W4315629426,2023,development,0.30817584256595637,"At Least, Be Human: Humanizing the Robot as a Medium for Communication"
+3,representative,4,W4381785626,2023,development,0.3073804833223741,Impedance Learning for Human-Guided Robots in Contact With Unknown Environments
+3,representative,5,W2944339597,2019,development,0.30691508411768537,A Novel Prototype Model for Swarm Mobile Robot Navigation Based Fuzzy Logic Controller
+3,far_from_centroid,1,W7216933484,2021,development,0.07298560875520459,Follow Me Suitcase
+3,far_from_centroid,2,W2944724135,2019,development,0.08881068110898095,Design of Automated Guided Vehicle for Conveying Objects
+3,far_from_centroid,3,W4387828243,2023,development,0.09135830970285812,"Power, Equity, and Building Better Robots"
+4,representative,1,W4386896055,2023,development,0.3692600538164376,Critical Review of Neural Network Generations and Models Design
+4,representative,2,W4362719847,2023,development,0.34491772025169826,A Short Overview of the Main Concepts of Artificial Neural Networks
+4,representative,3,W3023402059,2021,development,0.3348728259492227,ExpDNN: Explainable Deep Neural Network
+4,representative,4,W3177615605,2020,development,0.3347761700864494,Architectures for Image Classification and Performance Analysis Using Different Convolution Neural Network and Deep Neural Networks and Different Combinations of Activation Functions
+4,representative,5,W3175461337,2021,development,0.3244809924328486,Comparative Analysis of Activation Functions Used in the Hidden Layers of Deep Neural Networks
+4,far_from_centroid,1,W3193996535,2021,development,0.09292470238528845,Reservoir Computing with Low-Power-Consumption All-Optical Nonlinear Activation Using Membrane SOA on Si
+4,far_from_centroid,2,W7125977245,2025,held_out,0.09700372267183358,Deep Photonic Reservoir Computing for Long-haul Fiber Transmission Systems Nonlinearity Compensation
+4,far_from_centroid,3,W4281492506,2022,development,0.10439803695597397,CYRUS Soccer Simulation 2D Team Description Paper 2022
+5,representative,1,W4293093600,2022,development,0.3995097664484178,Ingenious Methodology to Detect Disguised Human Faces with Masks using Deep Neural Network
+5,representative,2,W4353088285,2023,development,0.38473367645545664,Face Recognition with Deep Neural Network in Real-World Scenes
+5,representative,3,W3191679913,2021,development,0.3670152769053165,Face Recognition Locker
+5,representative,4,W3160466792,2021,development,0.36060842127236975,A Report on Automatic Face Recognition: Traditional to Modern Deep Learning Techniques
+5,representative,5,W4288357713,2019,development,0.35887542770512265,Survey of Image Based Operative Face Recognition Algorithms
+5,far_from_centroid,1,W3102761952,2020,development,0.11047699009044623,Preliminary Study of the Perception of Emotions Expressed by Virtual Agents in the Context of Parkinson's Disease
+5,far_from_centroid,2,W4235297543,2019,development,0.11678834475992556,Epilogue
+5,far_from_centroid,3,W2955073822,2019,development,0.11742662465784162,Polymer-Induced Self-Assembly of a Three-Dimensional Mesoscale Structure
+6,representative,1,W3083386793,2020,development,0.388815011428557,Object Detection from Images using Convolutional Neural Network based on Deep Learning
+6,representative,2,W4224283975,2022,development,0.3557193009348009,Multi-scene small object detection with modified YOLOv4
+6,representative,3,W4293198759,2022,development,0.3505327403300307,A Stable Lightweight and Adaptive Feature Enhanced Convolution Neural Network for Efficient Railway Transit Object Detection
+6,representative,4,W4390680896,2023,development,0.3463514181148772,Small Object Detection Algorithm in Drone Aerial Images Based on Improved YOLOv5
+6,representative,5,W3094093340,2020,development,0.3448331829758214,Evaluating One Stage Detector Architecture of Convolutional Neural Network for Threat Object Detection Using X-Ray Baggage Security Imaging
+6,far_from_centroid,1,W4293055995,2022,development,0.12499124778131636,Vehicle Identification and Traffic Statistics System in Traffic Intersection
+6,far_from_centroid,2,W3202807636,2021,development,0.12756653914685603,The Grasps Under Varied Object Orientation Dataset: Relation Between Grasps and Object Orientation
+6,far_from_centroid,3,W4394999280,2024,held_out,0.13116152743370202,Subpixel corner detection algorithm based on the plane chessboard
+7,representative,1,W4285260479,2022,development,0.35550821481887823,Robust Pose Estimation via Hybrid Point and Twin Line Reprojection for RGB-D Vision Navigation
+7,representative,2,W2986250894,2019,development,0.33815600325806866,Robust Monocular Visual Odometry Trajectory Estimation in Urban Environments
+7,representative,3,W3208394050,2021,development,0.3378188682026277,3D Human Pose Estimation Using RGBD Camera
+7,representative,4,W3118803506,2021,development,0.3313934438049205,L6DNet: Light 6 DoF Network for Robust and Precise Object Pose Estimation With Small Datasets
+7,representative,5,W3048900641,2020,development,0.3297540447194509,REAL-TIME SLAM FOR THE OFF-ROAD AUTONOMOUS DRIVING
+7,far_from_centroid,1,W4224434032,2022,development,0.11346261205623412,Graph Gain: A Concave-Hull Based Volumetric Gain for Robotic Exploration
+7,far_from_centroid,2,W3081810637,2020,development,0.12417075908635625,Parallax-Based Color Correction in Image Stitching
+7,far_from_centroid,3,W4415034706,2025,held_out,0.12445726894149294,A Wide-Baseline Binocular Vision Extrinsic Calibration Method Assisted by Unmanned Aerial Vehicle (UAV)
+8,representative,1,W4323313312,2023,development,0.3866392004156736,"Theoretical Understanding of Convolutional Neural Network: Concepts, Architectures, Applications, Future Directions"
+8,representative,2,W3167144062,2021,development,0.3630655112879118,Image Character Recognition using Convolutional Neural Networks
+8,representative,3,W3011374554,2019,development,0.3608754410580333,Deep Residual Neural Network for Age Classification with Face Image
+8,representative,4,W4387713555,2023,development,0.3526459819755285,Detection of Kids Handwriting for Numbers With Convolutional Neural Network Algorithm
+8,representative,5,W4212796507,2021,development,0.3522714802098222,A Review of Convolution Neural Network Used in Various Applications
+8,far_from_centroid,1,W4294975466,2022,development,0.13451600008571238,Fatigue Prediction in Outdoor Running Conditions using Audio Data
+8,far_from_centroid,2,W4293166277,2021,development,0.13815772625734654,IDENTIFIKASI KAIN TAPIS LAMPUNG MENGGUNAKAN EKSTRAKSI FITUR EDGE DETECTION (CANNY) DAN KLASIFIKASI PROBABILITY NEURAL NETWORK (PNN)
+8,far_from_centroid,3,W4384470490,2023,development,0.13962220952549212,YOGA POSE DETECTION USING OPENPOSE AND MEDIAPIPE
+9,representative,1,W4387929565,2023,development,0.3915166496214152,A Study on Knowledge Graph Embeddings and Graph Neural Networks for Web Of Things
+9,representative,2,W4206227778,2021,development,0.37400319445050084,Design of Warning System Based on Knowledge Graph
+9,representative,3,W2997777208,2019,development,0.36144093828755863,Knowledge Graph Embedding Based On Multi-information Fusion
+9,representative,4,W3012774908,2020,development,0.35257045689282623,K-Core Based Temporal Graph Convolutional Network for Dynamic Graphs
+9,representative,5,W4372262735,2023,development,0.3415910777312119,Dual-graph co-representation learning for knowledge-Graph Enhanced Recommendation
+9,far_from_centroid,1,W4307475971,2022,development,0.11174820720645491,Wikxhibit: Using HTML and Wikidata to Author Applications that Link Data Across the Web
+9,far_from_centroid,2,W4388794829,2023,development,0.11936470393196222,Answers of SPARQL 1.1 queries along with their temporal validity intervals over temporal RDF datasets
+9,far_from_centroid,3,W4226166940,2022,development,0.1202957824780332,CRAFTS: Configurable REST APIs for Triple Stores
+10,representative,1,W4409113898,2021,development,0.4032982340357142,Artificial Intelligence and unintended bias: A call for responsible innovation
+10,representative,2,W3161914018,2021,development,0.40300402959585857,Artificial intelligence(A.I.)in Social Sciences: A Primer
+10,representative,3,W2992416843,2019,development,0.39856037352162565,Analysis of the Development Status of Artificial Intelligence Technology at Home and Abroad
+10,representative,4,W4390402940,2023,development,0.39836819922978783,New Trends in Artificial Intelligence
+10,representative,5,W4387678780,2023,development,0.39549286175327675,Impact of Artificial Intelligence on Marketing Research
+10,far_from_centroid,1,W3015738530,2021,development,0.13298218223354594,Are algorithms influencing our voting behaviour? – The New Federalist
+10,far_from_centroid,2,W4414182635,2025,held_out,0.13534558437677033,"Informal Caregivers’ Thoughts on the Design, Functioning and Acceptability of Assistive Robots in Home Care"
+10,far_from_centroid,3,W4399139377,2024,held_out,0.13777775630026173,Navigating Stories in Digital Personality
+11,representative,1,W4383551044,2023,development,0.47707556674735874,"A Review on Sentiment Analysis Methodologies, Practices and Applications with Machine Learning"
+11,representative,2,W4317039237,2023,development,0.4726756376332068,Sentiment Analysis for People’s Opinions about COVID-19 Using LSTM and CNN Models
+11,representative,3,W2978652207,2019,development,0.4494783345190376,Microblog Sentiment Prediction based on User Past Content
+11,representative,4,W4229700219,2019,development,0.4469940645305836,Sentiment Analysis for Tweets using Patterns and Strategies to Detect the Genuineness of Tweets.
+11,representative,5,W4385312331,2023,development,0.4428191602136632,An Integrated Approach For Analysing Sentiments On Social Media
+11,far_from_centroid,1,W2953247443,2019,development,0.15361302404072394,Analyzing Linguistic Differences between Owner and Staff Attributed Tweets
+11,far_from_centroid,2,W4285328410,2021,development,0.15668009618483802,Uncertainty Estimation for Twitter Inference
+11,far_from_centroid,3,W3176154685,2021,development,0.1571225099235626,“We found no violation!”: Twitter's Violent Threats Policy and Toxicity in Online Discourse
+12,representative,1,W3110938968,2020,development,0.4068225499646418,Basics of Reinforcement Learning
+12,representative,2,W3100191104,2021,development,0.38704632216761675,Scalable Reinforcement Learning Policies for Multi-Agent Control
+12,representative,3,W3203999993,2021,development,0.3824907501148324,Nested Policy Reinforcement Learning.
+12,representative,4,W4386555862,2023,development,0.3818812495424335,Deep Reinforcement Learning from Hierarchical Preference Design
+12,representative,5,W2999262846,2019,development,0.3802353881714622,Diversifying experiences in multi agent reinforcement learning
+12,far_from_centroid,1,W2953872512,2019,development,0.1494425712991641,Going beyond BDI for agent-based simulation
+12,far_from_centroid,2,W2947294569,2019,development,0.1561691404608843,Recognizing Multi-Agent Plans When Action Models and Team Plans Are Both Incomplete
+12,far_from_centroid,3,W4417137484,2025,held_out,0.15908177564978004,Monotone and Conservative Policy Iteration Beyond the Tabular Case
+13,representative,1,W4393186329,2023,development,0.4176959246243049,Knowledge-aware Multi-view Cross Learning for Edge-based Collaborative Recommendation
+13,representative,2,W4320887289,2023,development,0.4135587300118758,Improved collaborative filtering personalized recommendation algorithm based on k-means clustering and weighted similarity on the reduced item space
+13,representative,3,W2914904117,2019,development,0.41291750857779513,Signed Distance-based Deep Memory Recommender
+13,representative,4,W2908896818,2019,development,0.4058307384193783,HARSAM: A Hybrid Model for Recommendation Supported by Self-Attention Mechanism
+13,representative,5,W7218102231,2021,development,0.40159119666043663,Book Recommender System using Improved Collaborative Filtering
+13,far_from_centroid,1,W3216737826,2021,development,0.1451870556830301,A Novel Approach on Conducting Reviewer Recommendations Based on Conflict of Interest
+13,far_from_centroid,2,W4307482743,2022,development,0.14790002434395336,Multi-Objective Optimal Travel Route Recommendation for Tourists by Improved Ant Colony Optimization Algorithm
+13,far_from_centroid,3,W2920661266,2019,development,0.14802656106715886,Movie trailer analysis based on editing features of movies
+14,representative,1,W7219297093,2021,development,0.4274310934468654,A MODIFIED K-MEANS CLUSTERING METHOD FOR EFFECTIVE UPDATING OF CLUSTER CENTROID
+14,representative,2,W4287965205,2021,development,0.3985880067383127,Comparative Analysis of K-Means and Enhanced K-Means Algorithms for Clustering
+14,representative,3,W3016128195,2020,development,0.3828639588739422,Comparative Study of K-Means Clustering Using Iris Data Set for Various Distances
+14,representative,4,W4293546467,2022,development,0.3820575551067443,Study on Intelligent Analysis and Processing Technology of Computer Big Data Based on Clustering Algorithm
+14,representative,5,W3039354370,2020,development,0.37706741897638696,Analysis of Euclidean Distance and Manhattan Distance in the K-Means Algorithm for Variations Number of Centroid K
+14,far_from_centroid,1,W4362032303,2022,development,0.15273448686452726,Analisis Cluster Hierarki Metode Single Linkage Pada Kabupaten/Kota di Provinsi Sumatera Barat Berdasarkan Indikator Kesehatan
+14,far_from_centroid,2,W4385247530,2023,development,0.16036360893396717,Analyze the Clustering and Predicting Results of Palm Oil Production in Aceh Utara
+14,far_from_centroid,3,W4206135140,2021,development,0.1627607345235359,Text Line Segmentation Algorithm for Dongba Pictograph Document
+15,representative,1,W4388827493,2023,development,0.43235153355028333,Face image generation and feature visualization using deep convolutional generative adversarial networks
+15,representative,2,W2905596863,2019,development,0.4254458423217897,Non-Adversarial Image Synthesis With Generative Latent Nearest Neighbors
+15,representative,3,W3030076027,2020,development,0.42504737707130397,"Generative Adversarial Networks (GANs): An Overview of Theoretical Model, Evaluation Metrics, and Recent Developments"
+15,representative,4,W4308695540,2022,development,0.4244115310973669,Conditional generative adversarial networks: introduction and application
+15,representative,5,W3163785614,2021,development,0.40662957146886763,Image to Image Translation : Generating maps from satellite images
+15,far_from_centroid,1,W4306742486,2022,development,0.1381034689722546,Synthetic Infra-Red Image Evaluation Methods by Structural Similarity Index Measures
+15,far_from_centroid,2,W3110494762,2020,development,0.14154494188017275,A Study On Accelerating Adversarial Imitation Learning By Behavioral Cloning
+15,far_from_centroid,3,W4412885864,2025,held_out,0.14268697614775433,Optimizing Semantic and Texture Consistency in Video Generation
+16,representative,1,W4327956071,2023,development,0.48659440031550394,Review of Autonomous Path Planning Algorithms for Mobile Robots
+16,representative,2,W3211246852,2021,development,0.45924698137466313,Overview of UAV path planning algorithms
+16,representative,3,W3217309666,2021,development,0.4543366944769626,Decentralized Path Planning for Multi-Objective Robot Swarm System
+16,representative,4,W2991372584,2019,development,0.44693996688315657,Model predictive approach to integrated path planning and tracking for autonomous vehicles
+16,representative,5,W4221008451,2022,development,0.4314942737514104,Heuristic RRT fusion A* for 3D path planning of UAV
+16,far_from_centroid,1,W3128421876,2021,development,0.16031865282153895,Validated Trajectory Tracking using Flatness
+16,far_from_centroid,2,W7125599694,2025,held_out,0.17602820759140622,Task Planning for UAV Tracking and Capturing Moving Target Based on the AW-SAC Algorithm
+16,far_from_centroid,3,W3152634544,2020,development,0.1764447378284162,Adaptive Path Following for a Nonholonomic Mobile Manipulator
+17,representative,1,W3009360213,2019,development,0.47823878524733093,Towards Robust Ensemble Defense Against Adversarial Examples Attack
+17,representative,2,W4319024421,2023,development,0.4660615281000664,A Robust Adversarial Example Attack Based on Video Augmentation
+17,representative,3,W4206316065,2021,development,0.4510942765594729,Rotation Transformation: A Method to Improve the Transferability of Adversarial Examples
+17,representative,4,W4311723383,2022,development,0.4354917736513924,SAIF: Sparse Adversarial and Imperceptible Attack Framework
+17,representative,5,W4292794158,2022,development,0.4314053441498784,Strengthening the Transferability of Adversarial Examples Using Advanced Looking Ahead and Self-CutMix
+17,far_from_centroid,1,W2758735346,2020,development,0.1724986148233648,Defending Distributed Systems Against Adversarial Attacks
+17,far_from_centroid,2,W4293025090,2022,development,0.1728550540449363,HDLock
+17,far_from_centroid,3,W3024837596,2020,development,0.18127714516952176,Black-box Attacks on Automatic Speaker Verification using Feedback-controlled Voice Conversion
+18,representative,1,W3206487064,2021,development,0.511334105465353,Source Data-free Unsupervised Domain Adaptation for Semantic Segmentation
+18,representative,2,W2964934387,2019,development,0.49655394545693315,Unifying Unsupervised Domain Adaptation and Zero-Shot Visual Recognition
+18,representative,3,W4361852783,2023,development,0.494246899239227,Guided Discrimination and Correlation Subspace Learning for Domain Adaptation
+18,representative,4,W4387031506,2023,development,0.4839077636239654,Make the U in UDA Matter: Invariant Consistency Learning for Unsupervised Domain Adaptation
+18,representative,5,W2984776865,2019,development,0.4826334490168577,Unsupervised Domain Adaptation for Object Detection via Cross-Domain Semi-Supervised Learning
+18,far_from_centroid,1,W3193707973,2021,development,0.1837460972212095,Unsupervised Domain Adaptation Person Re-Identification Method Based on Softened Pseudo Labeling
+18,far_from_centroid,2,W4223568731,2022,development,0.1884034357384489,Distributed Cross‐Domain Link Creation for Flexible Data Integration and Manageable Data Interoperability Standards
+18,far_from_centroid,3,W3091895569,2021,development,0.1892964872257535,Revisiting Batch Normalization for Improving Corruption Robustness
+19,representative,1,W4312749883,2022,development,0.4924062929427216,Anomaly detection method applied to vehicle monitoring
+19,representative,2,W4306726673,2022,development,0.46027331619897,A procedure for anomaly detection and analysis
+19,representative,3,W4389041079,2023,development,0.42643175479830797,Discriminative Learning for Supervised Anomaly Detection
+19,representative,4,W2988217341,2019,development,0.4131686404922338,Anomaly Detection Algorithm Based On Electric Equipment
+19,representative,5,W4384158589,2023,development,0.40947608825648346,Time series fragmental variation trend anomaly detection method based on a temporal sequential modeling approach
+19,far_from_centroid,1,W2944433628,2019,development,0.1789726191805203,Robust abnormality detection methods for spatial search of radioactive materials
+19,far_from_centroid,2,W4295713980,2022,development,0.17933264407518187,Pesticide concentration monitoring: Investigating spatio‐temporal patterns in left censored data
+19,far_from_centroid,3,W3052429226,2020,development,0.18109283228951767,Dimension Reduction for Outlier Detection Using DOBIN

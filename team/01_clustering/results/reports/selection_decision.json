@@ -1,0 +1,44 @@
+{
+  "representation": "title_abstract_tfidf",
+  "representation_reason": "Primary representation kept: no alternative beat it on all three criteria.",
+  "representation_criteria": [
+    {
+      "representation": "title_abstract_counts",
+      "seed_ari": 0.7282,
+      "topic_nmi": 0.259,
+      "empty_share": 0.0
+    },
+    {
+      "representation": "title_abstract_tfidf",
+      "seed_ari": 0.5779,
+      "topic_nmi": 0.4356,
+      "empty_share": 0.0
+    },
+    {
+      "representation": "title_tfidf",
+      "seed_ari": 0.4834,
+      "topic_nmi": 0.1908,
+      "empty_share": 0.0083
+    }
+  ],
+  "selected_k": 20,
+  "admissible_k": [
+    5,
+    8,
+    10,
+    12,
+    20
+  ],
+  "best_silhouette_k": 20,
+  "best_silhouette_mean": 0.016127260376154536,
+  "best_silhouette_sd": 0.0003516394978824242,
+  "parsimony_threshold": 0.015775620878272112,
+  "no_admissible_k_fallback": false,
+  "rule": "Admissible K: K <= max_interpretable_k, median smallest training-cluster share >= min_cluster_share, mean pairwise seed ARI on validation >= min_mean_seed_ari. Among admissible K, take the best mean validation silhouette s* and its seed standard deviation sd*; select the smallest admissible K whose mean validation silhouette >= s* - sd* (one-standard-deviation parsimony rule).",
+  "representation_rule": "Keep the primary representation unless an alternative has a higher mean seed ARI AND a higher mean topic NMI over admissible K AND no larger share of empty document vectors. Silhouette values are not compared across representations because each lives in a different feature space.",
+  "held_out_data_used": false,
+  "selection_fingerprint": "12fcdf83994513c1",
+  "mode": "full",
+  "n_train": 8327,
+  "n_validation": 2208
+}

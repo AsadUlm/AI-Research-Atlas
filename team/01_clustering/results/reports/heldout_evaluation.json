@@ -1,0 +1,35 @@
+{
+  "mode": "full",
+  "n_development": 10535,
+  "n_heldout": 4455,
+  "silhouette_development_sample": 0.012792720931548747,
+  "silhouette_heldout_frozen_model": 0.014610338396961397,
+  "silhouette_heldout_refit_diagnostic": 0.015832101545973847,
+  "ari_frozen_vs_heldout_refit": 0.2819751279357213,
+  "seed_ari_development": {
+    "mean": 0.48084499534090214,
+    "sd": 0.03938740983580571,
+    "min": 0.4120455609741246,
+    "n": 10
+  },
+  "seed_ari_heldout": {
+    "mean": 0.5488467418376229,
+    "sd": 0.05053428535624861,
+    "min": 0.47568962380653823,
+    "n": 10
+  },
+  "mean_cosine_similarity_development": 0.21148503643429684,
+  "mean_cosine_similarity_heldout": 0.21155312805934123,
+  "nmi_primary_topic_development": 0.48029555627457254,
+  "nmi_primary_topic_heldout": 0.48171405091512337,
+  "heldout_sizes": {
+    "min_cluster_size": 38,
+    "max_cluster_size": 766,
+    "min_cluster_share": 0.008529741863075197,
+    "max_cluster_share": 0.17194163860830528,
+    "size_ratio_max_to_min": 20.157894736842106,
+    "n_clusters_below_small_share": 1,
+    "n_empty_clusters": 0
+  },
+  "notes": "The refit model is a diagnostic fitted on 2024-2025 papers in the frozen 2019-2023 feature space. It is not used for selection or assignments. Development similarity is in-sample."
+}

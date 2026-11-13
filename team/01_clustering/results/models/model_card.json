@@ -1,0 +1,38 @@
+{
+  "model_fingerprint": "aceaae32ac14",
+  "mode": "full",
+  "representation": "title_abstract_tfidf",
+  "k": 20,
+  "settings": {
+    "k": 20,
+    "seed": 42,
+    "n_init": 10,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "init": "k-means++"
+  },
+  "n_iter": 36,
+  "converged": true,
+  "development_inertia": 10038.058598302965,
+  "fit_seconds": 12.824,
+  "vectorizer_fit_seconds": 5.725,
+  "fitted_on_years": "development (2019-2023)",
+  "cluster_id_order": "0 = largest development cluster",
+  "dataset_version": "atlas-v1.0-20k",
+  "development_matrix": {
+    "n_documents": 10535,
+    "n_features": 20000,
+    "nonzeros": 900277,
+    "density": 0.0042727906976744185,
+    "sparsity": 0.9957272093023256,
+    "mean_nonzeros_per_document": 85.45581395348837,
+    "empty_documents": 0,
+    "sparse_memory_mb": 10.343,
+    "dense_equivalent_memory_mb": 1607.5
+  },
+  "files": {
+    "arrays": "final_kmeans_model.npz",
+    "metadata": "final_kmeans_model.json"
+  },
+  "loading": "atlas_kmeans.clustering.load_model(directory)"
+}

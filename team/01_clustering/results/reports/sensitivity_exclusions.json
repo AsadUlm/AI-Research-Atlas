@@ -1,0 +1,14 @@
+{
+  "excluded_flags": [
+    "long_text",
+    "non_latin_letters",
+    "low_english_share",
+    "probable_duplicate_copy"
+  ],
+  "documents_flagged": 51,
+  "skipped": false,
+  "development_documents_refit": 10506,
+  "documents_compared": 14939,
+  "ari_vs_final_model": 0.4266737025425535,
+  "interpretation": "ARI near the seed-to-seed ARI means flagged documents do not drive the clustering."
+}

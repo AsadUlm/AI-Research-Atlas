@@ -1,0 +1,337 @@
+{
+  "fit": {
+    "ledger": [
+      {
+        "configuration": "tfidf K=15",
+        "purpose": "K sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "train 2019-2022",
+        "evaluation_split": "validation 2023",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "kmeans_fits": 3,
+        "runtime_seconds": 21.5,
+        "output_files": [
+          "validation_runs.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf K=20",
+        "purpose": "K sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "train 2019-2022",
+        "evaluation_split": "validation 2023",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "kmeans_fits": 3,
+        "runtime_seconds": 25.5,
+        "output_files": [
+          "validation_runs.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf K=25",
+        "purpose": "K sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "train 2019-2022",
+        "evaluation_split": "validation 2023",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "kmeans_fits": 3,
+        "runtime_seconds": 31.8,
+        "output_files": [
+          "validation_runs.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "lsa100 K=20",
+        "purpose": "LSA representation comparison",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "train 2019-2022",
+        "evaluation_split": "validation 2023",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "kmeans_fits": 3,
+        "runtime_seconds": 6.0,
+        "output_files": [
+          "validation_runs.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "lsa200 K=20",
+        "purpose": "LSA representation comparison",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "train 2019-2022",
+        "evaluation_split": "validation 2023",
+        "seeds": [
+          42,
+          123,
+          2026
+        ],
+        "kmeans_fits": 3,
+        "runtime_seconds": 11.8,
+        "output_files": [
+          "validation_runs.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k15_s42",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 7.9,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k20_s42",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 9.3,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k25_s42",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 13.3,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k20_s123",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 123,
+        "kmeans_fits": 1,
+        "runtime_seconds": 10.0,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k20_s2026",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 2026,
+        "kmeans_fits": 1,
+        "runtime_seconds": 9.0,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "lsa100_k20_s42",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 3.0,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "lsa200_k20_s42",
+        "purpose": "development-fitted model for correspondence/trend sensitivity",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023",
+        "evaluation_split": "all years (assignment); held-out 2024-2025 (metrics)",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 6.5,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "tfidf_k20_s42_no_flagged",
+        "purpose": "refit without flagged documents",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "development 2019-2023, unflagged",
+        "evaluation_split": "unflagged documents",
+        "seeds": 42,
+        "kmeans_fits": 1,
+        "runtime_seconds": 19.8,
+        "output_files": [
+          "alt_model_assignments.csv",
+          "development_models.csv"
+        ],
+        "status": "completed"
+      },
+      {
+        "configuration": "drift audit",
+        "purpose": "controlled comparison of held-out refit vs frozen model",
+        "input_version": "atlas-v1.0-20k",
+        "training_split": "held-out 2024-2025 / development subsamples (frozen TF-IDF space)",
+        "evaluation_split": "held-out 2024-2025",
+        "seeds": {
+          "kmeans": [
+            42,
+            123,
+            2026
+          ],
+          "subsample": [
+            1,
+            2,
+            3
+          ]
+        },
+        "kmeans_fits": 6,
+        "runtime_seconds": 27.5,
+        "output_files": [
+          "temporal_drift_audit.csv"
+        ],
+        "status": "completed"
+      }
+    ],
+    "reproduction_check": {
+      "validation_runs_compared": 9,
+      "max_abs_diff_silhouette_val": 0.0,
+      "max_abs_diff_nmi_val": 0.0,
+      "max_abs_diff_train_inertia_per_doc": 0.0,
+      "final_model_refit_identical_to_paper_clusters": true,
+      "final_model_refit_ari_vs_paper_clusters": 1.0
+    },
+    "baseline_k": 20
+  },
+  "analyze": {
+    "analysis_runtime_seconds": 13.0,
+    "figures": [
+      "figA_focus_trends_bootstrap.png",
+      "figB_k_and_lsa_validation.png",
+      "figC_drift_audit.png"
+    ]
+  },
+  "mode": "full",
+  "nature": "post-hoc sensitivity analyses; the K=20 baseline is unchanged",
+  "advanced_config": {
+    "description": "Phase 2.1 post-hoc audit experiments. These are SENSITIVITY analyses run after the K=20 baseline was selected; they never change the baseline and are never used to re-select it. Settings in config/default.json still define the baseline.",
+    "output_subdir": "advanced_experiments",
+    "k_values": [
+      15,
+      20,
+      25
+    ],
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "lsa_components": [
+      100,
+      200
+    ],
+    "svd_seed": 0,
+    "evaluation_subsamples": 20,
+    "evaluation_subsample_size": 1000,
+    "bootstrap_repetitions": 1000,
+    "bootstrap_seed": 20261111,
+    "focus_clusters": [
+      1,
+      10,
+      5,
+      14
+    ],
+    "match_reliable_jaccard": 0.5,
+    "match_partial_jaccard": 0.3,
+    "drift_subsample_seeds": [
+      1,
+      2,
+      3
+    ],
+    "review_sample_size": 8,
+    "review_sample_seed": 7,
+    "new_terms": {
+      "llm": "\\bllms?\\b|large language model",
+      "chatgpt_gpt": "\\bchatgpt\\b|\\bgpt-?\\d?\\b",
+      "diffusion": "\\bdiffusion\\b",
+      "generative_ai": "generative ai|generative artificial intelligence",
+      "transformer": "\\btransformers?\\b"
+    }
+  },
+  "dataset": {
+    "file_sha256": {
+      "clustering_documents.csv": "5e3155d926facfaae1bcab7e79a8bb45d4db9191be8b408e680eed4a871d4bf1",
+      "papers.csv": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3"
+    },
+    "manifest_checked": true,
+    "dataset_version": "atlas-v1.0-20k",
+    "documents_vs_papers": {
+      "documents_not_in_papers": 0,
+      "year_mismatches": 0,
+      "documents_not_marked_eligible": 0,
+      "eligible_papers_missing_from_documents": 0
+    }
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 16,
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "git_commit": "e693c62d63a83e16d4721e8307de435950225627",
+    "git_branch": "labilade",
+    "git_worktree_dirty": true
+  },
+  "last_updated_utc": "2026-11-12T10:51:04+00:00",
+  "timing": {
+    "repeats": 3,
+    "kmeans_fits": 9
+  }
+}

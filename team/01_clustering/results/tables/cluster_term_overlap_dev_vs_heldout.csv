@@ -1,0 +1,21 @@
+cluster_id,top_term_jaccard_dev_vs_heldout,terms_only_in_heldout_top,terms_only_in_development_top
+0,0.6,ai; detection; high; real; systems,different; information; prediction; problem; process
+1,0.3333333333333333,evaluation; fine; generation; large; large language; llm; llms; models llms; performance; reasoning,corpus; english; languages; processing; sentence; task; training; translation; word; words
+2,0.5384615384615384,address; demonstrate; existing; models; module; transformer,art; network; state; state art; supervised; task
+3,0.5384615384615384,dynamics; environments; navigation; real; tasks; time,environment; manipulation; mobile robot; robotics; simulation; social
+4,0.6666666666666666,hardware; inference; parameters; photonic,activation; architecture; gradient; weights
+5,0.48148148148148145,activity recognition; attendance; deep learning; facial recognition; human activity; model; time,action; action recognition; data; features; image; network; video
+6,0.5384615384615384,attention; detection accuracy; module; precision; yolo; yolov8,dataset; deep; image; improved; network; tracking
+7,0.48148148148148145,cloud; depth estimation; environments; multi; point cloud; real; view,accuracy; algorithm; image; images; map; matching; reconstruction
+8,0.9047619047619048,models,network cnn
+9,0.48148148148148145,gnn; gnns; models; networks gnns; neural; reasoning; relationships,embedding; entities; network; ontologies; ontology; representation; semantic
+10,0.5384615384615384,ai systems; generative ai; governance; potential; responsible; transparency,data; ethics; learning; machine; machine learning; social
+11,0.48148148148148145,accuracy; comments; language; model; public; research; sentiment classification,machine; opinion; opinions; people; positive negative; tweets; twitter
+12,0.5384615384615384,environments; exploration; framework; performance; rewards; tasks,action; algorithms; deep; environment; optimal; state
+13,0.7391304347826086,content; learning; user preferences,information; online; preference
+14,0.42857142857142855,datasets; dbi; grouping; high; index; optimal; sales; silhouette,algorithms; data mining; distance; information; means algorithm; mining; number; number clusters
+15,0.48148148148148145,diffusion; diffusion model; diffusion models; image generation; networks gans; quality; text,adversarial network; discriminator; generative models; generator; latent; network; networks
+16,0.2903225806451613,complex; dynamic; efficiency; environments; navigation; obstacle avoidance; optimization; paths; uav; unmanned; vehicles,autonomous; collision; environment; mobile; motion; motion planning; planning algorithm; problem; robots; simulation; trajectory
+17,0.42857142857142855,adversarial attack; attack success; backdoor; black box; defenses; perturbation; security; vulnerabilities,adversarial training; deep; examples; learning; networks; neural; neural networks; training
+18,0.5384615384615384,generalization; performance; pseudo; shifts; source data; target domains,distribution; knowledge; learning; shift; unsupervised; unsupervised domain
+19,0.5384615384615384,datasets; model; models; real; series anomaly; vad,algorithm; detect; detecting; outlier; outlier detection; video

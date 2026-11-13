@@ -1,0 +1,101 @@
+cluster_id,primary_topic,count,share_of_cluster,rank
+0,Data Mining and Machine Learning Applications,205,0.07626488095238096,1
+0,Context-Aware Activity Recognition Systems,145,0.053943452380952384,2
+0,Ethics and Social Impacts of AI,140,0.052083333333333336,3
+0,Imbalanced Data Classification Techniques,128,0.047619047619047616,4
+0,Stochastic Gradient Optimization Techniques,125,0.04650297619047619,5
+1,Topic Modeling,670,0.32988675529295913,1
+1,Natural Language Processing Techniques,366,0.18020679468242246,2
+1,Speech Recognition and Synthesis,282,0.13884785819793205,3
+1,Multimodal Machine Learning Applications,130,0.06400787789266371,4
+1,Speech and dialogue systems,82,0.04037419990152634,5
+2,Advanced Neural Network Applications,261,0.20796812749003984,1
+2,Domain Adaptation and Few-Shot Learning,160,0.12749003984063745,2
+2,Multimodal Machine Learning Applications,143,0.11394422310756971,3
+2,Generative Adversarial Networks and Image Synthesis,102,0.08127490039840637,4
+2,Video Surveillance and Tracking Methods,90,0.07171314741035857,5
+3,Robot Manipulation and Learning,224,0.224,1
+3,Social Robot Interaction and HRI,181,0.181,2
+3,Control and Dynamics of Mobile Robots,151,0.151,3
+3,Robotic Locomotion and Control,145,0.145,4
+3,Robotics and Automated Systems,61,0.061,5
+4,Advanced Neural Network Applications,190,0.253671562082777,1
+4,Neural Networks and Applications,186,0.24833110814419226,2
+4,Stochastic Gradient Optimization Techniques,66,0.08811748998664887,3
+4,Neural Networks and Reservoir Computing,60,0.0801068090787717,4
+4,Adversarial Robustness in Machine Learning,31,0.04138851802403204,5
+5,Face recognition and analysis,209,0.2994269340974212,1
+5,Handwritten Text Recognition Techniques,86,0.12320916905444126,2
+5,Human Pose and Action Recognition,82,0.1174785100286533,3
+5,Context-Aware Activity Recognition Systems,80,0.11461318051575932,4
+5,Face and Expression Recognition,51,0.07306590257879657,5
+6,Advanced Neural Network Applications,499,0.6447028423772609,1
+6,Video Surveillance and Tracking Methods,163,0.21059431524547803,2
+6,Visual Attention and Saliency Detection,22,0.028423772609819122,3
+6,Handwritten Text Recognition Techniques,11,0.014211886304909561,4
+6,Image and Object Detection Techniques,11,0.014211886304909561,5
+7,Robotics and Sensor-Based Localization,277,0.4294573643410853,1
+7,Advanced Vision and Imaging,149,0.2310077519379845,2
+7,Human Pose and Action Recognition,70,0.10852713178294573,3
+7,Advanced Image and Video Retrieval Techniques,36,0.05581395348837209,4
+7,Robot Manipulation and Learning,33,0.05116279069767442,5
+8,Advanced Neural Network Applications,317,0.5146103896103896,1
+8,Handwritten Text Recognition Techniques,60,0.09740259740259741,2
+8,Human Pose and Action Recognition,24,0.03896103896103896,3
+8,Context-Aware Activity Recognition Systems,21,0.03409090909090909,4
+8,Face recognition and analysis,21,0.03409090909090909,5
+9,Advanced Graph Neural Networks,237,0.41074523396880414,1
+9,Semantic Web and Ontologies,141,0.24436741767764297,2
+9,Topic Modeling,64,0.11091854419410745,3
+9,Recommender Systems and Techniques,21,0.036395147313691506,4
+9,Multimodal Machine Learning Applications,11,0.019064124783362217,5
+10,Ethics and Social Impacts of AI,315,0.39823008849557523,1
+10,Artificial Intelligence Applications,169,0.213653603034134,2
+10,Explainable Artificial Intelligence (XAI),73,0.0922882427307206,3
+10,Artificial Intelligence in Games,26,0.03286978508217446,4
+10,Social Robot Interaction and HRI,21,0.02654867256637168,5
+11,Sentiment Analysis and Opinion Mining,457,0.8526119402985075,1
+11,Hate Speech and Cyberbullying Detection,37,0.06902985074626866,2
+11,Text and Document Classification Technologies,9,0.016791044776119403,3
+11,Authorship Attribution and Profiling,6,0.011194029850746268,4
+11,Recommender Systems and Techniques,6,0.011194029850746268,5
+12,Reinforcement Learning in Robotics,417,0.8081395348837209,1
+12,Artificial Intelligence in Games,11,0.02131782945736434,2
+12,Robotic Path Planning Algorithms,9,0.01744186046511628,3
+12,Multi-Agent Systems and Negotiation,8,0.015503875968992248,4
+12,Recommender Systems and Techniques,8,0.015503875968992248,5
+13,Recommender Systems and Techniques,454,0.9700854700854701,1
+13,Ethics and Social Impacts of AI,4,0.008547008547008548,2
+13,Context-Aware Activity Recognition Systems,3,0.00641025641025641,3
+13,Multi-Agent Systems and Negotiation,2,0.004273504273504274,4
+13,AI-based Problem Solving and Planning,1,0.002136752136752137,5
+14,Advanced Clustering Algorithms Research,195,0.5735294117647058,1
+14,Data Mining and Machine Learning Applications,73,0.21470588235294116,2
+14,Face and Expression Recognition,8,0.023529411764705882,3
+14,Bayesian Methods and Mixture Models,7,0.020588235294117647,4
+14,Image Retrieval and Classification Techniques,6,0.01764705882352941,5
+15,Generative Adversarial Networks and Image Synthesis,242,0.7267267267267268,1
+15,Speech Recognition and Synthesis,13,0.03903903903903904,2
+15,Topic Modeling,9,0.02702702702702703,3
+15,Imbalanced Data Classification Techniques,8,0.024024024024024024,4
+15,Adversarial Robustness in Machine Learning,6,0.018018018018018018,5
+16,Robotic Path Planning Algorithms,257,0.8081761006289309,1
+16,Robotics and Sensor-Based Localization,15,0.04716981132075472,2
+16,Reinforcement Learning in Robotics,14,0.0440251572327044,3
+16,Control and Dynamics of Mobile Robots,11,0.03459119496855346,4
+16,Robot Manipulation and Learning,7,0.0220125786163522,5
+17,Adversarial Robustness in Machine Learning,246,0.9534883720930233,1
+17,Domain Adaptation and Few-Shot Learning,2,0.007751937984496124,2
+17,Explainable Artificial Intelligence (XAI),2,0.007751937984496124,3
+17,Advanced Graph Neural Networks,1,0.003875968992248062,4
+17,Advanced Vision and Imaging,1,0.003875968992248062,5
+18,Domain Adaptation and Few-Shot Learning,130,0.6735751295336787,1
+18,Generative Adversarial Networks and Image Synthesis,8,0.04145077720207254,2
+18,Video Surveillance and Tracking Methods,8,0.04145077720207254,3
+18,Natural Language Processing Techniques,7,0.03626943005181347,4
+18,Speech Recognition and Synthesis,6,0.031088082901554404,5
+19,Anomaly Detection Techniques and Applications,177,0.8676470588235294,1
+19,Advanced Graph Neural Networks,5,0.024509803921568627,2
+19,Context-Aware Activity Recognition Systems,5,0.024509803921568627,3
+19,Imbalanced Data Classification Techniques,4,0.0196078431372549,4
+19,Advanced Neural Network Applications,2,0.00980392156862745,5

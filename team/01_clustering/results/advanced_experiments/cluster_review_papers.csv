@@ -1,0 +1,361 @@
+cluster_id,role,paper_id,year,primary_topic,cosine_similarity_to_centroid,title
+0,closest_to_centroid,W2954936648,2019,Context-Aware Activity Recognition Systems,0.259839328099,Effectiveness analysis of machine learning classification models for predicting personalized context-aware smartphone usage
+0,closest_to_centroid,W4386883444,2023,Data Mining and Machine Learning Applications,0.256970414745,Classifying YouTube Videos Based on Their Quality: A Comparative Study of Seven Machine Learning Algorithms
+0,closest_to_centroid,W4389544777,2023,Speech Recognition and Synthesis,0.255532299459,Machine Learning based Gender Prediction by Exploring Diverse Audio Features
+0,closest_to_centroid,W2913070902,2019,Machine Learning and Data Classification,0.245834445817,Performance Comparison of Machine Learning Platforms
+0,closest_to_centroid,W4318812304,2022,Imbalanced Data Classification Techniques,0.241396985454,Fast Stochastic Recursive Momentum Methods for Imbalanced Data Mining
+0,closest_to_centroid,W2950603623,2019,Text and Document Classification Technologies,0.239690516725,Approaches for Using Machine Learning Algorithms with Large Label Sets for Rotorcraft Maintenance
+0,closest_to_centroid,W4296992836,2022,Data Mining and Machine Learning Applications,0.238194092355,Top 10 Differences between Machine Learning Engineers and Data Scientists
+0,closest_to_centroid,W3129273212,2020,Data Stream Mining Techniques,0.237527189108,TEDD: Robust Detection of Unstable Temporal Features
+0,closest_to_centroid,W3172009779,2021,Authorship Attribution and Profiling,0.237500290376,Gender identification on Twitter
+0,closest_to_centroid,W3194327657,2019,Imbalanced Data Classification Techniques,0.235719198879,Cost-Sensitive Selective Classification and its Applications to Online Fraud Management
+0,random_sample,W4386858512,2023,Data Mining and Machine Learning Applications,0.165816173426,Wordle game analysis based on Grey Wolf optimization algorithm and LSTM
+0,random_sample,W7216302864,2024,Data Mining and Machine Learning Applications,0.160838260757,PENERAPAN ALGORITMA NAIVE BAYES BERBASIS FORWARD SELECTION UNTUK MEMPREDIKSI PENJUALAN MOBIL BEKAS
+0,random_sample,W4414546621,2025,Generative Adversarial Networks and Image Synthesis,0.154900729777,Systematic Parameter Optimization for LoRA-Based Architectural Massing Generation Using Diffusion Models
+0,random_sample,W4415486838,2024,Advanced Neural Network Applications,0.172579335925,Adaptive Machine Learning for Resource- Constrained Environments: A Path toward Sustainable AI
+0,random_sample,W3174318261,2021,Machine Learning and Algorithms,0.13988732816,Weak learning convex sets under normal distributions
+0,random_sample,W4224916734,2022,Speech Recognition and Synthesis,0.141773663713,Distribution Learning for Age Estimation from Speech
+0,random_sample,W4300642372,2022,Data Mining and Machine Learning Applications,0.153268202372,Automobile Price Prediction using Regression Models
+0,random_sample,W7125014538,2025,Video Surveillance and Tracking Methods,0.097719477289,"Securevision-Pro: A Real-Time AI Surveillance Suite for Violence, Hazard, and Safety Detection with Audio-Visual Intelligence"
+1,closest_to_centroid,W4294133266,2022,Topic Modeling,0.332363493462,From Word Embeddings to Pre-Trained Language Models: A State-of-the-Art Walkthrough
+1,closest_to_centroid,W4292199287,2022,Topic Modeling,0.330404962786,A pre-trained BERT for Korean medical natural language processing
+1,closest_to_centroid,W4319591946,2023,Topic Modeling,0.313546385533,A Comprehensive Comparison of Pre-training Language Models
+1,closest_to_centroid,W4391021666,2023,Speech Recognition and Synthesis,0.293489166838,On Decoder-Only Architecture For Speech-to-Text and Large Language Model Integration
+1,closest_to_centroid,W4362631754,2023,Topic Modeling,0.288815959523,MiniRBT: A Two-stage Distilled Small Chinese Pre-trained Model
+1,closest_to_centroid,W4389524054,2023,Topic Modeling,0.286907274486,GradSim: Gradient-Based Language Grouping for Effective Multilingual Training
+1,closest_to_centroid,W3173585224,2021,Multimodal Machine Learning Applications,0.285096855167,VisualMRC: Machine Reading Comprehension on Document Images
+1,closest_to_centroid,W4205895657,2021,Natural Language Processing Techniques,0.280167787493,A Hidden Markov Model-based Part of Speech Tagger for Shekki’noono Language
+1,closest_to_centroid,W3033916809,2020,Topic Modeling,0.280141012335,Exploring Cross-sentence Contexts for Named Entity Recognition with BERT
+1,closest_to_centroid,W2940200615,2019,Speech Recognition and Synthesis,0.279664309808,Multi-speaker Sequence-to-sequence Speech Synthesis for Data Augmentation in Acoustic-to-word Speech Recognition
+1,random_sample,W4400869639,2024,Topic Modeling,0.233211651835,LLM-Commentator: Novel fine-tuning strategies of large language models for automatic commentary generation using football event data
+1,random_sample,W3160164480,2020,Sentiment Analysis and Opinion Mining,0.13752481849,Using co-occurrence network to analyse students' satisfaction with classes – a case study
+1,random_sample,W4300610153,2022,Authorship Attribution and Profiling,0.121255159118,Reproduction and Replication of an Adversarial Stylometry Experiment
+1,random_sample,W4254209484,2019,Natural Language Processing Techniques,0.187542218527,Issues in Urdu-Hindi NER Output of Google and Bing Translator: An Orthographic Perspective
+1,random_sample,W3161646700,2021,Natural Language Processing Techniques,0.240207247498,Ensemble-based Transfer Learning for Low-resource Machine Translation Quality Estimation
+1,random_sample,W4409602594,2022,Advanced Text Analysis Techniques,0.162510596933,Penerapan Algoritma Text Mining dan Lexrank dalam Meringkas Teks Secara Otomatis
+1,random_sample,W4404352403,2024,Natural Language Processing Techniques,0.119191813524,DAG: Dictionary-Augmented Generation for Disambiguation of Sentences in Endangered Uralic Languages using ChatGPT
+1,random_sample,W7131849903,2024,Natural Language Processing Techniques,0.232399792601,WikiSplit++: Easy Data Refinement for Split and Rephrase
+2,closest_to_centroid,W4380303571,2023,Advanced Image and Video Retrieval Techniques,0.317946359744,Deep Semantic-Aware Proxy Hashing for Multi-Label Cross-Modal Retrieval
+2,closest_to_centroid,W4291653109,2022,Visual Attention and Saliency Detection,0.300820616458,Deep Object Co-Segmentation and Co-Saliency Detection via High-Order Spatial-Semantic Network Modulation
+2,closest_to_centroid,W3192829953,2021,Advanced Neural Network Applications,0.291291674856,MGSeg: Multiple Granularity-Based Real-Time Semantic Segmentation Network
+2,closest_to_centroid,W4384024451,2023,Advanced Neural Network Applications,0.286901511159,Attention Guided Enhancement Network for Weakly Supervised Semantic Segmentation
+2,closest_to_centroid,W4221149563,2022,Domain Adaptation and Few-Shot Learning,0.285017945373,Fully Self-Supervised Learning for Semantic Segmentation
+2,closest_to_centroid,W3157672516,2021,Advanced Neural Network Applications,0.2843285849,Extracting Structured Supervision From Captions for Weakly Supervised Semantic Segmentation
+2,closest_to_centroid,W4382240197,2023,Advanced Image and Video Retrieval Techniques,0.283605298727,Contrastive Masked Autoencoders for Self-Supervised Video Hashing
+2,closest_to_centroid,W3020644674,2020,Advanced Neural Network Applications,0.281148144621,Distance Guided Channel Weighting for Semantic Segmentation
+2,closest_to_centroid,W4321770538,2023,Human Pose and Action Recognition,0.27916192752,Focusing Fine-Grained Action by Self-Attention-Enhanced Graph Neural Networks With Contrastive Learning
+2,closest_to_centroid,W4321485374,2023,Handwritten Text Recognition Techniques,0.278009236753,Visual Matching is Enough for Scene Text Retrieval
+2,random_sample,W4403033246,2024,Advanced Neural Network Applications,0.189135352299,Tire tread detection based on fusion of spatial and frequency domain features
+2,random_sample,W4394625632,2024,Advanced Neural Network Applications,0.247167549238,Frequency Attention for Knowledge Distillation
+2,random_sample,W4312631165,2022,Advanced Neural Network Applications,0.18736750034,Revisiting Near/Remote Sensing with Geospatial Attention
+2,random_sample,W4416964006,2025,Advanced Neural Network Applications,0.138586111757,Plant Identification in Sanjiangyuan Region Based on Improved Yolov8n
+2,random_sample,W4309680702,2022,Video Surveillance and Tracking Methods,0.247014841757,D-TransT: Deformable Transformer Tracking
+2,random_sample,W4224927203,2022,Advanced Neural Network Applications,0.185731931205,Confidence-Aware Multi-Teacher Knowledge Distillation
+2,random_sample,W4385849068,2023,Face recognition and analysis,0.193691103293,MixBCT: Towards Self-Adapting Backward-Compatible Training
+2,random_sample,W3175826484,2021,Domain Adaptation and Few-Shot Learning,0.193830176852,Residual Proportion Multilayer Perceptron For Few-Shot Classification
+3,closest_to_centroid,W2909019673,2019,Control and Dynamics of Mobile Robots,0.337060180663,Motion Control and Velocity-Based Dynamic Compensation for Mobile Robots
+3,closest_to_centroid,W4388909739,2023,Robot Manipulation and Learning,0.312083231125,Adaptive Admittance Control for Safety-Critical Physical Human Robot Collaboration
+3,closest_to_centroid,W4315629426,2023,Social Robot Interaction and HRI,0.308175842566,"At Least, Be Human: Humanizing the Robot as a Medium for Communication"
+3,closest_to_centroid,W4381785626,2023,Robot Manipulation and Learning,0.307380483322,Impedance Learning for Human-Guided Robots in Contact With Unknown Environments
+3,closest_to_centroid,W2944339597,2019,Robotic Path Planning Algorithms,0.306915084118,A Novel Prototype Model for Swarm Mobile Robot Navigation Based Fuzzy Logic Controller
+3,closest_to_centroid,W3107958906,2020,Control and Dynamics of Mobile Robots,0.303152560996,Approach to Social Implementation Project Using Autonomous Mobile Robot TAKAO Series
+3,closest_to_centroid,W2981810149,2019,Robot Manipulation and Learning,0.3028757572,Multi-collision Detection for Collaborative Robot
+3,closest_to_centroid,W3003830067,2019,Control and Dynamics of Mobile Robots,0.301598050143,Mobile Robot Learning from Human Demonstrations with Nonlinear Model Predictive Control
+3,closest_to_centroid,W4230653462,2019,Robotic Locomotion and Control,0.297400719502,Assistive Intelligent Humanoid Robot in Human Environment
+3,closest_to_centroid,W2924463462,2019,Robotics and Automated Systems,0.294811407073,High interactive sensory robot system design in the indoor autonomous services applications
+3,random_sample,W4225769949,2022,Robotic Locomotion and Control,0.241210148166,Optimization of Pelvic Rotation Walking Pattern Considering Future States Using Model Predictive Control to Increase the Step Length
+3,random_sample,W4407923525,2025,Control and Dynamics of Mobile Robots,0.227663905046,COMPREHENSIVE REVIEW OF DESIGN AND DEVELOPMENT OF A SELF-BALANCING ROBOT WITH STABILITY CONTROL FOR UNEVEN SURFACES
+3,random_sample,W3166310024,2021,Robotics and Automated Systems,0.140355960717,A design of home smart nursing robot based on Raspberry Pi
+3,random_sample,W2989774468,2019,Robotic Locomotion and Control,0.23096111083,New hexapod robot's arc legs design and optimization
+3,random_sample,W4413917765,2025,Reinforcement Learning in Robotics,0.147817094697,Vision Transformers for End-to-End Vision-Based Quadrotor Obstacle Avoidance
+3,random_sample,W4312558512,2021,Social Robot Interaction and HRI,0.123401938632,"Cognitive Aspects of Cyber-Physical Systems for Pedagogical Rehabilitation: Towards a ""STEAM"" Approach to Inclusive Education"
+3,random_sample,W3138049487,2021,Social Robot Interaction and HRI,0.183204964666,Vocal Synchrony of Robots Boosts Positive Affective Empathy
+3,random_sample,W3020222504,2020,Robotic Path Planning Algorithms,0.224328667355,Multi-Robot Motion Planning of k-Colored Discs Is PSPACE-Hard
+4,closest_to_centroid,W4386896055,2023,Neural Networks and Applications,0.369260053816,Critical Review of Neural Network Generations and Models Design
+4,closest_to_centroid,W4362719847,2023,Neural Networks and Applications,0.344917720252,A Short Overview of the Main Concepts of Artificial Neural Networks
+4,closest_to_centroid,W3023402059,2021,Explainable Artificial Intelligence (XAI),0.334872825949,ExpDNN: Explainable Deep Neural Network
+4,closest_to_centroid,W3177615605,2020,Advanced Neural Network Applications,0.334776170086,Architectures for Image Classification and Performance Analysis Using Different Convolution Neural Network and Deep Neural Networks and Different Combinations of Activation Functions
+4,closest_to_centroid,W3175461337,2021,Neural Networks and Applications,0.324480992433,Comparative Analysis of Activation Functions Used in the Hidden Layers of Deep Neural Networks
+4,closest_to_centroid,W4206024927,2021,Neural Networks and Applications,0.323024857711,Determine the Architecture of ANNs by Using the Peak Search Algorithm and Delta Values
+4,closest_to_centroid,W3035826382,2020,Advanced Neural Network Applications,0.317936811339,L2L: A Highly Accurate Log_2_Lead Quantization of Pre-trained Neural Networks
+4,closest_to_centroid,W3092663764,2020,Handwritten Text Recognition Techniques,0.316328452732,Research on character recognition technology based on neural network
+4,closest_to_centroid,W3207930570,2021,Advanced Neural Network Applications,0.315278566706,Training Deep Neural Networks with Joint Quantization and Pruning of Weights and Activations
+4,closest_to_centroid,W4283209788,2022,Neural Networks and Applications,0.313037865436,VARIANTS OF NEURAL NETWORKS: A REVIEW
+4,random_sample,W3185802380,2019,Neural Networks and Applications,0.237243775041,"The Universal Approximation Property: Characterizations, Existence, and a Canonical Topology for Deep-Learning"
+4,random_sample,W2904352207,2019,Advanced Neural Network Applications,0.218598425336,ShuffleNASNets: Efficient CNN models through modified Efficient Neural Architecture Search
+4,random_sample,W3033232261,2020,Neural Networks and Applications,0.266001543742,Complexity for deep neural networks and other characteristics of deep feature representations
+4,random_sample,W3035826382,2020,Advanced Neural Network Applications,0.317936811339,L2L: A Highly Accurate Log_2_Lead Quantization of Pre-trained Neural Networks
+4,random_sample,W3115788086,2020,Advanced Neural Network Applications,0.264374308092,Deep Neural Networks Capabilities for Semantic Segmentation of Noisy Aerial Images
+4,random_sample,W3113100520,2021,Face and Expression Recognition,0.179536613744,Deep Manifold Computing and Visualization Using Elastic Locally Isometric Smoothness
+4,random_sample,W4412171205,2025,Recommender Systems and Techniques,0.161836882391,"Cross-Modal Neural Architecture Integrating BERT, 3D-CNN and DNN for Personalized Recommendation of Ideological and Political Educational Resources"
+4,random_sample,W4399729558,2024,Data Mining and Machine Learning Applications,0.203116483388,"Accuracy Comparison of Logistic Regression, Random Forest, and Neural Networks Applied to Real MaaS Data"
+5,closest_to_centroid,W4293093600,2022,Face recognition and analysis,0.399509766448,Ingenious Methodology to Detect Disguised Human Faces with Masks using Deep Neural Network
+5,closest_to_centroid,W4353088285,2023,Face recognition and analysis,0.384733676455,Face Recognition with Deep Neural Network in Real-World Scenes
+5,closest_to_centroid,W3191679913,2021,Face recognition and analysis,0.367015276905,Face Recognition Locker
+5,closest_to_centroid,W3160466792,2021,Face recognition and analysis,0.360608421272,A Report on Automatic Face Recognition: Traditional to Modern Deep Learning Techniques
+5,closest_to_centroid,W4288357713,2019,Face and Expression Recognition,0.358875427705,Survey of Image Based Operative Face Recognition Algorithms
+5,closest_to_centroid,W2946414771,2019,Face and Expression Recognition,0.351343087092,Performance Evaluation of Kernel-Based Feature Extraction Techniques for Face Recognition System
+5,closest_to_centroid,W4312562774,2022,Face recognition and analysis,0.347650780359,Machine Learning Face Recognition Model for Employee Tracking and Attendance System
+5,closest_to_centroid,W3121670271,2020,Face recognition and analysis,0.34424215311,Face recognition in healthcare: general overview
+5,closest_to_centroid,W4312756249,2022,Face and Expression Recognition,0.342794529103,Illumination invariant face recognition using MSVM
+5,closest_to_centroid,W3047094360,2020,Face recognition and analysis,0.340948972915,Face Recognition Based on Multiple Video Cameras
+5,random_sample,W2966475084,2019,Context-Aware Activity Recognition Systems,0.195231913153,Action Recognition in Real Homes using Low Resolution Depth Video Data
+5,random_sample,W2915874153,2019,Human Pose and Action Recognition,0.255417874446,An effective human action recognition system based on Zernike moment features
+5,random_sample,W4365512037,2023,Human Pose and Action Recognition,0.225884007633,A 3DCNN-Based Knowledge Distillation Framework for Human Activity Recognition
+5,random_sample,W3203092022,2021,Face recognition and analysis,0.211179586792,Data gap decomposed by auxiliary modality for NIR‐VIS heterogeneous face recognition
+5,random_sample,W4281705685,2022,Context-Aware Activity Recognition Systems,0.192427260185,Semi-Supervised Learning for Forklift Activity Recognition from Controller Area Network (CAN) Signals
+5,random_sample,W4288388987,2022,Advanced Neural Network Applications,0.197111033473,Classifying Thai Occupation from Images using Deep Learning with Grayscale Feature Extractor
+5,random_sample,W4295127471,2022,Face and Expression Recognition,0.177581975437,Bi-level optimization-based projective non-negative matrix factorization
+5,random_sample,W7125698922,2025,Human Pose and Action Recognition,0.233797956606,Deep Recognition of Group Behavior in Crowded Scenes Using ResNet-STAN Fusion
+6,closest_to_centroid,W3083386793,2020,Advanced Neural Network Applications,0.388815011429,Object Detection from Images using Convolutional Neural Network based on Deep Learning
+6,closest_to_centroid,W4224283975,2022,Advanced Neural Network Applications,0.355719300935,Multi-scene small object detection with modified YOLOv4
+6,closest_to_centroid,W4293198759,2022,Advanced Neural Network Applications,0.35053274033,A Stable Lightweight and Adaptive Feature Enhanced Convolution Neural Network for Efficient Railway Transit Object Detection
+6,closest_to_centroid,W4390680896,2023,Advanced Neural Network Applications,0.346351418115,Small Object Detection Algorithm in Drone Aerial Images Based on Improved YOLOv5
+6,closest_to_centroid,W3094093340,2020,Advanced Neural Network Applications,0.344833182976,Evaluating One Stage Detector Architecture of Convolutional Neural Network for Threat Object Detection Using X-Ray Baggage Security Imaging
+6,closest_to_centroid,W4386879330,2023,Advanced Neural Network Applications,0.339178905745,MHLDet: A Multi-Scale and High-Precision Lightweight Object Detector Based on Large Receptive Field and Attention Mechanism for Remote Sensing Images
+6,closest_to_centroid,W3211327688,2021,Advanced Neural Network Applications,0.336920866551,Realtime Object Detection Using TensorFlow an application of ML
+6,closest_to_centroid,W3216924781,2021,Advanced Neural Network Applications,0.336002201274,Progress of object detection: methods and future directions
+6,closest_to_centroid,W4313032837,2022,Advanced Neural Network Applications,0.335986637098,A Dense-Aware Cross-splitNet for Object Detection and Recognition
+6,closest_to_centroid,W4385812012,2023,Advanced Neural Network Applications,0.335968183319,Improved Traffic Small Object Detection via Cross-Layer Feature Fusion and Channel Attention
+6,random_sample,W3129282963,2021,Advanced Neural Network Applications,0.249210820622,A Survey on Deep Learning Based Methods and Datasets for Monocular 3D Object Detection
+6,random_sample,W4410887324,2025,Advanced Neural Network Applications,0.232407440332,Object Detection and Identification for Car Reverse Based on Convolution Network Computation
+6,random_sample,W4312438717,2022,Advanced Neural Network Applications,0.251086639958,Research on the Application of Hotel Cleanliness Compliance Detection Algorithm Based on WGAN
+6,random_sample,W3164113393,2021,Advanced Neural Network Applications,0.208045419867,Arbitrary-Oriented Ship Detection Based on RetinaNet for Remote Sensing Images
+6,random_sample,W4320497557,2023,Advanced Neural Network Applications,0.234727481628,Optimized and Efficient Color Prediction Algorithms Using Mask R-CNN
+6,random_sample,W3210117440,2021,Advanced Neural Network Applications,0.328841374966,Detection Continuity Loss for Video Object Detection
+6,random_sample,W4383821993,2023,Video Surveillance and Tracking Methods,0.20543463481,Computer Vision Techniques for Military Surveillance Drones
+6,random_sample,W4412016294,2025,Video Surveillance and Tracking Methods,0.226337850832,Generic Representation Learning for Vehicle Association Guided by Foundational Models
+7,closest_to_centroid,W4285260479,2022,Robotics and Sensor-Based Localization,0.355508214819,Robust Pose Estimation via Hybrid Point and Twin Line Reprojection for RGB-D Vision Navigation
+7,closest_to_centroid,W2986250894,2019,Robotics and Sensor-Based Localization,0.338156003258,Robust Monocular Visual Odometry Trajectory Estimation in Urban Environments
+7,closest_to_centroid,W3208394050,2021,Human Pose and Action Recognition,0.337818868203,3D Human Pose Estimation Using RGBD Camera
+7,closest_to_centroid,W3118803506,2021,Robot Manipulation and Learning,0.331393443805,L6DNet: Light 6 DoF Network for Robust and Precise Object Pose Estimation With Small Datasets
+7,closest_to_centroid,W3048900641,2020,Robotics and Sensor-Based Localization,0.329754044719,REAL-TIME SLAM FOR THE OFF-ROAD AUTONOMOUS DRIVING
+7,closest_to_centroid,W4312708709,2022,Robotics and Sensor-Based Localization,0.322670716553,MDF-SLAM: Monocular Dense 3D Reconstruction Based on Depth Estimation
+7,closest_to_centroid,W3110870077,2020,Robotics and Sensor-Based Localization,0.322345295904,An Integrated GNSS/LiDAR-SLAM Pose Estimation Framework for Large-Scale Map Building in Partially GNSS-Denied Environments
+7,closest_to_centroid,W3150109383,2021,Robotics and Sensor-Based Localization,0.320967140912,Compact 3D Map-Based Monocular Localization Using Semantic Edge Alignment
+7,closest_to_centroid,W2997897143,2019,Human Pose and Action Recognition,0.319855159893,Real-time 3D pose estimation by RGB-D camera for prediction of human motion
+7,closest_to_centroid,W4315836507,2022,Robotics and Sensor-Based Localization,0.317876794419,A Cubature Kalman Filtering Algorithm for Robot Pose Estimation
+7,random_sample,W2991853568,2019,Robotics and Sensor-Based Localization,0.189813087277,A Novel Multifeature Based On-Site Calibration Method for LiDAR-IMU System
+7,random_sample,W3004274804,2019,Robotics and Sensor-Based Localization,0.301248910076,A Robust Laser-Inertial Odometry and Mapping Method for Large-Scale Highway Environments
+7,random_sample,W4311176434,2022,Advanced Vision and Imaging,0.214418440655,Stereo Vision
+7,random_sample,W4283659861,2022,Robotics and Sensor-Based Localization,0.140370384643,Electric three-wheel chassis
+7,random_sample,W4413918841,2025,Advanced Neural Network Applications,0.221967416069,SliceOcc: Indoor 3D Semantic Occupancy Prediction with Vertical Slice Representation
+7,random_sample,W3041775162,2020,Human Pose and Action Recognition,0.162098239849,Characterization of a low-cost markerless system for 3D gait analysis
+7,random_sample,W3112320064,2020,Robotics and Sensor-Based Localization,0.192122932899,Interest point detection from multi‐beam light detection and ranging point cloud using unsupervised convolutional neural network
+7,random_sample,W4214608033,2022,Advanced Vision and Imaging,0.176440239367,Giant Panda Video Image Sequence and Application in 3D Reconstruction
+8,closest_to_centroid,W4323313312,2023,Advanced Neural Network Applications,0.386639200416,"Theoretical Understanding of Convolutional Neural Network: Concepts, Architectures, Applications, Future Directions"
+8,closest_to_centroid,W3167144062,2021,Handwritten Text Recognition Techniques,0.363065511288,Image Character Recognition using Convolutional Neural Networks
+8,closest_to_centroid,W3011374554,2019,Face recognition and analysis,0.360875441058,Deep Residual Neural Network for Age Classification with Face Image
+8,closest_to_centroid,W4387713555,2023,Handwritten Text Recognition Techniques,0.352645981976,Detection of Kids Handwriting for Numbers With Convolutional Neural Network Algorithm
+8,closest_to_centroid,W4212796507,2021,Advanced Neural Network Applications,0.35227148021,A Review of Convolution Neural Network Used in Various Applications
+8,closest_to_centroid,W4361857737,2023,Advanced Neural Network Applications,0.346828546349,A Review on 3D Convolutional Neural Network
+8,closest_to_centroid,W4375853943,2023,Advanced Neural Network Applications,0.345663363149,Convolutional Neural Networks: An Analysis of Varying Factors
+8,closest_to_centroid,W4246472218,2021,Advanced Neural Network Applications,0.344848844776,An Analysis on Object Recognition Using Convolutional Neural Networks
+8,closest_to_centroid,W4221071885,2022,Advanced Neural Network Applications,0.34473672925,Fast recognition system forTree images based on dual-task Gabor convolutional neural network
+8,closest_to_centroid,W4387043295,2023,Advanced Neural Network Applications,0.342701113854,Advancing Weather Image Classification Using Deep Convolutional Neural Networks
+8,random_sample,W4413227817,2025,Advanced Neural Network Applications,0.250930125895,Designing an AI Model for Learning Device Identification in Classrooms
+8,random_sample,W4292574991,2022,Handwritten Text Recognition Techniques,0.207982334857,An Image-based Intelligent System for Data Extraction
+8,random_sample,W4312035952,2022,Advanced Neural Network Applications,0.306431582689,The Application of Neural Network in Dish Recognition
+8,random_sample,W3112555387,2020,Human Pose and Action Recognition,0.266526494181,Violence Detection in Videos using Deep Recurrent and Convolutional Neural Networks
+8,random_sample,W4366504378,2022,Multimodal Machine Learning Applications,0.227426780318,Image Feature Understanding and Semantic Representation Based on Deep Learning
+8,random_sample,W3036665536,2020,Advanced Neural Network Applications,0.244265151351,Class Attention Map Distillation for Efficient Semantic Segmentation
+8,random_sample,W4323894731,2022,Text and Document Classification Technologies,0.207276249434,Recommendation News For Joumalist Based on Twitter Data Using CNN
+8,random_sample,W3156650881,2021,Advanced Neural Network Applications,0.164693508349,Towards Efficient Convolutional Network Models with Filter Distribution Templates
+9,closest_to_centroid,W4387929565,2023,Advanced Graph Neural Networks,0.391516649621,A Study on Knowledge Graph Embeddings and Graph Neural Networks for Web Of Things
+9,closest_to_centroid,W4206227778,2021,Advanced Graph Neural Networks,0.374003194451,Design of Warning System Based on Knowledge Graph
+9,closest_to_centroid,W2997777208,2019,Advanced Graph Neural Networks,0.361440938288,Knowledge Graph Embedding Based On Multi-information Fusion
+9,closest_to_centroid,W3012774908,2020,Advanced Graph Neural Networks,0.352570456893,K-Core Based Temporal Graph Convolutional Network for Dynamic Graphs
+9,closest_to_centroid,W4372262735,2023,Recommender Systems and Techniques,0.341591077731,Dual-graph co-representation learning for knowledge-Graph Enhanced Recommendation
+9,closest_to_centroid,W3209829094,2021,Topic Modeling,0.341210771045,Automated Query Graph Generation for Querying Knowledge Graphs
+9,closest_to_centroid,W4385278011,2023,Topic Modeling,0.341081369829,Retrieval-Augmented Knowledge Graph Reasoning for Commonsense Question Answering
+9,closest_to_centroid,W4319162170,2023,Topic Modeling,0.340362928136,A quantum‐like approach for text generation from knowledge graphs
+9,closest_to_centroid,W2903963001,2019,Advanced Graph Neural Networks,0.339602471444,Entity Alignment between Knowledge Graphs Using Attribute Embeddings
+9,closest_to_centroid,W4392943490,2023,Advanced Graph Neural Networks,0.325397481226,Robot Fault Knowledge Graph Completion Based on Relational Graph Convolutional Network
+9,random_sample,W4322731643,2022,Semantic Web and Ontologies,0.234315226228,Research on Knowledge Service System of Land Big Data Based on Knowledge Graph
+9,random_sample,W4403331977,2024,Video Surveillance and Tracking Methods,0.179834405188,SSP-GNN: Learning to Track via Bilevel Optimization
+9,random_sample,W3131537575,2020,Neural Networks and Applications,0.221057660568,The Analysis of Artificial Neural Network Structure Recovery Possibilities Based on the Theory of Graphs
+9,random_sample,W4303833131,2022,Semantic Web and Ontologies,0.160884804327,Ontology-Based Semantic Checking of Data in Railway Infrastructure Information Systems
+9,random_sample,W3092652144,2021,Advanced Graph Neural Networks,0.152538752271,Fast Graph Kernel with Optical Random Features
+9,random_sample,W3035658562,2020,Advanced Graph Neural Networks,0.269458969552,Graph-Aware Transformer: Is Attention All Graphs Need?
+9,random_sample,W4409365026,2025,Advanced Graph Neural Networks,0.21213022871,Representation Learning Based Predicate Invention on Knowledge Graphs
+9,random_sample,W4411690314,2025,Advanced Graph Neural Networks,0.222461893823,A lightweight embedding method for knowledge graph quality evaluation
+10,closest_to_centroid,W4409113898,2021,Ethics and Social Impacts of AI,0.403298234036,Artificial Intelligence and unintended bias: A call for responsible innovation
+10,closest_to_centroid,W3161914018,2021,Artificial Intelligence Applications,0.403004029596,Artificial intelligence(A.I.)in Social Sciences: A Primer
+10,closest_to_centroid,W2992416843,2019,Artificial Intelligence Applications,0.398560373522,Analysis of the Development Status of Artificial Intelligence Technology at Home and Abroad
+10,closest_to_centroid,W4390402940,2023,Artificial Intelligence Applications,0.39836819923,New Trends in Artificial Intelligence
+10,closest_to_centroid,W4387678780,2023,Artificial Intelligence Applications,0.395492861753,Impact of Artificial Intelligence on Marketing Research
+10,closest_to_centroid,W4387639442,2023,Ethics and Social Impacts of AI,0.394040243749,A Review of the Ethics of Artificial Intelligence and Its Applications in the United States
+10,closest_to_centroid,W3132771806,2019,Video Surveillance and Tracking Methods,0.389350937263,AI-CAMX - Artificial Intelligence Enabled Security Camera
+10,closest_to_centroid,W3139418005,2021,Artificial Intelligence Applications,0.38891489246,Some remarks in occasion of artificial intelligence of not biological systems
+10,closest_to_centroid,W3206036559,2023,Ethics and Social Impacts of AI,0.38476852592,Artificial Intelligence and Ethics
+10,closest_to_centroid,W4321348080,2022,Artificial Intelligence Applications,0.384218613061,AI IN SPACE EXPLORATION
+10,random_sample,W4406873535,2025,Artificial Intelligence Applications,0.171407792651,Hardware/Chip
+10,random_sample,W4385784149,2023,Artificial Intelligence Applications,0.383345536748,AI as “Another I”: Journey map of working with artificial intelligence from AI-phobia to AI-preparedness
+10,random_sample,W4389432552,2023,Bayesian Modeling and Causal Inference,0.316273242273,Statistical processing of uncertainty in artificial intelligence
+10,random_sample,W4408605693,2025,Neural Networks and Reservoir Computing,0.150198712784,Perspective on the potential of 2D materials in programmable diffractive optical networks
+10,random_sample,W7215644461,2025,Ethics and Social Impacts of AI,0.38675136075,Philosophical and Spiritual Implications of Artificial Intelligence Technologies in Societal Development
+10,random_sample,W7220168196,2025,Artificial Intelligence Applications,0.395473172359,The role and significance of artificial intelligence in modern society
+10,random_sample,W4411795218,2025,Ethics and Social Impacts of AI,0.274324774953,The Developmental Trajectory of Adolescents' AI Ethical Cognition and Educational Intervention Pathways from the Perspective of Philosophy of Technology
+10,random_sample,W4282940054,2022,Artificial Intelligence Applications,0.322927397061,"Has the Future Started? The Current Growth of Artificial Intelligence, Machine Learning, and Deep Learning"
+11,closest_to_centroid,W4383551044,2023,Sentiment Analysis and Opinion Mining,0.477075566747,"A Review on Sentiment Analysis Methodologies, Practices and Applications with Machine Learning"
+11,closest_to_centroid,W4317039237,2023,Sentiment Analysis and Opinion Mining,0.472675637633,Sentiment Analysis for People’s Opinions about COVID-19 Using LSTM and CNN Models
+11,closest_to_centroid,W2978652207,2019,Sentiment Analysis and Opinion Mining,0.449478334519,Microblog Sentiment Prediction based on User Past Content
+11,closest_to_centroid,W4229700219,2019,Sentiment Analysis and Opinion Mining,0.446994064531,Sentiment Analysis for Tweets using Patterns and Strategies to Detect the Genuineness of Tweets.
+11,closest_to_centroid,W4385312331,2023,Sentiment Analysis and Opinion Mining,0.442819160214,An Integrated Approach For Analysing Sentiments On Social Media
+11,closest_to_centroid,W4226111991,2022,Sentiment Analysis and Opinion Mining,0.442617739224,Machine Learning Approach to Sentiment Analysis in Data Mining
+11,closest_to_centroid,W7217252560,2022,Sentiment Analysis and Opinion Mining,0.435326879803,Machine Learning-Based Sentiment Analysis
+11,closest_to_centroid,W4379620049,2023,Sentiment Analysis and Opinion Mining,0.425840079539,Movie Reviews using Sentiment Analysis with Natural Language API
+11,closest_to_centroid,W4389284098,2023,Sentiment Analysis and Opinion Mining,0.425185802755,A Novel Approach of Deep Learning Using Sentiment Analysis in Python
+11,closest_to_centroid,W4224238006,2022,Sentiment Analysis and Opinion Mining,0.420092301924,A Topic Modeling-Guided Framework for Aspect-Oriented Sentiment Analysis on Social Media
+11,random_sample,W3181746385,2020,Sentiment Analysis and Opinion Mining,0.252576503042,Multi-Tensor Fusion Network with Hybrid Attention for Multimodal Sentiment Analysis
+11,random_sample,W4414197845,2025,Sentiment Analysis and Opinion Mining,0.26626639443,Multi-Aspect Sentiment Analysis for Hotel Reviews with Hybrid RNN-Long Short-Term Memory (LSTM) Method
+11,random_sample,W4282945013,2022,Sentiment Analysis and Opinion Mining,0.202602142217,Influence of COVID-19 on student campus ratings: a sentiment analysis
+11,random_sample,W2970356970,2019,Sentiment Analysis and Opinion Mining,0.26716335115,GTH-UPM at TASS 2019: Sentiment Analysis of Tweets for Spanish Variants.
+11,random_sample,W7217252560,2022,Sentiment Analysis and Opinion Mining,0.435326879803,Machine Learning-Based Sentiment Analysis
+11,random_sample,W4399600078,2024,Sentiment Analysis and Opinion Mining,0.29251104718,The dual-channel takeaway sentiment analysis model based on RoBERTa-WWM
+11,random_sample,W4317382692,2022,Sentiment Analysis and Opinion Mining,0.307910310436,Chinese Sentiment Analysis Using Deep Learning Methods
+11,random_sample,W4401366747,2024,Sentiment Analysis and Opinion Mining,0.218437506612,Chimp Optimization Algorithm with Deep Learning-Driven Fine-grained Emotion Recognition in Arabic Corpus
+12,closest_to_centroid,W3110938968,2020,Reinforcement Learning in Robotics,0.406822549965,Basics of Reinforcement Learning
+12,closest_to_centroid,W3100191104,2021,Reinforcement Learning in Robotics,0.387046322168,Scalable Reinforcement Learning Policies for Multi-Agent Control
+12,closest_to_centroid,W3203999993,2021,Reinforcement Learning in Robotics,0.382490750115,Nested Policy Reinforcement Learning.
+12,closest_to_centroid,W4386555862,2023,Reinforcement Learning in Robotics,0.381881249542,Deep Reinforcement Learning from Hierarchical Preference Design
+12,closest_to_centroid,W2999262846,2019,Reinforcement Learning in Robotics,0.380235388171,Diversifying experiences in multi agent reinforcement learning
+12,closest_to_centroid,W2970517549,2019,Reinforcement Learning in Robotics,0.375117116049,Controlling an Autonomous Vehicle with Deep Reinforcement Learning
+12,closest_to_centroid,W4281961687,2022,Reinforcement Learning in Robotics,0.371397868355,Value Memory Graph: A Graph-Structured World Model for Offline Reinforcement Learning
+12,closest_to_centroid,W2993990522,2019,Reinforcement Learning in Robotics,0.366453262572,Scalable Reinforcement Learning of Localized Policies for Multi-Agent Networked Systems
+12,closest_to_centroid,W4387246115,2023,Reinforcement Learning in Robotics,0.363378792246,Markov Decision Process Framework for Control-Based Reinforcement Learning
+12,closest_to_centroid,W3094753288,2020,Reinforcement Learning in Robotics,0.363227847748,Enhancing reinforcement learning by a finite reward response filter with a case study in intelligent structural control
+12,random_sample,W4309086428,2021,Robotic Path Planning Algorithms,0.237905187256,Crowd-Aware Robot Navigation for Pedestrians with Multiple Collision Avoidance Strategies via Map-based Deep Reinforcement Learning
+12,random_sample,W4386820640,2023,Reinforcement Learning in Robotics,0.302416119862,Deep Reinforcement Learning Based Mobile Robot Navigation Using Sensor Fusion
+12,random_sample,W4312467727,2022,Reinforcement Learning in Robotics,0.254017425468,Non-blocking Asynchronous Training for Reinforcement Learning in Real-World Environments
+12,random_sample,W4382403405,2023,Reinforcement Learning in Robotics,0.232414527891,Deep Reinforcement Meta-Learning and Self-Organization in Complex Systems: Applications to Traffic Signal Control
+12,random_sample,W3118187419,2021,Reinforcement Learning in Robotics,0.290392057022,Reinforcement Learning for Flexibility Design Problems
+12,random_sample,W4324312897,2023,Recommender Systems and Techniques,0.257116709832,User Retention-oriented Recommendation with Decision Transformer
+12,random_sample,W4407782677,2025,Advanced Graph Neural Networks,0.258765774723,How to Decide Like Human? A Commonsense-Aware Hierarchical Framework for Knowledge Graph Reasoning
+12,random_sample,W4403883745,2024,Reinforcement Learning in Robotics,0.219449607234,Efficient Learning of POMDPs with Known Observation Model in Average-Reward Setting
+13,closest_to_centroid,W4393186329,2023,Recommender Systems and Techniques,0.417695924624,Knowledge-aware Multi-view Cross Learning for Edge-based Collaborative Recommendation
+13,closest_to_centroid,W4320887289,2023,Recommender Systems and Techniques,0.413558730012,Improved collaborative filtering personalized recommendation algorithm based on k-means clustering and weighted similarity on the reduced item space
+13,closest_to_centroid,W2914904117,2019,Recommender Systems and Techniques,0.412917508578,Signed Distance-based Deep Memory Recommender
+13,closest_to_centroid,W2908896818,2019,Recommender Systems and Techniques,0.405830738419,HARSAM: A Hybrid Model for Recommendation Supported by Self-Attention Mechanism
+13,closest_to_centroid,W7218102231,2021,Recommender Systems and Techniques,0.40159119666,Book Recommender System using Improved Collaborative Filtering
+13,closest_to_centroid,W4236539626,2019,Recommender Systems and Techniques,0.393168354282,Research on Recommendation Systems using Deep Learning Models
+13,closest_to_centroid,W3088380614,2019,Recommender Systems and Techniques,0.392687331574,Recommendation with Attribute-aware Product Networks: A Representation Learning Model
+13,closest_to_centroid,W3130910480,2020,Recommender Systems and Techniques,0.389225297347,TransCrossCF: Transition-based Cross-Domain Collaborative Filtering
+13,closest_to_centroid,W4312475607,2022,Recommender Systems and Techniques,0.387925742001,Leveraging Network Similarity Measures for Recommendation Systems
+13,closest_to_centroid,W3178564468,2022,Recommender Systems and Techniques,0.382514291254,Position-Enhanced and Time-aware Graph Convolutional Network for Sequential Recommendations
+13,random_sample,W3160495779,2021,Recommender Systems and Techniques,0.288403147516,Fast Multi-Step Critiquing for VAE-based Recommender Systems
+13,random_sample,W4413472037,2025,Recommender Systems and Techniques,0.241412606486,UTAM: A Unified Thematic Mapping Approach for Cross-Domain Personalization and Cold Start Alleviation
+13,random_sample,W4386566809,2023,Recommender Systems and Techniques,0.298886230811,CLICK: Contrastive Learning for Injecting Contextual Knowledge to Conversational Recommender System
+13,random_sample,W7130347936,2025,Recommender Systems and Techniques,0.293884780383,HGNN-NCF: A Hybrid Neural Framework for Child-Friendly TikTok Video Recommendation
+13,random_sample,W3004760356,2019,Recommender Systems and Techniques,0.27757081255,Deep Learning Based-Recommendation System
+13,random_sample,W4321494823,2023,Recommender Systems and Techniques,0.297038463751,Adversarial Neural Collaborative Filtering with Embedding Dimension Correlations
+13,random_sample,W3200967132,2021,Recommender Systems and Techniques,0.355516923815,A Hybrid CNN-Based Review Helpfulness Filtering Model for Improving E-Commerce Recommendation Service
+13,random_sample,W3030270506,2020,Recommender Systems and Techniques,0.205820008171,The Promotion Mechanism Development for User's Information Need Understanding Based on Knowledge Structure Precise Matching
+14,closest_to_centroid,W7219297093,2021,Advanced Clustering Algorithms Research,0.427431093447,A MODIFIED K-MEANS CLUSTERING METHOD FOR EFFECTIVE UPDATING OF CLUSTER CENTROID
+14,closest_to_centroid,W4287965205,2021,Advanced Clustering Algorithms Research,0.398588006738,Comparative Analysis of K-Means and Enhanced K-Means Algorithms for Clustering
+14,closest_to_centroid,W3016128195,2020,Advanced Clustering Algorithms Research,0.382863958874,Comparative Study of K-Means Clustering Using Iris Data Set for Various Distances
+14,closest_to_centroid,W4293546467,2022,Advanced Clustering Algorithms Research,0.382057555107,Study on Intelligent Analysis and Processing Technology of Computer Big Data Based on Clustering Algorithm
+14,closest_to_centroid,W3039354370,2020,Advanced Clustering Algorithms Research,0.377067418976,Analysis of Euclidean Distance and Manhattan Distance in the K-Means Algorithm for Variations Number of Centroid K
+14,closest_to_centroid,W3177244355,2021,Advanced Clustering Algorithms Research,0.375417009901,An Improved K-means Algorithm Based on Multiple Clustering and Density
+14,closest_to_centroid,W3088133960,2020,Advanced Clustering Algorithms Research,0.366019108087,Study of High-Dimensional Data Analysis based on Clustering Algorithm
+14,closest_to_centroid,W2986315662,2019,Data Mining and Machine Learning Applications,0.365701042548,Penerapan Data Mining Metode Clustering Pada CV. Secom Infotech Menggunakan Algoritma K-Means
+14,closest_to_centroid,W4313193953,2022,Data Mining and Machine Learning Applications,0.364428684124,Cluster Analysis of Students' Consumption Behavior Based on K-means++ Algorithm
+14,closest_to_centroid,W4312952562,2022,Advanced Clustering Algorithms Research,0.3624293843,Clustering Algorithms Analysis Based on Arcade Game Player Behavior
+14,random_sample,W3204380004,2021,Advanced Clustering Algorithms Research,0.329763479418,A Second-order Hierarchical Clustering of Cryptocurrencies
+14,random_sample,W3005847467,2019,Data Mining and Machine Learning Applications,0.17776816866,Research on Application of Data Mining Technology in Risk Assessment Process of Audit
+14,random_sample,W2987105828,2019,Advanced Clustering Algorithms Research,0.331227822903,Adaptive soft subspace clustering combining within-cluster and between-cluster information
+14,random_sample,W2990785657,2019,Data Mining and Machine Learning Applications,0.171114103086,Target Marketing Strategies Using Computer Based analysis in Profiling Potential School
+14,random_sample,W4366504406,2022,Advanced Clustering Algorithms Research,0.274645657223,Data Mining Analysis of New Energy Vehicles Based on Constrained Clustering Algorithm
+14,random_sample,W4362519526,2023,Data Mining and Machine Learning Applications,0.171241099719,Algoritma K-Means dalam Pengelompokan Surat Keluar pada Program Studi Teknik Informatika STMIK Palangkaraya
+14,random_sample,W3135150600,2021,Advanced Clustering Algorithms Research,0.322532205407,A Similarity based K-Means Clustering Technique for Categorical Data in Data Mining Application
+14,random_sample,W2994480191,2019,Advanced Clustering Algorithms Research,0.282579971863,CFGWC-PSO in Analyzing Factors Affecting the Spread of Dengue Fever in East Java Province
+15,closest_to_centroid,W4388827493,2023,Generative Adversarial Networks and Image Synthesis,0.43235153355,Face image generation and feature visualization using deep convolutional generative adversarial networks
+15,closest_to_centroid,W2905596863,2019,Generative Adversarial Networks and Image Synthesis,0.425445842322,Non-Adversarial Image Synthesis With Generative Latent Nearest Neighbors
+15,closest_to_centroid,W3030076027,2020,Generative Adversarial Networks and Image Synthesis,0.425047377071,"Generative Adversarial Networks (GANs): An Overview of Theoretical Model, Evaluation Metrics, and Recent Developments"
+15,closest_to_centroid,W4308695540,2022,Generative Adversarial Networks and Image Synthesis,0.424411531097,Conditional generative adversarial networks: introduction and application
+15,closest_to_centroid,W3163785614,2021,Generative Adversarial Networks and Image Synthesis,0.406629571469,Image to Image Translation : Generating maps from satellite images
+15,closest_to_centroid,W4312894955,2022,Generative Adversarial Networks and Image Synthesis,0.392799808831,SphericGAN: Semi-supervised Hyper-spherical Generative Adversarial Networks for Fine-grained Image Synthesis
+15,closest_to_centroid,W2978074392,2019,Generative Adversarial Networks and Image Synthesis,0.391982448332,Attention-Guided Generative Adversarial Networks for Unsupervised Image-to-Image Translation
+15,closest_to_centroid,W4367361153,2022,Generative Adversarial Networks and Image Synthesis,0.387471865637,Study on Image-to-image Translation Based on Generative Adversarial Networks
+15,closest_to_centroid,W4381158137,2023,Generative Adversarial Networks and Image Synthesis,0.384317892943,The Deep Learning Generative Adversarial Random Neural Network in data marketplaces: The digital creative
+15,closest_to_centroid,W3201499076,2021,Adversarial Robustness in Machine Learning,0.381006587747,Adversarial Sample Detection with Gaussian Mixture Conditional Generative Adversarial Networks
+15,random_sample,W4312118213,2022,Generative Adversarial Networks and Image Synthesis,0.332969934848,IMAGE-TO-IMAGE TRANSLATION FOR ANIMATION USING OPENCV AND GAN
+15,random_sample,W2914556040,2019,Explainable Artificial Intelligence (XAI),0.166304815731,Inducing Sparse Coding and And-Or Grammar from Generator Network
+15,random_sample,W4413858743,2025,Artificial Intelligence in Games,0.255303912966,Research on the Application of AI Generative Models in Games
+15,random_sample,W3087866654,2020,Generative Adversarial Networks and Image Synthesis,0.276699205786,Face Aging on Realistic Photo in Cross-Dataset Implementation
+15,random_sample,W4394870781,2023,Generative Adversarial Networks and Image Synthesis,0.298296788401,Research on Image Style Transfer Algorithm of Cyclic Generation Adversarial Network with Multi-scale Residuals
+15,random_sample,W4365211705,2023,Generative Adversarial Networks and Image Synthesis,0.193908407531,Diffusion Models for Constrained Domains
+15,random_sample,W3161740865,2021,Domain Adaptation and Few-Shot Learning,0.171312765432,Enhancing Data-Free Adversarial Distillation with Activation Regularization and Virtual Interpolation
+15,random_sample,W4392210006,2023,Generative Adversarial Networks and Image Synthesis,0.32301939817,Generating Realistic X-ray Images Using GANs
+16,closest_to_centroid,W4327956071,2023,Robotic Path Planning Algorithms,0.486594400316,Review of Autonomous Path Planning Algorithms for Mobile Robots
+16,closest_to_centroid,W3211246852,2021,Robotic Path Planning Algorithms,0.459246981375,Overview of UAV path planning algorithms
+16,closest_to_centroid,W3217309666,2021,Robotic Path Planning Algorithms,0.454336694477,Decentralized Path Planning for Multi-Objective Robot Swarm System
+16,closest_to_centroid,W2991372584,2019,Robotic Path Planning Algorithms,0.446939966883,Model predictive approach to integrated path planning and tracking for autonomous vehicles
+16,closest_to_centroid,W4221008451,2022,Robotic Path Planning Algorithms,0.431494273751,Heuristic RRT fusion A* for 3D path planning of UAV
+16,closest_to_centroid,W2944770963,2019,Robotic Path Planning Algorithms,0.428215673018,Multi-objective Path Planning for UAV in the Urban Environment Based on CDNSGA-II
+16,closest_to_centroid,W4389232926,2023,Robotic Path Planning Algorithms,0.424921925583,Path Planning and Trajectory Optimization Based on Improved APF and Multi-Target
+16,closest_to_centroid,W2968579751,2019,Robotic Path Planning Algorithms,0.424885627245,Multi-objective optimization intelligent path planning for autonomous driving
+16,closest_to_centroid,W4391768768,2023,Robotic Path Planning Algorithms,0.419522809853,Efficient Path Planning in Large Unknown Environments with Switchable System Models for Automated Vehicles
+16,closest_to_centroid,W4391216779,2023,Robotic Path Planning Algorithms,0.418518362339,Obstacle avoidance path planning for intelligent vehicles based on improved RRT algorithm
+16,random_sample,W4399491698,2024,Robotic Path Planning Algorithms,0.393062216019,A Fusion Approach for UAV Onboard Flight Trajectory Management and Decision Making Based on the Combination of Enhanced A* Algorithm and Quadratic Programming
+16,random_sample,W3192760929,2021,Robotic Path Planning Algorithms,0.335472785826,Feasibility Study of Multi Autonomous Mobile Robots (AMRs) Motion Planning in Smart Warehouse Environment
+16,random_sample,W4205286347,2022,Robotic Path Planning Algorithms,0.3327881335,Robust Path Planner for Autonomous Vehicles on Roads With Large Curvature
+16,random_sample,W3129210958,2021,Modular Robots and Swarm Intelligence,0.19211394089,Modification and training of the “ant algorithm” for planning swarm operations of moving object
+16,random_sample,W4412201617,2025,Robotic Path Planning Algorithms,0.356081356623,Improved Hybrid A* Algorithm Based on Lemming Optimization for Path Planning of Autonomous Vehicles
+16,random_sample,W4404584095,2024,Robotic Path Planning Algorithms,0.328339659832,Research on Static Path Planning for Mobile Robot Based on Improved Ant Colony Algorithm
+16,random_sample,W4399990409,2024,Robotic Path Planning Algorithms,0.282331143876,Fast Obstacle Avoidance Path Generation Algorithm for Multi-Target Point Coverage Traversal
+16,random_sample,W4417517352,2025,Robotic Path Planning Algorithms,0.228915486022,Multi-Agent Path Finding via Finite-Horizon Hierarchical Factorization
+17,closest_to_centroid,W3009360213,2019,Adversarial Robustness in Machine Learning,0.478238785247,Towards Robust Ensemble Defense Against Adversarial Examples Attack
+17,closest_to_centroid,W4319024421,2023,Adversarial Robustness in Machine Learning,0.4660615281,A Robust Adversarial Example Attack Based on Video Augmentation
+17,closest_to_centroid,W4206316065,2021,Adversarial Robustness in Machine Learning,0.451094276559,Rotation Transformation: A Method to Improve the Transferability of Adversarial Examples
+17,closest_to_centroid,W4311723383,2022,Adversarial Robustness in Machine Learning,0.435491773651,SAIF: Sparse Adversarial and Imperceptible Attack Framework
+17,closest_to_centroid,W4292794158,2022,Adversarial Robustness in Machine Learning,0.43140534415,Strengthening the Transferability of Adversarial Examples Using Advanced Looking Ahead and Self-CutMix
+17,closest_to_centroid,W3035768837,2020,Adversarial Robustness in Machine Learning,0.415244063538,Learning Ordered Top-k Adversarial Attacks via Adversarial Distillation
+17,closest_to_centroid,W4283825910,2022,Adversarial Robustness in Machine Learning,0.411183361469,A Unified Framework for Adversarial Attack and Defense in Constrained Feature Space
+17,closest_to_centroid,W3017720918,2021,Adversarial Robustness in Machine Learning,0.409101809124,Enabling Fast and Universal Audio Adversarial Attack Using Generative Model
+17,closest_to_centroid,W4385291910,2023,Adversarial Robustness in Machine Learning,0.407904578217,Why Don't You Clean Your Glasses? Perception Attacks with Dynamic Optical Perturbations
+17,closest_to_centroid,W4280584562,2022,Adversarial Robustness in Machine Learning,0.404098999207,Sparse Adversarial Video Attacks via Superpixel-Based Jacobian Computation
+17,random_sample,W2966149470,2019,Adversarial Robustness in Machine Learning,0.3573083953,Adversarial Attacks on Neural Networks for Graph Data
+17,random_sample,W3103713909,2020,Adversarial Robustness in Machine Learning,0.295937193492,Overcoming Adversarial Perturbations in Data-driven Prognostics Through Semantic Structural Context-driven Deep Learning
+17,random_sample,W4391103909,2024,Adversarial Robustness in Machine Learning,0.276131540948,Adversarial Transferability in Embedded Sensor Systems: An Activity Recognition Perspective
+17,random_sample,W3162031981,2021,Adversarial Robustness in Machine Learning,0.3249590151,Saga: Sparse Adversarial Attack on EEG-Based Brain Computer Interface
+17,random_sample,W3106508606,2020,Adversarial Robustness in Machine Learning,0.305876554884,Dynamic backdoor attacks against federated learning
+17,random_sample,W4372269966,2023,Adversarial Robustness in Machine Learning,0.402715414961,Boosting Transferability of Adversarial Example via an Enhanced Euler’s Method
+17,random_sample,W7124182182,2025,Adversarial Robustness in Machine Learning,0.318317374234,Black-Box Adversarial Robustness Testing with Partial Observation for Multi-Agent Reinforcement Learning
+17,random_sample,W3120399985,2020,Adversarial Robustness in Machine Learning,0.374619997016,Adversarial Black-Box Attacks with Timing Side-Channel Leakage
+18,closest_to_centroid,W3206487064,2021,Domain Adaptation and Few-Shot Learning,0.511334105465,Source Data-free Unsupervised Domain Adaptation for Semantic Segmentation
+18,closest_to_centroid,W2964934387,2019,Domain Adaptation and Few-Shot Learning,0.496553945457,Unifying Unsupervised Domain Adaptation and Zero-Shot Visual Recognition
+18,closest_to_centroid,W4361852783,2023,Domain Adaptation and Few-Shot Learning,0.494246899239,Guided Discrimination and Correlation Subspace Learning for Domain Adaptation
+18,closest_to_centroid,W4387031506,2023,Domain Adaptation and Few-Shot Learning,0.483907763624,Make the U in UDA Matter: Invariant Consistency Learning for Unsupervised Domain Adaptation
+18,closest_to_centroid,W2984776865,2019,Domain Adaptation and Few-Shot Learning,0.482633449017,Unsupervised Domain Adaptation for Object Detection via Cross-Domain Semi-Supervised Learning
+18,closest_to_centroid,W3214160574,2021,Domain Adaptation and Few-Shot Learning,0.470145515953,Unsupervised Domain Expansion for Visual Categorization
+18,closest_to_centroid,W3003273117,2019,Domain Adaptation and Few-Shot Learning,0.468540508523,Adaptive Teacher-and-Student Model for Heterogeneous Domain Adaptation
+18,closest_to_centroid,W2904451048,2019,Domain Adaptation and Few-Shot Learning,0.45922886372,CycleEmotionGAN: Emotional Semantic Consistency Preserved CycleGAN for Adapting Image Emotions
+18,closest_to_centroid,W3166866133,2021,Video Surveillance and Tracking Methods,0.458471733675,Multi-Domain Synchronous Refinement Network for Unsupervised Cross-Domain Person Re-Identification
+18,closest_to_centroid,W3007769536,2020,Domain Adaptation and Few-Shot Learning,0.457839725717,Do We Really Need to Access the Source Data? Source Hypothesis Transfer for Unsupervised Domain Adaptation
+18,random_sample,W4385764465,2023,Domain Adaptation and Few-Shot Learning,0.300544341002,Learning Calibrated Uncertainties for Domain Shift: A Distributionally Robust Learning Approach
+18,random_sample,W3130794141,2021,Domain Adaptation and Few-Shot Learning,0.36044977462,Domain Adaptation for Medical Image Analysis: A Survey
+18,random_sample,W3115063020,2020,Natural Language Processing Techniques,0.246059226634,Cross-lingual Dependency Parsing as Domain Adaptation.
+18,random_sample,W4310505937,2022,Domain Adaptation and Few-Shot Learning,0.370579222226,Exploring Consistency in Cross-Domain Transformer for Domain Adaptive Semantic Segmentation
+18,random_sample,W4416250059,2025,Domain Adaptation and Few-Shot Learning,0.318259756441,Source-free Few-shot Segmentation for Rarer Brain Tumors
+18,random_sample,W4312251388,2022,Generative Adversarial Networks and Image Synthesis,0.256940303916,Asymmetric Two-Stage CycleGAN for Generation of Faces With Shadow Puppet Style
+18,random_sample,W4406857643,2025,Domain Adaptation and Few-Shot Learning,0.343682062912,Domain Expansion and Boundary Growth for Open-Set Single-Source Domain Generalization
+18,random_sample,W3119341693,2021,Domain Adaptation and Few-Shot Learning,0.326276986894,Subtype-aware Unsupervised Domain Adaptation for Medical Diagnosis
+19,closest_to_centroid,W4312749883,2022,Anomaly Detection Techniques and Applications,0.492406292943,Anomaly detection method applied to vehicle monitoring
+19,closest_to_centroid,W4306726673,2022,Anomaly Detection Techniques and Applications,0.460273316199,A procedure for anomaly detection and analysis
+19,closest_to_centroid,W4389041079,2023,Anomaly Detection Techniques and Applications,0.426431754798,Discriminative Learning for Supervised Anomaly Detection
+19,closest_to_centroid,W2988217341,2019,Anomaly Detection Techniques and Applications,0.413168640492,Anomaly Detection Algorithm Based On Electric Equipment
+19,closest_to_centroid,W4384158589,2023,Anomaly Detection Techniques and Applications,0.409476088256,Time series fragmental variation trend anomaly detection method based on a temporal sequential modeling approach
+19,closest_to_centroid,W4200539074,2021,Anomaly Detection Techniques and Applications,0.405392595699,GTOE: Anomaly Detection Geometric Transformation Network with Outlier Exposure for Real Industry Data
+19,closest_to_centroid,W3139467816,2021,Anomaly Detection Techniques and Applications,0.401533964708,AI3SD Video: Outlier detection in Scientific Discovery
+19,closest_to_centroid,W2913991297,2019,Anomaly Detection Techniques and Applications,0.400660154844,Anomaly Detection in the Dynamics of Web and Social Networks Using Associative Memory
+19,closest_to_centroid,W4383750732,2023,Anomaly Detection Techniques and Applications,0.398763279361,HybridAD: A Hybrid Model-Driven Anomaly Detection Approach for Multivariate Time Series
+19,closest_to_centroid,W4318994106,2022,Anomaly Detection Techniques and Applications,0.397870886765,A Subspace Method for Time Series Anomaly Detection in Cyber-Physical Systems
+19,random_sample,W2915250048,2019,Anomaly Detection Techniques and Applications,0.291696687978,An On-Line and Adaptive Method for Detecting Abnormal Events in Videos Using Spatio-Temporal ConvNet
+19,random_sample,W3162179247,2019,Context-Aware Activity Recognition Systems,0.283764235093,"Learning interpretable representations for classification, anomaly detection, human gesture and action recognition"
+19,random_sample,W7117317431,2025,Anomaly Detection Techniques and Applications,0.209338973448,Comprehensive Algorithmic Detection of Abnormal States in the Process of Automotive Warranty Services
+19,random_sample,W4386160073,2023,Anomaly Detection Techniques and Applications,0.287729935343,Long-Short Temporal Co-Teaching for Weakly Supervised Video Anomaly Detection
+19,random_sample,W3184240081,2021,Anomaly Detection Techniques and Applications,0.339569425826,Anomaly Detection Based on Multiple-Hypothesis Autoencoder
+19,random_sample,W4413786074,2024,Imbalanced Data Classification Techniques,0.225536317841,Building Trust in Digital Transactions: An Ensemble Machine Learning Approach for Fraud Detection
+19,random_sample,W4417170087,2025,Anomaly Detection Techniques and Applications,0.325191212738,An improved LSTM-based neural network model for data anomaly detection in autonomous vehicles
+19,random_sample,W3098415330,2020,Anomaly Detection Techniques and Applications,0.240767139707,Water Quality Data Outlier Detection Method Based on Spatial Series Features
