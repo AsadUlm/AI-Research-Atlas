@@ -1,0 +1,31 @@
+{
+  "dataset_version": "atlas-v1.0-20k",
+  "frozen_model": "aceaae32ac14",
+  "rules": 78,
+  "cluster_rule_combinations": 1560,
+  "historical_nominations": 50,
+  "heldout_tested": 18,
+  "heldout_persisted_holm": 10,
+  "examples": 6,
+  "base_git_revision": "831b29aa756731b9e55c6680b9b845ad103f7020",
+  "input_sha256": {
+    "data/processed/papers.csv": "f3055f8b8bc35c483e59e4395fbc71a0c92fa80bd6aa6f1ef2422584aa329ac3",
+    "data/processed/paper_topics.csv": "cb5e1a2cbcb87bc845fc62c3367834099b097f34aab2ac57abd9177659ad1b2a",
+    "data/processed/dataset_manifest.json": "4e8479b905901d87d18e72aea1eaf5a9874def5db80cff311b6b17f055679aaf",
+    "data/processed/clustering_documents.csv": "5e3155d926facfaae1bcab7e79a8bb45d4db9191be8b408e680eed4a871d4bf1",
+    "team/01_clustering/results/tables/paper_clusters.csv": "58671fe0d56fd6bc96cc9e1a13b4aabd6c9d8cb5f54a7197ff69a12a594bb6a8",
+    "team/01_clustering/results/models/model_card.json": "2ce28f1fd273194512bbf5ac1f87c45ce2b3a7a32c843cddb40e4e458ff60e4d",
+    "team/01_clustering/config/cluster_labels.json": "8f8cb5d15acbb1aa5287330aa6df4f7609bd03cd48c67cc52bef76f1102d6649",
+    "team/01_clustering/results/tables/cluster_representative_papers.csv": "782bcc802d1a2d6cf305d4febfbfff6351871791cd5049c747c0f35ae0c4c170",
+    "team/02_association_rules/results/run_summary.json": "5cb041f8189ff041592a34859e470f431997377f61c1e681cf0627960d01d0c1",
+    "team/02_association_rules/results/association_rules.csv": "94ef8a66ea66dd567872f6a2acc3feaf4113316c5088fd07edca75a9cfac822a"
+  },
+  "code_sha256": "80cd403e2655b4397f8f0462cf830076387b22b07f99e87508f07204ffad7253",
+  "environment": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1"
+  },
+  "python": "3.12.13"
+}

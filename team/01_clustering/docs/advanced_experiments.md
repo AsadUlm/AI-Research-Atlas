@@ -158,9 +158,7 @@ For reference, held-out refits agree with each other at ARI 0.45–0.48, and dev
 
 **How the earlier comparison was done.** Same documents: yes. Same feature space: yes (the refit used the frozen vocabulary, not a new vectorizer). Distinguished from seed stability: only partly, because the 0.55 reference came from models fitted on more than twice as many papers.
 
-**What the control shows.** Fitting on a different, equally small sample *from the same period* costs little (0.50 against 0.54). Fitting on the later period costs much more (0.31). The gap of about 0.19 is therefore associated with the period, not with sample size or seed.
-
-**What this can and cannot establish.** It shows that, in this feature space and at K = 20, K-Means finds a consistently different partition in 2024–2025 papers than in 2019–2023 papers. It does not show what changed in research, and it cannot separate changes in research from changes in OpenAlex coverage, missing-abstract rates or vocabulary alone. The out-of-vocabulary terms of 2024–2025 are invisible in this feature space, so the difference is, if anything, understated. It is a retrospective diagnostic on a sample, not a forecast, and it was not used to tune anything.
+The control matches sample size and evaluates every partition on the same 4,455 documents. The held-out refits were trained on those evaluation documents. The development subsample models predicted those documents out of sample, and the two model groups used different seed designs. The observed ARI gap is a retrospective diagnostic under this protocol. A matched follow-up would use a common evaluation set excluded from both arms and the same initialization seeds. OpenAlex coverage, eligibility and vocabulary can also vary across periods.
 
 ## 8. Verification
 

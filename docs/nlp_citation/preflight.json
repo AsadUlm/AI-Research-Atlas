@@ -1,0 +1,118 @@
+{
+  "measured_at_utc": "2026-11-19T15:33:10.621970+00:00",
+  "primary_topic_alternative_count": 256150,
+  "primary_topic_alternative_cursor_pages_including_terminal": 2563,
+  "pilot_reference_boundary": {
+    "population": "citation incidences leaving the chronologically ordered pilot pages",
+    "incidences_available": 8551,
+    "seed": 42,
+    "incidences_sampled": 300,
+    "unique_ids_sampled": 281,
+    "unresolved_incidences": 9,
+    "pre_2019_incidences": 263,
+    "resolved_2019_or_later_incidences": 28,
+    "list_requests": 3
+  },
+  "pilot_payload_bytes_by_page": [
+    450281,
+    454498
+  ],
+  "initial_allowance": {
+    "daily_remaining_credits": 10000.0,
+    "daily_limit_credits": 10000,
+    "list_cost_credits": 1,
+    "resets_at": "2026-11-20T00:00:00.000Z"
+  },
+  "query": {
+    "filter": "publication_year:2019-2025,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,topics.id:T10028|T10181|T10201|T10664|T11550|T11714|T12031|T12262|T12380|T13083|T13629",
+    "per_page": 100,
+    "select": "id,title,publication_date,publication_year,type,language,doi,primary_topic,topics,referenced_works,referenced_works_count,abstract_inverted_index,cited_by_count,is_retracted,updated_date",
+    "sort": "publication_date:asc"
+  },
+  "topic_counts": {
+    "T10028": {
+      "name": "Topic Modeling",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 205817
+    },
+    "T10181": {
+      "name": "Natural Language Processing Techniques",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 120866
+    },
+    "T10201": {
+      "name": "Speech Recognition and Synthesis",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 70560
+    },
+    "T10664": {
+      "name": "Sentiment Analysis and Opinion Mining",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 90761
+    },
+    "T11550": {
+      "name": "Text and Document Classification Technologies",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 41244
+    },
+    "T11714": {
+      "name": "Multimodal Machine Learning Applications",
+      "subfield": "Computer Vision and Pattern Recognition",
+      "field": "Computer Science",
+      "count": 74790
+    },
+    "T12031": {
+      "name": "Speech and dialogue systems",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 43196
+    },
+    "T12262": {
+      "name": "Hate Speech and Cyberbullying Detection",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 44793
+    },
+    "T12380": {
+      "name": "Authorship Attribution and Profiling",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 10197
+    },
+    "T13083": {
+      "name": "Advanced Text Analysis Techniques",
+      "subfield": "Artificial Intelligence",
+      "field": "Computer Science",
+      "count": 20396
+    },
+    "T13629": {
+      "name": "Text Readability and Simplification",
+      "subfield": "Linguistics and Language",
+      "field": "Social Sciences",
+      "count": 6029
+    }
+  },
+  "topic_membership_count_sum": 728649,
+  "union_api_count": 465063,
+  "expected_cursor_pages_including_terminal": 4652,
+  "estimated_collection_credits_with_discovery": 4667,
+  "pilot_pages": 2,
+  "pilot_rows": 200,
+  "pilot_references": 8797,
+  "projected_page_payload_bytes_from_pilot": 2103896180,
+  "usage": {
+    "cap_credits": 3000,
+    "attempts": 30,
+    "http_statuses": {
+      "200": 30
+    },
+    "reported_credits": 17.0,
+    "unconfirmed_reserved_credits": 0,
+    "budgeted_credits": 17.0
+  }
+}

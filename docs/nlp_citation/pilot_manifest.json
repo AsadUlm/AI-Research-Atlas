@@ -1,0 +1,115 @@
+{
+  "version": "atlas-nlp-citation-v1.0",
+  "schema_version": 1,
+  "status": "pilot",
+  "built_at_utc": "2026-11-19T15:43:41.401364+00:00",
+  "source": "OpenAlex API",
+  "query": {
+    "filter": "publication_year:2019-2025,type:article|conference-paper|preprint|review|book-chapter,language:en,is_retracted:false,topics.id:T10028|T10181|T10201|T10664|T11550|T11714|T12031|T12262|T12380|T13083|T13629",
+    "per_page": 100,
+    "select": "id,title,publication_date,publication_year,type,language,doi,primary_topic,topics,referenced_works,referenced_works_count,abstract_inverted_index,cited_by_count,is_retracted,updated_date",
+    "sort": "publication_date:asc"
+  },
+  "topic_ids": [
+    "T10028",
+    "T10181",
+    "T10201",
+    "T10664",
+    "T11550",
+    "T11714",
+    "T12031",
+    "T12262",
+    "T12380",
+    "T13083",
+    "T13629"
+  ],
+  "year_range": [
+    2019,
+    2025
+  ],
+  "source_collection_started_at": "2026-11-19T15:33:10.621970+00:00",
+  "source_git_revision": "831b29aa756731b9e55c6680b9b845ad103f7020",
+  "source_code_sha256": {
+    "collect.py": "9d0ef5aad596e15288da14c041f19647f11ba95c31c1ff37aa275509567a082a",
+    "dataset.py": "ec88d1aa68bb83b72987790f818ce7c06d99c3680fef07e9163a5613f3e27c23"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "requests": "2.34.2"
+  },
+  "records": {
+    "nodes": 200,
+    "edges": 246,
+    "raw_references": 8797,
+    "selected_memberships": 433,
+    "historical_edges": 246,
+    "heldout_edges": 0
+  },
+  "api_usage": {
+    "cap_credits": 3000,
+    "attempts": 30,
+    "http_statuses": {
+      "200": 30
+    },
+    "reported_credits": 17.0,
+    "unconfirmed_reserved_credits": 0,
+    "budgeted_credits": 17.0
+  },
+  "files": {
+    "collection_report.json": {
+      "sha256": "9ac7c4d02d7cb8185bb9bba964cd711807fe27970c22520b07abf4239c6d41fa",
+      "bytes": 5248
+    },
+    "coverage_by_year.csv": {
+      "sha256": "450009252f19567105d09ad72fe5c28cc86fd77489f2697cd8f6c507252cc1b3",
+      "bytes": 241
+    },
+    "degree_distribution.csv": {
+      "sha256": "69c2216103e2841293b71514f33f53555e9c305746a20cc7e2a40d824abf8857",
+      "bytes": 176
+    },
+    "edges.csv": {
+      "sha256": "3c312ba10a2047e44d61b3fdf66b7a4eebed4f6d8be61e3d3018bb1c909e0089",
+      "bytes": 16594
+    },
+    "graph_statistics.json": {
+      "sha256": "beb2f7e070caaf6ddfa31212ba7f56cace50018332a148576fe4b7c642fb4f06",
+      "bytes": 1026
+    },
+    "heldout_reference_edges.csv": {
+      "sha256": "703654b92142bf344a4df1289b8116c43e70dff67370ff6724b85067d7220da0",
+      "bytes": 112
+    },
+    "historical_edges.csv": {
+      "sha256": "3c312ba10a2047e44d61b3fdf66b7a4eebed4f6d8be61e3d3018bb1c909e0089",
+      "bytes": 16594
+    },
+    "historical_nodes.csv": {
+      "sha256": "fc9eeca1e0748b07d3a3b9cee15abac6800c8c61e2fe274a37c486d42e98788c",
+      "bytes": 5631
+    },
+    "nodes.csv": {
+      "sha256": "fc9eeca1e0748b07d3a3b9cee15abac6800c8c61e2fe274a37c486d42e98788c",
+      "bytes": 5631
+    },
+    "overlap.json": {
+      "sha256": "1723b47b3d15306eb50b21c1b4432f97c9099eb2e18a88a3c1596bc4563af26d",
+      "bytes": 840
+    },
+    "papers.csv": {
+      "sha256": "4521dc72fc9c55e36c5075fc49c975a1f50333c37915ceb66f1163813a91b44b",
+      "bytes": 180858
+    },
+    "source_works.jsonl.gz": {
+      "sha256": "2c3c35440d35435aa635b77141ef41c723cee05024a5244221401a0a062bf08a",
+      "bytes": 165674
+    },
+    "topic_memberships.csv": {
+      "sha256": "0a4e57dd1996b5f9cab26bcb506cee49ed356fef5d01f52ff124ba8eaa5d3496",
+      "bytes": 10703
+    }
+  }
+}

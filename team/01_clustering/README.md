@@ -37,7 +37,7 @@ python -m pip install -r requirements.txt -r team/01_clustering/requirements.txt
 python -m src.shared.dataset_comparison --verify     # must print "All dataset files match the manifest."
 ```
 
-`team/01_clustering/requirements.txt` adds **scikit-learn** and **scipy**, which this component needs and the root file does not list. The root `requirements.txt` was left unchanged. If the dataset is missing, install the release first: `python -m src.shared.dataset_archive install path/to/atlas-v1.0-20k.zip` (see the root README).
+`team/01_clustering/requirements.txt` adds **scikit-learn** and declares **SciPy**. The root requirements also install SciPy for Phase 3 graph and integration analyses. If the dataset is missing, install the release first: `python -m src.shared.dataset_archive install path/to/atlas-v1.0-20k.zip` (see the root README).
 
 ## 4. Commands
 
@@ -99,7 +99,7 @@ The package is called `atlas_kmeans` (not bare `evaluation`/`pipeline` modules),
 - **TF-IDF:** unigrams + bigrams, `min_df=3`, `max_df=0.90`, 20,000 features, sublinear TF, L2 norm; scikit-learn English stop words + 21 academic boilerplate words; LaTeX commands removed; tokens keep `gpt-4`, `covid-19`, `3d`.
 - **K-Means:** scikit-learn `KMeans` (Lloyd), k-means++, `n_init=10`, `max_iter=300`, `tol=1e-4`; K ∈ {5, 8, 10, 12, 15, 20, 25, 30}; seeds 42, 123, 2026, 7, 99; final seed 42.
 - **Evaluation:** cosine silhouette on a fixed 2,000-document sample, inertia, seed and resample ARI, cluster sizes, NMI with OpenAlex topics (context only), random and size-matched baselines.
-- **Selection rule (pre-specified):** admissible K ≤ 20, every cluster ≥ 1%, mean seed ARI ≥ 0.5; the smallest admissible K within one SD of the best validation silhouette.
+- **Selection rule (pre-specified):** admissible K ≤ 20, median across seeds of the smallest training-cluster share ≥ 1%, mean pairwise validation seed ARI ≥ 0.5; the smallest admissible K within one SD of the best validation silhouette.
 
 Details: [docs/methodology.md](docs/methodology.md), [docs/experiments.md](docs/experiments.md).
 
@@ -107,11 +107,11 @@ Details: [docs/methodology.md](docs/methodology.md), [docs/experiments.md](docs/
 
 Full-mode run on `atlas-v1.0-20k` (details: [docs/results_and_discussion.md](docs/results_and_discussion.md), `notebooks/02_clustering_results.ipynb`):
 
-- **Selected:** title + abstract TF-IDF, **K = 20** (model `aceaae32ac14`, seed 42, 36 iterations). Validation cosine silhouette is 0.0161 ± 0.0004, against −0.0047 for size-matched random labels. Seed ARI is 0.53 and resample ARI 0.51. NMI with OpenAlex topics is 0.52, against a 0.08 baseline.
+- **Selected:** title + abstract TF-IDF, **K = 20** (model `aceaae32ac14`, seed 42, 36 iterations). The model-selection grid gave a validation cosine silhouette of 0.0161 ± 0.0004 (size-matched random baseline −0.0047), seed ARI 0.53, resample ARI 0.51 and primary-topic NMI 0.52 (random baseline 0.08). In the final-model diagnostic, the mean seed ARI on development documents was 0.481 and on held-out documents was 0.549.
 - **Caveats:** the silhouette keeps rising with K up to 25, so K = 20 is set by the pre-specified rule and the review limit, not by a clear peak. Stability is moderate. One generic cluster (C0, 17.9%) remains.
 - **Representations:** title only is less stable and much less topical (NMI 0.19). Raw counts are more stable (ARI 0.73) but form a catch-all cluster and agree less with topics (NMI 0.26).
 - **Trends (sample shares):** *AI & society: ethics and AI overviews* (C10) rises from 2.6% to 10.9% and *language & speech / LMs* (C1) from 10.6% to 18.5% between 2019 and 2025, within every publication type. Generic neural-network, CNN, face-recognition and clustering-algorithm papers decline. The overall effect is small (Cramér's V = 0.086).
-- **Held-out 2024–2025:** the frozen model fits as well as on 2019–2023 (cosine similarity to centroid 0.212 in both periods). However, vocabulary drift rises (out-of-vocabulary tokens 5.3% → 6.9%), and a model fitted on 2024–2025 alone agrees with it at only ARI 0.28 (seed agreement: 0.55).
+- **Held-out 2024–2025:** mean cosine similarity to the frozen centroids was 0.2115 for development papers and 0.2116 for held-out papers. Annual out-of-vocabulary rates were 5.2–5.4% in 2019–2023, 6.6% in 2024 and 6.9% in 2025. A single held-out refit gave ARI 0.282 versus frozen assignments. The three-seed exploratory audit averaged ARI 0.306 for the held-out refits and 0.496 for size-matched development fits. The held-out refits were scored on their own training papers while development fits predicted those papers, so the gap mixes training period with evaluation exposure and seed design.
 
 **Measured runtime** (16 CPUs, 32 GB RAM, Windows 11): inspection 6 s, selection grid 844 s, final stage 335–453 s, figures 6–8 s, quick mode about 31 s in total. Sparse matrices need about 10 MB; peak memory was not measured.
 
@@ -129,7 +129,7 @@ python team/01_clustering/run_advanced.py --stage timing    # runtime breakdown 
 - Settings: `config/advanced.json`. Code: `src/atlas_kmeans/advanced.py`, `robustness.py`. Outputs: `results/advanced_experiments/`.
 - Documents: [docs/scientific_audit.md](docs/scientific_audit.md), [docs/advanced_experiments.md](docs/advanced_experiments.md), [docs/cluster_label_review.md](docs/cluster_label_review.md), and **[docs/final_research_assessment.md](docs/final_research_assessment.md)** (the text to use in the report).
 - Four label corrections (C5, C10, C15, C18) were applied on 2026-11-12 after reading abstracts; the originals are kept in `config/cluster_labels.json` under `previous_labels`. The other entries in `config/cluster_labels_proposed.json` are not applied.
-- Main outcomes: no invalid result found; K = 20 is a practical resolution, not an optimum; LSA features are more stable (candidate for future work); the *AI & society* (C10) and *language & speech* (C1) trends are robust, the *face & activity recognition* (C5) trend is model-sensitive; the drift finding holds against a size-matched control.
+- Main outcomes: no invalid result found; K = 20 is a practical resolution, not an optimum; LSA features are more stable (candidate for future work); the *AI & society* (C10) and *language & speech* (C1) trends are robust, the *face & activity recognition* (C5) trend is model-sensitive; the drift diagnostic differs under a size-matched comparison with asymmetric evaluation exposure.
 
 ## 7. Output files (full mode)
 
@@ -165,7 +165,7 @@ model.predict(["Title. Abstract text ..."])["labels"]
 
 ## 9. Known limitations
 
-Missing abstracts are not random (book chapters and early years are under-represented), equal yearly samples cannot show growth, TF-IDF ignores meaning, K-Means forces one cluster per paper, and names are AI-drafted interpretations that need human review. See [docs/limitations.md](docs/limitations.md).
+Missing abstracts are not random (book chapters and early years are under-represented), equal yearly samples cannot show growth, TF-IDF ignores meaning, K-Means forces one cluster per paper, and cluster names are provisional interpretations. C5, C10, C15 and C18 have evidence-backed revisions from abstract review. The labels still await Team Member 1 sign-off. See [docs/limitations.md](docs/limitations.md).
 
 ## AI assistance disclosure
 

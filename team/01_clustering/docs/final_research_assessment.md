@@ -50,7 +50,7 @@ One bias cannot be removed. The share of sampled papers with a usable abstract r
 
 ## 6. What the model fails to capture
 
-The frozen 2019–2023 model fits 2024–2025 papers about as well as earlier ones by similarity to centroids and topic agreement. But it has no cluster for what is new: 13% of 2024–2025 papers mention large language models (under 1% before), and two-thirds of them are placed in the general language cluster. In a diagnostic comparison **[exploratory]**, a K-Means model fitted on the 2024–2025 papers themselves agreed with the frozen model at ARI 0.31, against 0.50 for models fitted on equally small samples of 2019–2023 papers. The newer papers therefore have a measurably different cluster structure in this feature space. The analysis cannot say whether research, vocabulary or database coverage changed.
+The frozen 2019–2023 model fits 2024–2025 papers about as well as earlier ones by similarity to centroids and topic agreement. But it has no cluster for what is new: 13% of 2024–2025 papers mention large language models (under 1% before), and two-thirds of them are placed in the general language cluster. In a diagnostic comparison **[exploratory]**, a K-Means model fitted on the 2024–2025 papers themselves agreed with the frozen model at ARI 0.31, against 0.50 for models fitted on equally small samples of 2019–2023 papers. The held-out refits were evaluated on their own training papers while the development models predicted those papers. Initialization also varied across the held-out fits while the development subsample fits used a fixed initialization seed. The observed gap combines training period with these design differences, and its cause remains open.
 
 Other limits: TF-IDF ignores meaning and word order; every paper gets exactly one cluster; a quarter of sampled papers have no abstract and are absent; the sample covers one definition of AI in one database; OpenAlex topics are present-day labels; and the cluster names are interpretations.
 
@@ -65,7 +65,7 @@ Other limits: TF-IDF ignores meaning and word order; every paper gets exactly on
 **Exploratory (seen in the data, not pre-specified)**
 
 4. The shares of C10 (AI and society) and C1 (language and speech processing) rise substantially between 2019 and 2025 under every modelling variant tested.
-5. A model fitted on 2024–2025 papers finds a different structure than the frozen 2019–2023 model, beyond what sample size or random seed explain.
+5. The held-out refit and historical models yield different assignments on 2024–2025 papers. Evaluation exposure and initialization differ across the comparison, so temporal drift remains an exploratory interpretation.
 6. LSA features give more stable partitions with similar themes.
 
 **Hypotheses that these data cannot confirm**

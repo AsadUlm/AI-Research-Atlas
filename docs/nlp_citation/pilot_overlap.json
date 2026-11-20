@@ -1,0 +1,33 @@
+{
+  "graph_n": 200,
+  "text_eligible_under_original_preprocessing": 99,
+  "original_20k_and_apriori_transactions": {
+    "original_n": 20006,
+    "shared_n": 5,
+    "share_of_original": 0.000249925022493252,
+    "share_of_graph": 0.025
+  },
+  "original_clustering_eligible": {
+    "original_n": 14990,
+    "shared_n": 2,
+    "share_of_original": 0.000133422281521014,
+    "share_of_graph": 0.01
+  },
+  "frozen_cluster_assignments": {
+    "original_n": 14990,
+    "shared_n": 2,
+    "share_of_original": 0.000133422281521014,
+    "share_of_graph": 0.01
+  },
+  "pagerank_development_graph": {
+    "original_n": 11335,
+    "shared_n": 9,
+    "share_of_original": 0.0007940008822232025,
+    "share_of_graph": 0.045
+  },
+  "development_graph_original_overlap": {
+    "nodes": 11335,
+    "original_20k": 187,
+    "cluster_assignments": 144
+  }
+}

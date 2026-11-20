@@ -67,6 +67,8 @@ About 28.8% of references are estimated to land inside the definition. The remai
 
 ## Recommendation
 
+The estimate below used historical primary-topic counts. The [Phase 3 preflight](nlp_citation/README.md) measured 465,063 works when matching any of the 11 selected memberships, which exceeded the original Phase 3 collection cap. The cap was later lifted for free-quota collection, and the completed cursor traversal contains 465,175 distinct works.
+
 **Run a census of one area,** with *NLP and Language Models* the best first choice. It fits in one day at about 2,554 credits, gives an estimated 1.6 million edges at 6.3 per node, and includes the language model literature. Add a second area later if the team wants a wider ranking.
 
 Team decisions needed first:

@@ -1,0 +1,57 @@
+{
+  "papers": 20006,
+  "apriori_transactions_including_empty": 20006,
+  "nonempty_topic_transactions": 20006,
+  "cluster_assignments": 14990,
+  "unassigned_papers": 5016,
+  "duplicate_topic_rows_collapsed": 0,
+  "duplicate_paper_ids": 0,
+  "duplicate_assignment_ids": 0,
+  "unknown_dependent_ids": 0,
+  "year_mismatches": 0,
+  "split_mismatches": 0,
+  "by_year": [
+    {
+      "year": 2019,
+      "all_transactions": 2858,
+      "assigned": 1974,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2020,
+      "all_transactions": 2858,
+      "assigned": 2073,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2021,
+      "all_transactions": 2858,
+      "assigned": 2116,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2022,
+      "all_transactions": 2858,
+      "assigned": 2164,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2023,
+      "all_transactions": 2858,
+      "assigned": 2208,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2024,
+      "all_transactions": 2858,
+      "assigned": 2268,
+      "nonempty_transactions": 2858
+    },
+    {
+      "year": 2025,
+      "all_transactions": 2858,
+      "assigned": 2187,
+      "nonempty_transactions": 2858
+    }
+  ]
+}

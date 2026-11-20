@@ -1,6 +1,6 @@
 # Publishing the Dataset Archive
 
-For the maintainer (Member 1). Nothing here has been run: no commit, push or Release exists yet.
+For the maintainer (Member 1). The original GitHub Release has been verified. See the [integrity report](release_integrity_atlas-v1.0-20k.md) for downloaded asset hashes and the [NLP guide](nlp_citation/README.md) for release preparation for the separate census.
 
 | Item | Value |
 |---|---|

@@ -20,7 +20,7 @@ Ajou University, SCE331 Data Mining. A three-person team project studying AI pub
 
 | Member | Work | Workspace | Branch |
 |---|---|---|---|
-| 1 | Data collection, preprocessing, K-Means, integration | `team/01_clustering/` | `feature/data-clustering` |
+| 1 | Data collection, preprocessing, K-Means, integration | `team/01_clustering/` | `labilade` |
 | 2 | Apriori and trend analysis | `team/02_association_rules/` | `feature/apriori` |
 | 3 | Citation network and PageRank | `team/03_pagerank/` | `feature/pagerank` |
 
@@ -28,7 +28,7 @@ All members contribute to the report, analysis and presentation.
 
 ## Current status
 
-**The data infrastructure is complete.** The main dataset is version `atlas-v1.0-20k`. No K-Means, Apriori or PageRank code exists yet.
+K-Means and Apriori have run on the frozen **`atlas-v1.0-20k`** sample. The Phase 3 integration reproduced the 78 historical topic rules and compared them across the 20 frozen text clusters. PageRank code and development results are available. The separate NLP citation census is frozen locally at 465,175 works and 4,855,398 internal citation edges. Its full graph, strict 2023 snapshot and 2024–2025 outcomes are packaged for review and manual release.
 
 | Item | Pilot | 5k | Main |
 |---|---:|---:|---:|
@@ -40,7 +40,7 @@ All members contribute to the report, analysis and presentation.
 | Citation references | 16,863 | 117,365 | 471,104 |
 | Internal citation edges | 1 | 161 | 2,628 |
 
-The main dataset supports K-Means, topic-based Apriori and temporal analysis, and keyword Apriori at low support. It **cannot** support PageRank, which needs a separate citation-focused collection. See [docs/dataset_suitability.md](docs/dataset_suitability.md) and [docs/citation_feasibility.md](docs/citation_feasibility.md).
+The main dataset supports K-Means, topic-based Apriori and temporal analysis, and keyword Apriori at low support. Its sparse internal citation graph motivates the separate topic-focused PageRank census. See [docs/dataset_suitability.md](docs/dataset_suitability.md) and [docs/citation_feasibility.md](docs/citation_feasibility.md).
 
 ## Repository structure
 
@@ -58,9 +58,11 @@ The main dataset supports K-Means, topic-based Apriori and temporal analysis, an
 │   ├── dataset_comparison.py   Compares versions and verifies files by hash
 │   ├── dataset_archive.py      Builds and installs the dataset archive
 │   └── citation_feasibility.py Bounded citation graph test
+├── src/nlp_citation/        Budgeted NLP collection, graph exports and release tooling
+├── src/integration/         K-Means × Apriori evaluation
 ├── notebooks/               Shared data notebooks
 ├── team/                    One workspace per member
-├── results/                 Main figures and tables, plus pilot_700/ and sample_5k/
+├── results/                 Dataset diagnostics and integrated/ experiment outputs
 ├── docs/                    Dataset and protocol documentation
 └── tests/                   Automated tests
 ```
@@ -73,7 +75,10 @@ The main dataset supports K-Means, topic-based Apriori and temporal analysis, an
 | [docs/dataset_suitability.md](docs/dataset_suitability.md) | Comparison of the datasets, and readiness for each method |
 | [docs/citation_feasibility.md](docs/citation_feasibility.md) | Citation graph test and estimates |
 | [docs/publishing_dataset_release.md](docs/publishing_dataset_release.md) | How maintainers publish the dataset archive |
-| [docs/experiment_protocol.md](docs/experiment_protocol.md) | Planned evaluations |
+| [docs/experiment_protocol.md](docs/experiment_protocol.md) | Original evaluation protocol |
+| [NLP citation census and PageRank handoff](docs/nlp_citation/README.md) | Scope, API preflight, schemas, budget, and exact commands |
+| [K-Means × Apriori integration](docs/integration/cluster_rules.md) | Methods, held-out results and limitations |
+| [Original release integrity](docs/release_integrity_atlas-v1.0-20k.md) | Local and downloaded Release asset verification |
 
 ## Setup
 
@@ -84,8 +89,10 @@ python -m venv .venv
 source .venv/Scripts/activate    # Windows Git Bash
 # .venv\Scripts\Activate.ps1     # Windows PowerShell
 # source .venv/bin/activate      # macOS or Linux
-pip install -r requirements.txt
+python -m pip install -r requirements.txt -r team/01_clustering/requirements.txt
 ```
+
+The root requirements include SciPy for graph and rule analysis. The K-Means requirements add scikit-learn. Python 3.12.13 with NumPy 2.5.4, pandas 3.1.1, SciPy 1.18.1 and scikit-learn 1.9.1 was used for the Phase 3 run. The dependency ranges allow other compatible versions. Generated manifests record the versions used.
 
 ### OpenAlex API key
 
@@ -101,7 +108,7 @@ Replace the placeholder in `.env` with a key from your [OpenAlex settings](https
 
 Git holds the code, documentation, the 700-paper pilot and the dataset manifests. **The main dataset (`atlas-v1.0-20k`, 20,006 papers) is distributed as a GitHub Release asset**, because its CSVs total 99 MB.
 
-1. Download `atlas-v1.0-20k.zip` and `atlas-v1.0-20k.zip.sha256` from the repository's Releases page (tag `data-v1.0-20k`).
+1. Download `atlas-v1.0-20k.zip` and `atlas-v1.0-20k.zip.sha256` from the [data-v1.0-20k release](https://github.com/AsadUlm/AI-Research-Atlas/releases/tag/data-v1.0-20k) using repository access.
 2. Check the download, from the folder that holds both files:
 
    ```bash
@@ -115,7 +122,7 @@ Git holds the code, documentation, the 700-paper pilot and the dataset manifests
    python -m src.shared.dataset_archive install path/to/atlas-v1.0-20k.zip
    ```
 
-   This checks every file's hash before writing anything, then checks the result against `dataset_manifest.json`. Unzipping at the repository root also works.
+   The installer verifies the archive payload hashes before installing the files. Use the separate dataset verifier below to check the installed manifest.
 
 4. Confirm at any time:
 
@@ -137,52 +144,31 @@ Always use `keep_default_na=False`. Equal yearly sample sizes cannot show growth
 
 Maintainers: [docs/publishing_dataset_release.md](docs/publishing_dataset_release.md).
 
-## Running the pipeline
+## Run the components
+
+Run from the repository root after installing the shared dataset. The integration reads the saved K-Means and Apriori outputs. The reproduction commands for those two owners regenerate their research outputs at their configured destinations.
 
 ```bash
-# 1. Check API access (free, needs a key)
-python -m src.shared.openalex_client verify
-
-# 2. Measure the AI definition and population counts (about 240 credits)
-python -m src.shared.definition_review
-
-# 3. Collect the expansion stages (about 240 credits; keeps existing data)
-python -m src.shared.dataset_collection 5k
-python -m src.shared.dataset_collection 20k
-
-# 4. Build and validate the main dataset
-python -m src.shared.preprocessing
-python -m src.shared.data_validation
-
-# 5. Compare versions, verify your files, rebuild the archive
-python -m src.shared.dataset_comparison
-python -m src.shared.dataset_comparison --verify
-python -m src.shared.dataset_archive build
-
-# 6. Run the tests
-python -m pytest tests
+python team/01_clustering/run_pipeline.py --mode full
+python team/02_association_rules/src/apriori_pipeline.py --dataset main --label-source topics
+python team/03_pagerank/src/pagerank_pipeline.py --graph topic_census --stats-only --output-dir dist/pagerank-dev-check
+python -m src.integration.cluster_rules
+python -m pytest -q
 ```
 
-Steps 1 to 3 need a key. **You should not need to run them:** collecting again returns different papers, so the team shares the stored raw files. Add `--dataset 5k` to the commands in step 4 to work on the smaller version.
+| Component | Results and guide |
+|---|---|
+| K-Means | [Member 1 results and run options](team/01_clustering/README.md) |
+| Apriori | [Member 2 results and run options](team/02_association_rules/HOW_TO_RUN.md) |
+| PageRank | [Member 3 development results and run options](team/03_pagerank/HOW_TO_RUN.md) |
+| Integration | [Tables, diagnostics and figures](results/integrated/) |
+| New NLP dataset | [Preflight, pilot and handoff](docs/nlp_citation/README.md) |
 
-The pilot in `data/processed/pilot_700/` is frozen, and the code refuses to rebuild it in place.
+Use `python -m src.nlp_citation.collect dry-run` to view the planned separate NLP query without network calls. The collection and release guide documents the full census and local pilot commands.
 
-### Notebooks
+## GitHub workflow
 
-Run these in order. Both are safe to re-run.
-
-1. `notebooks/01_data_collection.ipynb`: verifies access and reviews the collection. It needs a key, but spends no credits.
-2. `notebooks/02_data_preprocessing.ipynb`: rebuilds the main dataset, validates it and compares versions. It needs the raw files.
-
-```bash
-cd notebooks
-python -m nbconvert --to notebook --execute --inplace 01_data_collection.ipynb
-python -m nbconvert --to notebook --execute --inplace 02_data_preprocessing.ipynb
-```
-
-### Data validation
-
-`python -m src.shared.data_validation` checks schemas, the definition, quotas and fit to OpenAlex population counts, and exits with an error if any gate fails. It writes tables to `results/tables/` and figures to `results/figures/`. The 5k dataset exits with an error because one gate narrowly failed. That result is kept on record, and the investigation is in `docs/data_collection.md`.
+Work on the owning development branch and review changes through pull requests. Keep raw API caches, large derived datasets and secrets in ignored locations. Review each new version before publishing its versioned assets manually. Use the release companion to check the ZIP bytes and the internal manifest to verify dataset files before analysis.
 
 ## Reproducibility
 
@@ -198,7 +184,8 @@ python -m nbconvert --to notebook --execute --inplace 02_data_preprocessing.ipyn
 - **Metadata is current, not historical.** Topics, keywords and `cited_by_count` reflect the collection date.
 - **Text is missing unevenly.** 25% of papers have no usable abstract, and book chapters are affected most.
 - **The sample's citation graph is too sparse for PageRank,** which is expected from random sampling.
-- **Every paper has exactly 3 topics,** which limits topic co-occurrence analysis.
+- **The shared Apriori transactions contain three unique topics each.** Related OpenAlex categories may explain some high-confidence rules.
+- **Citation timing is approximated using publication dates.** The scoped graph omits external works and misses older or unindexed references.
 
 ## Data source
 
@@ -206,7 +193,7 @@ Data comes from [OpenAlex](https://openalex.org), an open index of scholarly wor
 
 ## AI assistance disclosure
 
-Generative AI (Claude Code) assisted this project's data infrastructure. All generated content requires human verification by the team, who remain responsible for the work.
+Generative AI (Claude Code and Codex) assisted this project’s data infrastructure. All generated content requires human verification by the team, who remain responsible for the work.
 
 | Files | AI assistance |
 |---|---|

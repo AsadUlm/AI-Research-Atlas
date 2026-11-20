@@ -1,0 +1,14 @@
+{
+  "historical_years": [
+    2019,
+    2023
+  ],
+  "heldout_years": [
+    2024,
+    2025
+  ],
+  "min_antecedents_per_group": 30,
+  "min_historical_confidence_gap": 0.1,
+  "max_example_clusters": 6,
+  "alpha": 0.05
+}

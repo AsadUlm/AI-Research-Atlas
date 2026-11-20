@@ -4,6 +4,8 @@ python-dotenv>=1.0,<2
 numpy>=1.26,<3
 pandas>=2.2,<4
 matplotlib>=3.9,<4
+# Sparse citation diagnostics and held-out rule comparisons
+scipy>=1.13,<2
 
 # Testing and notebook execution
 pytest>=8,<10

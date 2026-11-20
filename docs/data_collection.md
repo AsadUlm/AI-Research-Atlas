@@ -4,6 +4,8 @@ How the datasets were collected, and why. Exact values are stored in `data/raw/o
 
 ## Summary
 
+This document describes the frozen sample. Phase 3 uses a [separate topic-union citation pipeline](nlp_citation/README.md) for PageRank.
+
 | Item | Value |
 |---|---|
 | Source | OpenAlex API, `/works` endpoint |
