@@ -40,6 +40,8 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 PROCESSED = REPO_ROOT / "data" / "processed"
@@ -110,11 +112,22 @@ def load_feasibility_graph(name: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     return _clean_nodes(nodes), edges[["citing_paper_id", "cited_paper_id"]]
 
 
+NODE_COLUMNS = ("paper_id", "year", "publication_date", "is_external")
+EDGE_COLUMNS = ("citing_paper_id", "cited_paper_id")
+
+
 def load_csv_graph(nodes_path: Path, edges_path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Load any graph stored in the feasibility schema (e.g. a future census)."""
-    nodes = pd.read_csv(nodes_path, keep_default_na=False)
-    edges = pd.read_csv(edges_path, keep_default_na=False)
-    return _clean_nodes(nodes), edges[["citing_paper_id", "cited_paper_id"]]
+    """Load any graph stored in the feasibility schema (e.g. the NLP census).
+
+    Only the schema columns are read (IDs as strings), so extra columns such as
+    the endpoint dates in atlas-nlp-citation-v1.0 cost no memory: its full edge
+    file has 4.86M rows.
+    """
+    nodes = pd.read_csv(nodes_path, keep_default_na=False, dtype={"paper_id": str},
+                        usecols=lambda c: c in NODE_COLUMNS)
+    edges = pd.read_csv(edges_path, keep_default_na=False, dtype=str,
+                        usecols=list(EDGE_COLUMNS))
+    return _clean_nodes(nodes), edges
 
 
 def load_sample_graph(data_dir: Path = PROCESSED) -> tuple[pd.DataFrame, pd.DataFrame]:
@@ -204,27 +217,16 @@ def subgraph(graph: CitationGraph, keep: np.ndarray) -> CitationGraph:
 # --------------------------------------------------------------------------- statistics
 
 def weakly_connected_components(n: int, src: np.ndarray, dst: np.ndarray) -> np.ndarray:
-    """Component label per node, ignoring edge direction (union-find)."""
-    parent = list(range(n))  # plain list: much faster than numpy scalar access
+    """Component label per node, ignoring edge direction.
 
-    def find(x: int) -> int:
-        root = x
-        while parent[root] != root:
-            root = parent[root]
-        while parent[x] != root:
-            parent[x], x = root, parent[x]
-        return root
-
-    for a, b in zip(src.tolist(), dst.tolist()):
-        ra, rb = find(a), find(b)
-        if ra != rb:
-            if ra < rb:
-                parent[rb] = ra
-            else:
-                parent[ra] = rb
-    roots = np.fromiter((find(i) for i in range(n)), dtype=np.int64, count=n)
-    _, labels = np.unique(roots, return_inverse=True)
-    return labels
+    Uses scipy's sparse graph search (C code). Labels are numbered in order of
+    each component's lowest node index, as the earlier pure-Python union-find did.
+    """
+    if n == 0:
+        return np.array([], dtype=np.int64)
+    adjacency = coo_matrix((np.ones(len(src), dtype=np.int32), (src, dst)), shape=(n, n)).tocsr()
+    _, labels = connected_components(adjacency, directed=True, connection="weak")
+    return labels.astype(np.int64)
 
 
 def graph_statistics(graph: CitationGraph) -> dict:
