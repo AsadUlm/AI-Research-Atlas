@@ -1,0 +1,91 @@
+group,rank_in_group,paper_id,year,pagerank,in_degree,in_degree_rank_in_group,openalex_url,title,primary_topic
+all,1,W2963341956,2019.0,0.032084138728138104,54272,1,https://openalex.org/W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,Topic Modeling
+all,2,W2806120502,2019.0,0.01731722967021817,1281,210,https://openalex.org/W2806120502,Neural Network Acceptability Judgments,Natural Language Processing Techniques
+all,3,W2963088785,2019.0,0.014177980856324972,204,2611,https://openalex.org/W2963088785,Character-Level Language Modeling with Deeper Self-Attention,Topic Modeling
+all,4,W2962776659,2024.0,0.004710025922773098,180,3109,https://openalex.org/W2962776659,Fine-grained Analysis of Sentence Embeddings Using Auxiliary Prediction Tasks,Topic Modeling
+all,5,W2965373594,2019.0,0.004464760521656978,25602,2,https://openalex.org/W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,Topic Modeling
+all,6,W2918996109,2019.0,0.004149117248901239,56,13961,https://openalex.org/W2918996109,Structural Supervision Improves Learning of Non-Local Grammatical Dependencies,Natural Language Processing Techniques
+all,7,W2909970382,2019.0,0.0036927094641143903,19,42820,https://openalex.org/W2909970382,Grammatical Analysis of Pretrained Sentence Encoders with Acceptability Judgments.,Topic Modeling
+all,8,W2973957133,2019.0,0.0036884686351754286,32,25735,https://openalex.org/W2973957133,Linguistic Analysis of Pretrained Sentence Encoders with Acceptability Judgments,Topic Modeling
+all,9,W1524333225,2024.0,0.00346674593411594,2731,70,https://openalex.org/W1524333225,Kaldi Speech Recognition Toolkit,Speech Recognition and Synthesis
+all,10,W2970049541,2019.0,0.002960071967158961,2568,78,https://openalex.org/W2970049541,Cross-lingual Language Model Pretraining,Topic Modeling
+all,11,W3030163527,2020.0,0.0028184330736639135,23906,3,https://openalex.org/W3030163527,Language Models are Few-Shot Learners,Topic Modeling
+all,12,W2981852735,2019.0,0.0027487874062157576,18504,6,https://openalex.org/W2981852735,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,Topic Modeling
+all,13,W2950813464,2019.0,0.0026342574531056386,6116,19,https://openalex.org/W2950813464,XLNet: Generalized Autoregressive Pretraining for Language Understanding,Topic Modeling
+all,14,W2886490473,2019.0,0.0025832362500360574,173,3308,https://openalex.org/W2886490473,Character-Level Language Modeling with Deeper Self-Attention,Topic Modeling
+all,15,W2963854351,2019.0,0.0022647066623582442,1064,257,https://openalex.org/W2963854351,Multi-Task Deep Neural Networks for Natural Language Understanding,Topic Modeling
+all,16,W2933138175,2019.0,0.0022434460945878086,2801,68,https://openalex.org/W2933138175,"fairseq: A Fast, Extensible Toolkit for Sequence Modeling",Natural Language Processing Techniques
+all,17,W2905749056,2019.0,0.002138558984913112,1040,267,https://openalex.org/W2905749056,Massively Multilingual Sentence Embeddings for Zero-Shot Cross-Lingual Transfer and Beyond,Topic Modeling
+all,18,W2888296173,2019.0,0.0019128164588145715,1197,227,https://openalex.org/W2888296173,CoQA: A Conversational Question Answering Challenge,Topic Modeling
+all,19,W2905425359,2019.0,0.0016215211347160702,6,102371,https://openalex.org/W2905425359,Sentence-Wise Smooth Regularization for Sequence to Sequence Learning,Natural Language Processing Techniques
+all,20,W3135367836,2021.0,0.0015917380394035495,19753,5,https://openalex.org/W3135367836,Learning Transferable Visual Models From Natural Language Supervision,Multimodal Machine Learning Applications
+2019,1,W2963341956,2019.0,0.032084138728138104,54272,1,https://openalex.org/W2963341956,BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,Topic Modeling
+2019,2,W2806120502,2019.0,0.01731722967021817,1281,45,https://openalex.org/W2806120502,Neural Network Acceptability Judgments,Natural Language Processing Techniques
+2019,3,W2963088785,2019.0,0.014177980856324972,204,558,https://openalex.org/W2963088785,Character-Level Language Modeling with Deeper Self-Attention,Topic Modeling
+2019,4,W2965373594,2019.0,0.004464760521656978,25602,2,https://openalex.org/W2965373594,RoBERTa: A Robustly Optimized BERT Pretraining Approach,Topic Modeling
+2019,5,W2918996109,2019.0,0.004149117248901239,56,2632,https://openalex.org/W2918996109,Structural Supervision Improves Learning of Non-Local Grammatical Dependencies,Natural Language Processing Techniques
+2019,6,W2909970382,2019.0,0.0036927094641143903,19,6923,https://openalex.org/W2909970382,Grammatical Analysis of Pretrained Sentence Encoders with Acceptability Judgments.,Topic Modeling
+2019,7,W2973957133,2019.0,0.0036884686351754286,32,4446,https://openalex.org/W2973957133,Linguistic Analysis of Pretrained Sentence Encoders with Acceptability Judgments,Topic Modeling
+2019,8,W2970049541,2019.0,0.002960071967158961,2568,16,https://openalex.org/W2970049541,Cross-lingual Language Model Pretraining,Topic Modeling
+2019,9,W2981852735,2019.0,0.0027487874062157576,18504,3,https://openalex.org/W2981852735,Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer,Topic Modeling
+2019,10,W2950813464,2019.0,0.0026342574531056386,6116,6,https://openalex.org/W2950813464,XLNet: Generalized Autoregressive Pretraining for Language Understanding,Topic Modeling
+2020,1,W3030163527,2020.0,0.0028184330736639135,23906,1,https://openalex.org/W3030163527,Language Models are Few-Shot Learners,Topic Modeling
+2020,2,W2996068536,2020.0,0.0012669874731538698,108,1239,https://openalex.org/W2996068536,Language GANs Falling Short,Topic Modeling
+2020,3,W2982399380,2020.0,0.0011306562171574889,10458,2,https://openalex.org/W2982399380,"BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension",Topic Modeling
+2020,4,W2962753370,2020.0,0.0009542933046192115,1931,19,https://openalex.org/W2962753370,SpanBERT: Improving Pre-training by Representing and Predicting Spans,Topic Modeling
+2020,5,W2979826702,2020.0,0.00093463656468461,9753,3,https://openalex.org/W2979826702,Transformers: State-of-the-Art Natural Language Processing,Topic Modeling
+2020,6,W2883311563,2020.0,0.0008898930211186362,357,231,https://openalex.org/W2883311563,Dual-path Convolutional Image-Text Embeddings with Instance Loss,Multimodal Machine Learning Applications
+2020,7,W4288083516,2020.0,0.0008412592372466053,867,70,https://openalex.org/W4288083516,"The Open Images Dataset V4: Unified Image Classification, Object Detection, and Visual Relationship Detection at Scale",Advanced Neural Network Applications
+2020,8,W2983040767,2020.0,0.0006803709492949749,7045,4,https://openalex.org/W2983040767,Unsupervised Cross-lingual Representation Learning at Scale,Topic Modeling
+2020,9,W3001279689,2020.0,0.0006296896645221588,3800,7,https://openalex.org/W3001279689,Scaling Laws for Neural Language Models,Topic Modeling
+2020,10,W2996035354,2020.0,0.0005507447283311904,3356,10,https://openalex.org/W2996035354,ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators,Topic Modeling
+2021,1,W3135367836,2021.0,0.0015917380394035495,19753,1,https://openalex.org/W3135367836,Learning Transferable Visual Models From Natural Language Supervision,Multimodal Machine Learning Applications
+2021,2,W2267835966,2021.0,0.0006798063663783841,413,140,https://openalex.org/W2267835966,Twitter Sentiment Analysis: The Good the Bad and the OMG!,Sentiment Analysis and Opinion Mining
+2021,3,W2402700,2021.0,0.0005494139876451606,645,80,https://openalex.org/W2402700,Predicting Depression via Social Media,Mental Health via Writing
+2021,4,W3177813494,2021.0,0.0005097999911722886,4304,4,https://openalex.org/W3177813494,Evaluating Large Language Models Trained on Code,Software Engineering Research
+2021,5,W2209227144,2021.0,0.00046489914206848063,311,222,https://openalex.org/W2209227144,Modeling the Detection of Textual Cyberbullying,Hate Speech and Cyberbullying Detection
+2021,6,W3168867926,2021.0,0.00046461499125062566,8544,2,https://openalex.org/W3168867926,LoRA: Low-Rank Adaptation of Large Language Models,Domain Adaptation and Few-Shot Learning
+2021,7,W3133702157,2021.0,0.00044704635537006165,2777,11,https://openalex.org/W3133702157,On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? 🦜,Ethics and Social Impacts of AI
+2021,8,W3210904070,2021.0,0.00036698069351756216,4562,3,https://openalex.org/W3210904070,Socratic guiding questions in synthetic arithmetic data: matched LoRA runs (revision v2),Topic Modeling
+2021,9,W3119786062,2021.0,0.0003484006699197011,2600,13,https://openalex.org/W3119786062,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,Advanced Neural Network Applications
+2021,10,W3126337491,2021.0,0.00033149715164601946,3531,7,https://openalex.org/W3126337491,Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision,Multimodal Machine Learning Applications
+2022,1,W7133224126,2022.0,0.0009309202417450434,14088,1,https://openalex.org/W7133224126,Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models,Topic Modeling
+2022,2,W4226278401,2022.0,0.0005381527327148407,4982,3,https://openalex.org/W4226278401,Training language models to follow instructions with human feedback,Topic Modeling
+2022,3,W7133211372,2022.0,0.0005182887883153714,7620,2,https://openalex.org/W7133211372,Training Language Models to Follow Instructions with Human Feedback,Natural Language Processing Techniques
+2022,4,W4224308101,2022.0,0.0004641106760185162,3947,5,https://openalex.org/W4224308101,PaLM: Scaling Language Modeling with Pathways,Topic Modeling
+2022,5,W4229005866,2022.0,0.00035680281146328603,3286,8,https://openalex.org/W4229005866,OPT: Open Pre-trained Transformer Language Models,Topic Modeling
+2022,6,W7133231369,2022.0,0.00034887675398415845,4514,4,https://openalex.org/W7133231369,Large Language Models Are Zero-Shot Reasoners,Topic Modeling
+2022,7,W4307079201,2022.0,0.00033816630153343227,3906,6,https://openalex.org/W4307079201,Scaling Instruction-Finetuned Language Models,Topic Modeling
+2022,8,W4221161695,2022.0,0.0002964875869482943,2895,9,https://openalex.org/W4221161695,Self-Consistency Improves Chain of Thought Reasoning in Language Models,Topic Modeling
+2022,9,W4283026156,2022.0,0.00028079142679888287,2864,11,https://openalex.org/W4283026156,Emergent Abilities of Large Language Models,Topic Modeling
+2022,10,W7133225605,2022.0,0.0002778515188266214,2349,14,https://openalex.org/W7133225605,Training Compute-Optimal Large Language Models,Topic Modeling
+2023,1,W4327810158,2023.0,0.001346998643566613,22058,1,https://openalex.org/W4327810158,GPT-4 Technical Report,Multimodal Machine Learning Applications
+2023,2,W4322718191,2023.0,0.0009271894126954288,14358,2,https://openalex.org/W4322718191,LLaMA: Open and Efficient Foundation Language Models,Topic Modeling
+2023,3,W4384918448,2023.0,0.0006031975608177017,11836,3,https://openalex.org/W4384918448,Llama 2: Open Foundation and Fine-Tuned Chat Models,Topic Modeling
+2023,4,W3185341429,2023.0,0.0003025364221887866,3770,8,https://openalex.org/W3185341429,"Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",Topic Modeling
+2023,5,W4387561528,2023.0,0.0002595112932497615,6219,4,https://openalex.org/W4387561528,Mistral 7B,Topic Modeling
+2023,6,W4318718936,2023.0,0.00023502499478774016,4602,7,https://openalex.org/W4318718936,BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models,Multimodal Machine Learning Applications
+2023,7,W4390041933,2023.0,0.00022148453619059958,4895,5,https://openalex.org/W4390041933,Gemini: A Family of Highly Capable Multimodal Models,Multimodal Machine Learning Applications
+2023,8,W7133239970,2023.0,0.00021476421075862775,4693,6,https://openalex.org/W7133239970,Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,Topic Modeling
+2023,9,W4360836968,2023.0,0.0002067663209973386,2273,21,https://openalex.org/W4360836968,Sparks of Artificial General Intelligence: Early experiments with GPT-4,Topic Modeling
+2023,10,W4388979610,2023.0,0.00018314092342269688,2069,23,https://openalex.org/W4388979610,RoFormer: Enhanced transformer with Rotary Position Embedding,Topic Modeling
+2024,1,W2962776659,2024.0,0.004710025922773098,180,351,https://openalex.org/W2962776659,Fine-grained Analysis of Sentence Embeddings Using Auxiliary Prediction Tasks,Topic Modeling
+2024,2,W1524333225,2024.0,0.00346674593411594,2731,5,https://openalex.org/W1524333225,Kaldi Speech Recognition Toolkit,Speech Recognition and Synthesis
+2024,3,W4401306886,2024.0,0.00032881875338103977,9746,1,https://openalex.org/W4401306886,The Llama 3 Herd of Models,Topic Modeling
+2024,4,W4391602018,2024.0,0.00015605324446962978,176,365,https://openalex.org/W4391602018,Auto-Encoding Variational Bayes,Gaussian Processes and Bayesian Inference
+2024,5,W2773052985,2024.0,0.0001249594624070966,49,2048,https://openalex.org/W2773052985,"Low-Resource Named Entity Recognition with Cross-Lingual, Character-Level Neural Conditional Random Fields",Topic Modeling
+2024,6,W4402727764,2024.0,0.00011767400203603841,3189,4,https://openalex.org/W4402727764,Improved Baselines with Visual Instruction Tuning,Multimodal Machine Learning Applications
+2024,7,W4405655184,2024.0,0.00011039178244215555,3556,2,https://openalex.org/W4405655184,Qwen2.5 Technical Report,Topic Modeling
+2024,8,W4404330874,2024.0,0.00010411802688292508,3248,3,https://openalex.org/W4404330874,GPT-4o System Card,Multimodal Machine Learning Applications
+2024,9,W4391136507,2024.0,0.00010284793262917944,2055,12,https://openalex.org/W4391136507,A Survey on Evaluation of Large Language Models,Topic Modeling
+2024,10,W4390723197,2024.0,9.84746799438978e-05,2196,11,https://openalex.org/W4390723197,Mixtral of Experts,Topic Modeling
+2025,1,W4414281281,2025.0,0.0001538710647019109,4520,1,https://openalex.org/W4414281281,DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning,Topic Modeling
+2025,2,W2343252634,2025.0,0.00011526713088435658,85,194,https://openalex.org/W2343252634,MEKA: A multi-label/multi-target extension to Weka,Text and Document Classification Technologies
+2025,3,W2250240865,2025.0,0.00010189217760534545,29,836,https://openalex.org/W2250240865,WINGNUS: Keyphrase extraction utilizing document logical structure,Advanced Text Analysis Techniques
+2025,4,W2292376821,2025.0,8.111949743881222e-05,32,732,https://openalex.org/W2292376821,Multi-label output codes using canonical correlation analysis,Text and Document Classification Technologies
+2025,5,W4407794264,2025.0,6.949529529831751e-05,2461,2,https://openalex.org/W4407794264,Qwen2.5-VL Technical Report,Multimodal Machine Learning Applications
+2025,6,W4414939355,2025.0,6.329493555910102e-05,1984,3,https://openalex.org/W4414939355,Qwen3 Technical Report,Topic Modeling
+2025,7,W4382142077,2025.0,4.535209803956773e-05,969,4,https://openalex.org/W4382142077,MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models,Multimodal Machine Learning Applications
+2025,8,W4411403346,2025.0,4.2806023442611706e-05,757,7,https://openalex.org/W4411403346,A Comprehensive Overview of Large Language Models,Topic Modeling
+2025,9,W2917881729,2025.0,3.879004706061347e-05,30,800,https://openalex.org/W2917881729,The CoNLL-2013 Shared Task on Grammatical Error Correction,Natural Language Processing Techniques
+2025,10,W4412158322,2025.0,3.827952217609615e-05,866,5,https://openalex.org/W4412158322,🧜Siren’s Song in the AI Ocean: A Survey on Hallucination in Large Language Models,Topic Modeling

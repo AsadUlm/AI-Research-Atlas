@@ -1,0 +1,3 @@
+comparison,measure,difference,ci_low_2.5,ci_high_97.5,share_resamples_above_0,n_boot,seed
+pagerank_beta_0.85 - in_degree,spearman,-0.07674409739114896,-0.07773664130650748,-0.07564138333281341,0.0,1000,42
+pagerank_beta_0.85 - in_degree,ndcg_at_100,-0.383317661522267,-0.5354132878341914,-0.26591587235237013,0.0,1000,42

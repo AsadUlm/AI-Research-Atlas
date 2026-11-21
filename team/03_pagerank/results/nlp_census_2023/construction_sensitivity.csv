@@ -1,0 +1,5 @@
+variant,cutoff,beta,nodes_in_variant,nodes_in_full,vs_full_n,vs_full_spearman,vs_full_kendall_tau_b,vs_full_top10_overlap,vs_full_top50_overlap,vs_full_top100_overlap
+no_time_inverted,all,0.85,254867,254867,254867,1.0,1.0,1.0,1.0,1.0
+no_time_inverted,2023-12-31,0.85,254867,254867,254867,1.0,1.0,1.0,1.0,1.0
+largest_component,all,0.85,202213,254867,202213,0.9999999999881248,0.9999999468523547,1.0,1.0,1.0
+largest_component,2023-12-31,0.85,202213,254867,202213,0.9999999999881248,0.9999999468523547,1.0,1.0,1.0
