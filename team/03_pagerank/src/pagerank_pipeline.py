@@ -67,6 +67,7 @@ SEED = 42                       # only used for jitter in the core-network figur
 TOP_K = (10, 50, 100)
 TOP_OVERALL, TOP_PER_YEAR = 20, 10
 MIN_GROUP = 10                  # smallest year group that gets its own statistics
+GZIP_ROWS = 100_000             # pagerank_scores.csv is gzipped above this many rows
 
 # Reference palette (dataviz skill): categorical slots 1-3, blue sequential ramp.
 BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"
@@ -398,7 +399,11 @@ def run(args) -> dict:
         **{f"pagerank_beta_{b}": ref_runs[b].scores for b in BETAS},
         "rank_pagerank": rank_desc(pr_ref), "rank_in_degree": rank_desc(indeg),
     })
-    scores.iloc[ev.top_k(pr_ref, len(pr_ref))].to_csv(out / "pagerank_scores.csv", index=False)
+    # Large graphs: gzip, so the file stays small enough for Git (pandas reads it directly).
+    big = len(scores) > GZIP_ROWS
+    scores.iloc[ev.top_k(pr_ref, len(pr_ref))].to_csv(
+        out / ("pagerank_scores.csv.gz" if big else "pagerank_scores.csv"), index=False,
+        compression={"method": "gzip", "mtime": 0} if big else None)
 
     meta = paper_metadata(papers_path)
     top_rows = []
