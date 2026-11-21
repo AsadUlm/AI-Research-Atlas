@@ -24,6 +24,13 @@ Experiments (docs/experiment_protocol.md, PageRank section):
 - damping beta in {0.5, 0.85, 0.95}; 0.85 is the reference
 - baseline: in-degree in the same snapshot; Spearman, Kendall tau-b, top-K
   overlap, overall and within publication-year groups
+- held-out evaluation (when held-out edges are given or found next to the node
+  file): PageRank and in-degree at the cutoff against 2024-2025 citations, and
+  award papers' ranks (--awards). Design: team/03_pagerank/evaluation_protocol.md
+
+For a custom graph, the dataset version is read from dataset_manifest.json
+next to the node file (e.g. atlas-nlp-citation-v1.0); titles come from
+papers.csv there, and held-out edges from heldout_reference_edges.csv.
 """
 from __future__ import annotations
 
@@ -46,6 +53,7 @@ import pandas as pd
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import citation_graph as cg  # noqa: E402
 import evaluation as ev  # noqa: E402
+import heldout_evaluation as he  # noqa: E402
 from pagerank import pagerank  # noqa: E402
 
 WORKSPACE = Path(__file__).resolve().parents[1]
@@ -82,6 +90,40 @@ def sha256(path: Path) -> str:
         for chunk in iter(lambda: f.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def dataset_identity(args) -> tuple[str, Path]:
+    """Version and manifest path of the dataset the inputs come from."""
+    if args.graph == "custom":
+        local = Path(args.nodes).resolve().parent / "dataset_manifest.json"
+        if local.exists():
+            return json.loads(local.read_text())["version"], local
+    default = cg.PROCESSED / "dataset_manifest.json"
+    return json.loads(default.read_text())["version"], default
+
+
+def sibling(args, attr: str, filename: str) -> Path | None:
+    """Explicit --flag, else the file next to --nodes for a custom graph."""
+    explicit = getattr(args, attr, None)
+    if explicit is not None:
+        return Path(explicit)
+    if args.graph == "custom" and args.nodes is not None:
+        found = Path(args.nodes).resolve().parent / filename
+        if found.exists():
+            return found
+    return None
+
+
+def paper_metadata(path: Path | None) -> pd.DataFrame | None:
+    if path is None:
+        return None
+    wanted = ("paper_id", "title", "primary_topic")
+    return pd.read_csv(path, keep_default_na=False, dtype=str, usecols=lambda c: c in wanted)
+
+
+def rel(path: Path) -> str:
+    path = Path(path).resolve()
+    return str(path.relative_to(REPO_ROOT)) if path.is_relative_to(REPO_ROOT) else str(path)
 
 
 def rank_desc(x: np.ndarray) -> np.ndarray:
@@ -242,6 +284,25 @@ def plot_core_network(graph, scores, title, path, n_core: int = 60) -> None:
     save(fig, path)
 
 
+def plot_heldout_precision(rankings, outcome, title, path, cutoff) -> None:
+    relevant = he.relevant_mask(outcome)
+    ks = np.unique(np.geomspace(10, min(10000, len(outcome)), 16).astype(int))
+    fig, ax = plt.subplots(figsize=(6.4, 4.2))
+    for name, color in ((f"pagerank_beta_{REFERENCE_BETA}", BLUE), ("in_degree", ORANGE)):
+        ax.plot(ks, [he.precision_at_k(rankings[name], relevant, k) for k in ks], color=color,
+                linewidth=2, marker="o", markersize=4,
+                label=f"PageRank (β = {REFERENCE_BETA})" if name != "in_degree" else "In-degree")
+    ax.set_xscale("log")
+    ax.set_ylim(0, 1.02)
+    ax.set_xlabel(f"K (log scale), ranking at {cutoff}", color=INK)
+    ax.set_ylabel(f"Precision@K: share in top {he.RELEVANT_SHARE:.0%}\nby {he.HELDOUT_YEARS[0]}–"
+                  f"{he.HELDOUT_YEARS[1]} citations", color=INK)
+    ax.set_title(title, loc="left", color=INK, fontsize=11)
+    ax.legend(frameon=False, fontsize=9)
+    style_axes(ax)
+    save(fig, path)
+
+
 # --------------------------------------------------------------------------- pipeline
 
 def load(args) -> tuple[pd.DataFrame, pd.DataFrame, list[Path]]:
@@ -281,11 +342,15 @@ def run(args) -> dict:
     reference = graphs["full", "all"]
     plot_degree_distribution(reference, f"Degree distribution: {label}", out / "degree_distribution.png")
 
+    version, manifest = dataset_identity(args)
+    heldout_path = None if args.stats_only else sibling(args, "heldout", "heldout_reference_edges.csv")
+    papers_path = sibling(args, "papers", "papers.csv")
+    extra = [p for p in (heldout_path, args.awards, papers_path) if p is not None]
     summary = {
         "graph": label, "note": NOTES.get(args.graph, ""),
-        "dataset_version": json.loads((cg.PROCESSED / "dataset_manifest.json").read_text())["version"],
-        "inputs": {str(Path(f).resolve().relative_to(REPO_ROOT)) if Path(f).resolve().is_relative_to(REPO_ROOT)
-                   else str(f): sha256(Path(f)) for f in files},
+        "dataset_version": version,
+        "dataset_manifest": {rel(manifest): sha256(manifest)},
+        "inputs": {rel(f): sha256(Path(f)) for f in [*files, *extra]},
         "edge_direction": "citing -> cited",
         "variants": {k: v.as_dict() for k, v in variants(has_external).items()},
         "cutoff": args.cutoff,
@@ -335,6 +400,7 @@ def run(args) -> dict:
     })
     scores.iloc[ev.top_k(pr_ref, len(pr_ref))].to_csv(out / "pagerank_scores.csv", index=False)
 
+    meta = paper_metadata(papers_path)
     top_rows = []
     groups = [("all", np.ones(reference.n_nodes, bool), TOP_OVERALL)]
     groups += [(g, m, TOP_PER_YEAR) for g, m in year_groups(reference.years)]
@@ -347,7 +413,13 @@ def run(args) -> dict:
                              "year": reference.years[i], "pagerank": pr_ref[i], "in_degree": indeg[i],
                              "in_degree_rank_in_group": indeg_rank_in_group[local],
                              "openalex_url": f"https://openalex.org/{reference.node_ids[i]}"})
-    pd.DataFrame(top_rows).to_csv(out / "top_papers.csv", index=False)
+    top = pd.DataFrame(top_rows)
+    if meta is not None:
+        top = top.merge(meta, on="paper_id", how="left")
+    top.to_csv(out / "top_papers.csv", index=False)
+
+    if heldout_path is not None:
+        summary["heldout"] = heldout(args, out, graphs, runs, heldout_path)
 
     # Figures.
     plot_pagerank_vs_indegree(reference, pr_ref, f"PageRank vs in-degree: {label}",
@@ -373,6 +445,50 @@ def run(args) -> dict:
     return summary
 
 
+def heldout(args, out: Path, graphs: dict, runs: dict, heldout_path: Path) -> dict:
+    """Score the cutoff snapshot against held-out citations (never the "all" snapshot)."""
+    edges = he.load_heldout_edges(heldout_path)
+    eval_rows, award_out = [], []
+    awards = he.load_awards(args.awards) if args.awards else None
+    reference = None
+    for (variant, cutoff_label), by_beta in runs.items():
+        if cutoff_label != args.cutoff:
+            continue
+        g = graphs[variant, cutoff_label]
+        outcome = he.future_citations(g.node_ids, edges)
+        rankings = {f"pagerank_beta_{b}": r.scores for b, r in by_beta.items()}
+        rankings["in_degree"] = g.in_degree().astype(float)
+        groups = [("all", np.ones(g.n_nodes, bool))]
+        groups += [(str(y), g.years == y) for y in range(cg.STUDY_YEARS[0], int(args.cutoff[:4]) + 1)]
+        groups.append((f"{cg.STUDY_YEARS[0] + 1}-{args.cutoff[:4]}",
+                       (g.years > cg.STUDY_YEARS[0]) & (g.years <= int(args.cutoff[:4]))))
+        groups = [(lbl, m) for lbl, m in groups if m.sum() >= MIN_GROUP]
+        eval_rows += [{"variant": variant, "cutoff": cutoff_label, **r}
+                      for r in he.evaluate_rankings(rankings, outcome, groups)]
+        if awards is not None:
+            award_out += [{"variant": variant, "cutoff": cutoff_label, **r}
+                          for r in he.award_rows(rankings, g.node_ids, awards, g.years)]
+        if variant == "full":
+            reference = (g, outcome, rankings)
+
+    pd.DataFrame(eval_rows).to_csv(out / "heldout_evaluation.csv", index=False)
+    if awards is not None:
+        pd.DataFrame(award_out).to_csv(out / "award_precision.csv", index=False)
+    g, outcome, rankings = reference
+    boot = he.paired_bootstrap(rankings[f"pagerank_beta_{REFERENCE_BETA}"], rankings["in_degree"], outcome)
+    boot.insert(0, "comparison", f"pagerank_beta_{REFERENCE_BETA} - in_degree")
+    boot.to_csv(out / "heldout_bootstrap.csv", index=False)
+    plot_heldout_precision(rankings, outcome, f"Held-out precision@K: {args.name or args.graph}",
+                           out / "heldout_precision_at_k.png", args.cutoff)
+    return {"outcome": "distinct citing works per node, published "
+                       f"{he.HELDOUT_YEARS[0]}-{he.HELDOUT_YEARS[1]}",
+            "eligible_nodes": int(g.n_nodes), "nodes_with_future_citation": int((outcome > 0).sum()),
+            "summed_outcome": int(outcome.sum()), "relevant_share": he.RELEVANT_SHARE,
+            "k_values": list(he.K_VALUES), "award_k": list(he.AWARD_K),
+            "bootstrap": {"n": he.N_BOOTSTRAP, "seed": he.BOOTSTRAP_SEED},
+            "protocol": "team/03_pagerank/evaluation_protocol.md"}
+
+
 def main(argv=None) -> None:
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--graph", choices=("topic_census", "main_sample", "pilot_one_hop", "custom"),
@@ -383,6 +499,11 @@ def main(argv=None) -> None:
     p.add_argument("--cutoff", default="2023-12-31", help="snapshot date, YYYY-MM-DD")
     p.add_argument("--output-dir", type=Path)
     p.add_argument("--stats-only", action="store_true", help="graph statistics only, no ranking")
+    p.add_argument("--heldout", type=Path, help="held-out citation edges (default for custom: "
+                   "heldout_reference_edges.csv next to --nodes, if present)")
+    p.add_argument("--papers", type=Path, help="papers.csv for titles (default for custom: "
+                   "papers.csv next to --nodes, if present)")
+    p.add_argument("--awards", type=Path, help="award list CSV (paper_id, award_set, ...)")
     args = p.parse_args(argv)
 
     if args.graph == "custom" and not (args.name and args.nodes and args.edges):
