@@ -22,13 +22,13 @@ Ajou University, SCE331 Data Mining. A three-person team project studying AI pub
 |---|---|---|---|
 | 1 | Data collection, preprocessing, K-Means, integration | `team/01_clustering/` | `labilade` |
 | 2 | Apriori and trend analysis | `team/02_association_rules/` | `feature/apriori` |
-| 3 | Citation network and PageRank | `team/03_pagerank/` | `feature/pagerank` |
+| 3 | Citation network and PageRank | `team/03_pagerank/` | `kaunghko` |
 
 All members contribute to the report, analysis and presentation.
 
 ## Current status
 
-K-Means and Apriori have run on the frozen **`atlas-v1.0-20k`** sample. The Phase 3 integration reproduced the 78 historical topic rules and compared them across the 20 frozen text clusters. PageRank code and development results are available. The separate NLP citation census is frozen locally at 465,175 works and 4,855,398 internal citation edges. Its full graph, strict 2023 snapshot and 2024–2025 outcomes are packaged for review and manual release.
+K-Means and Apriori have run on the frozen **`atlas-v1.0-20k`** sample. The Phase 3 integration reproduced the 78 historical topic rules and compared them across the 20 frozen text clusters. PageRank has run on the separate NLP citation census **`atlas-nlp-citation-v1.0`** (release `data-nlp-citation-v1.0`): 465,175 works and 4,855,398 internal citation edges, with a strict 2023 snapshot (254,867 works, 1,706,030 edges) and 2024–2025 citations as a later outcome. BERT ranks first. In-degree predicts 2024–2025 citations better than PageRank (Spearman 0.577 vs 0.505), following a protocol fixed before any ranking was run. See [team/03_pagerank/README.md](team/03_pagerank/README.md).
 
 | Item | Pilot | 5k | Main |
 |---|---:|---:|---:|
@@ -47,7 +47,8 @@ The main dataset supports K-Means, topic-based Apriori and temporal analysis, an
 ```text
 ├── data/
 │   ├── raw/                 Unmodified API records and collection metadata
-│   └── processed/           Main dataset, plus pilot_700/, sample_5k/, citation_feasibility/
+│   └── processed/           Main dataset, plus pilot_700/, sample_5k/, citation_feasibility/,
+│                            atlas-nlp-citation-v1.0/ (NLP citation census, separate release)
 ├── src/shared/
 │   ├── ai_definition.py        The documented definition of AI research
 │   ├── openalex_client.py      API client and pilot collection
@@ -144,14 +145,28 @@ Always use `keep_default_na=False`. Equal yearly sample sizes cannot show growth
 
 Maintainers: [docs/publishing_dataset_release.md](docs/publishing_dataset_release.md).
 
+### NLP citation dataset (for PageRank)
+
+PageRank uses a separate dataset, **`atlas-nlp-citation-v1.0`**. It leaves `atlas-v1.0-20k` unchanged, and K-Means and Apriori do not need it.
+
+1. Download `atlas-nlp-citation-v1.0.zip` (758 MB) and `atlas-nlp-citation-v1.0.zip.sha256` from the [data-nlp-citation-v1.0 release](https://github.com/AsadUlm/AI-Research-Atlas/releases/tag/data-nlp-citation-v1.0) into `dist/`.
+2. Install and verify it, from the repository root:
+
+   ```bash
+   python -m src.nlp_citation.release install dist/atlas-nlp-citation-v1.0.zip
+   python -m src.nlp_citation.dataset verify
+   ```
+
+The installer checks the ZIP and every file hash, then writes `data/processed/atlas-nlp-citation-v1.0/` (about 1.7 GB). Schema: [docs/nlp_citation/data_dictionary.md](docs/nlp_citation/data_dictionary.md).
+
 ## Run the components
 
-Run from the repository root after installing the shared dataset. The integration reads the saved K-Means and Apriori outputs. The reproduction commands for those two owners regenerate their research outputs at their configured destinations.
+Run from the repository root after installing the shared dataset (and, for PageRank, the NLP citation dataset). The integration reads the saved K-Means and Apriori outputs. The reproduction commands for those two owners regenerate their research outputs at their configured destinations.
 
 ```bash
 python team/01_clustering/run_pipeline.py --mode full
 python team/02_association_rules/src/apriori_pipeline.py --dataset main --label-source topics
-python team/03_pagerank/src/pagerank_pipeline.py --graph topic_census --stats-only --output-dir dist/pagerank-dev-check
+python team/03_pagerank/src/pagerank_pipeline.py --graph custom --name nlp_census_2023 --nodes data/processed/atlas-nlp-citation-v1.0/historical_nodes.csv --edges data/processed/atlas-nlp-citation-v1.0/historical_edges.csv --awards team/03_pagerank/relevance/relevance_awards.csv
 python -m src.integration.cluster_rules
 python -m pytest -q
 ```
@@ -160,9 +175,9 @@ python -m pytest -q
 |---|---|
 | K-Means | [Member 1 results and run options](team/01_clustering/README.md) |
 | Apriori | [Member 2 results and run options](team/02_association_rules/HOW_TO_RUN.md) |
-| PageRank | [Member 3 development results and run options](team/03_pagerank/HOW_TO_RUN.md) |
+| PageRank | [Member 3 results](team/03_pagerank/README.md) and [run options](team/03_pagerank/HOW_TO_RUN.md) |
 | Integration | [Tables, diagnostics and figures](results/integrated/) |
-| New NLP dataset | [Preflight, pilot and handoff](docs/nlp_citation/README.md) |
+| NLP citation dataset | [Release, schema and PageRank handoff](docs/nlp_citation/README.md) |
 
 Use `python -m src.nlp_citation.collect dry-run` to view the planned separate NLP query without network calls. The collection and release guide documents the full census and local pilot commands.
 
@@ -183,7 +198,7 @@ Work on the owning development branch and review changes through pull requests. 
 - **The AI definition is a team decision.** It leaves out applied AI, such as AI in healthcare, and matches on the primary topic only. Its reach falls over time for most areas.
 - **Metadata is current, not historical.** Topics, keywords and `cited_by_count` reflect the collection date.
 - **Text is missing unevenly.** 25% of papers have no usable abstract, and book chapters are affected most.
-- **The sample's citation graph is too sparse for PageRank,** which is expected from random sampling.
+- **The sample's citation graph is too sparse for PageRank,** which is expected from random sampling. PageRank therefore uses the separate NLP citation census, so its results cover NLP only.
 - **The shared Apriori transactions contain three unique topics each.** Related OpenAlex categories may explain some high-confidence rules.
 - **Citation timing is approximated using publication dates.** The scoped graph omits external works and misses older or unindexed references.
 
@@ -203,5 +218,8 @@ Generative AI (Claude Code and Codex) assisted this project’s data infrastruct
 | `docs/`, this README and `team/*/README.md` | Documentation drafted by AI |
 | `requirements.txt`, `.env.example`, `.gitignore` additions | Drafted by AI |
 | AI topic allow-list in `src/shared/ai_definition.py` | Selected by AI, **requires team review** |
+| `team/03_pagerank/src/`, `team/03_pagerank/tests/` | Code and tests drafted by AI (Claude Code), reviewed and run by Member 3 |
+| `team/03_pagerank/evaluation_protocol.md`, `relevance_criteria.md`, `relevance/` | Drafted by AI; award list compiled from the web sources listed per row; reviewed by Member 3 before any ranking was run |
+| `team/03_pagerank/results/` | Produced by running the code above on `atlas-nlp-citation-v1.0` |
 
 Datasets came from the OpenAlex API and were not generated by AI. Figures and tables were produced by the code from that data. Test fixtures are synthetic and are labelled as such.
