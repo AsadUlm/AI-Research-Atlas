@@ -1,0 +1,98 @@
+{
+  "graph": "nlp_census",
+  "note": "",
+  "dataset_version": "atlas-nlp-citation-v1.0",
+  "dataset_manifest": {
+    "data/processed/atlas-nlp-citation-v1.0/dataset_manifest.json": "6cf7edc6f642f13b7777a0a8ccf116b73c1d9dc0411620ddf4318404e44a1581"
+  },
+  "inputs": {
+    "data/processed/atlas-nlp-citation-v1.0/nodes.csv": "ea66dbf4446df8dfc43b3a2b2abdda58ee5314c38c6397e503071a81d8df05a0",
+    "data/processed/atlas-nlp-citation-v1.0/edges.csv": "1d5e78eec28d6eff80f432abe642ae8871c00e81a33da02fa5cea176ddb1dbf9",
+    "data/processed/atlas-nlp-citation-v1.0/heldout_reference_edges.csv": "02be9d57ea36185193a7da36ae7195c8af264b32e87e5c81f04a7bde011a8784",
+    "team/03_pagerank/relevance/relevance_awards.csv": "066209f93b8c2b55341c5089e80fec3c4812c7403606283a929aa7c30f87adb6",
+    "data/processed/atlas-nlp-citation-v1.0/papers.csv": "57a27a388ca481d372965c7fbdfd7feedb02e23bcb6d48d701e354230d3bf907"
+  },
+  "edge_direction": "citing -> cited",
+  "variants": {
+    "full": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": false
+    },
+    "no_time_inverted": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": true,
+      "largest_component_only": false
+    },
+    "largest_component": {
+      "include_external": true,
+      "cutoff": null,
+      "drop_self_citations": true,
+      "drop_time_inverted": false,
+      "largest_component_only": true
+    }
+  },
+  "cutoff": "2023-12-31",
+  "python": "3.12.13",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "heldout": {
+    "outcome": "distinct citing works per node, published 2024-2025",
+    "eligible_nodes": 254867,
+    "nodes_with_future_citation": 155010,
+    "summed_outcome": 2246232,
+    "relevant_share": 0.01,
+    "k_values": [
+      10,
+      100,
+      1000
+    ],
+    "award_k": [
+      100,
+      1000
+    ],
+    "bootstrap": {
+      "n": 1000,
+      "seed": 42
+    },
+    "protocol": "team/03_pagerank/evaluation_protocol.md"
+  },
+  "betas": [
+    0.5,
+    0.85,
+    0.95
+  ],
+  "reference_beta": 0.85,
+  "eps_l1": 1e-10,
+  "seed": 42,
+  "iterations": {
+    "full|all|0.5": 26,
+    "full|all|0.85": 106,
+    "full|all|0.95": 327,
+    "full|2023-12-31|0.5": 26,
+    "full|2023-12-31|0.85": 107,
+    "full|2023-12-31|0.95": 330,
+    "no_time_inverted|all|0.5": 26,
+    "no_time_inverted|all|0.85": 105,
+    "no_time_inverted|all|0.95": 326,
+    "no_time_inverted|2023-12-31|0.5": 26,
+    "no_time_inverted|2023-12-31|0.85": 106,
+    "no_time_inverted|2023-12-31|0.95": 328,
+    "largest_component|all|0.5": 26,
+    "largest_component|all|0.85": 106,
+    "largest_component|all|0.95": 328,
+    "largest_component|2023-12-31|0.5": 26,
+    "largest_component|2023-12-31|0.85": 108,
+    "largest_component|2023-12-31|0.95": 331
+  },
+  "top_k": [
+    10,
+    50,
+    100
+  ],
+  "tie_break": "equal scores are ordered by node order in the graph (node file order)"
+}
