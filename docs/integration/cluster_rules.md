@@ -35,7 +35,9 @@ python -m pytest tests/test_cluster_rules.py -q
 
 ## Three-way feasibility
 
-The current T12262 development graph has 11,335 nodes. It overlaps with 187 of the 20,006 Apriori and sample works and 144 of the 14,990 frozen assignments. The 200-work NLP pilot overlaps with five shared-corpus works (2.5% of the pilot) and two clustered works (1%). The pilot comprises only early 2019 records. Full-census overlap and graph-level coverage require the completed collection.
+The final NLP citation census has 465,175 works. It shares 5,355 IDs with the 20,006-work AI sample (26.77%) and 4,087 with the 14,990 frozen text assignments (27.26%). The strict historical NLP graph has 254,867 works, including 3,590 works from the AI sample and 2,689 with text assignments. The shared set reflects both corpus definitions and text eligibility. A future join would describe that overlap, with separate denominators for each corpus and cutoff.
+
+The earlier T12262 development graph had 11,335 nodes and shared 187 sample works and 144 cluster assignments. The 200-work NLP pilot shared five sample works and two assignments. Those counts describe the development artifacts.
 
 Original preprocessing marks 99 pilot works with eligible title-and-abstract text. Applying the existing TF–IDF transform to their combined text yielded 99 nonzero vectors of length 20,000 using the saved `aceaae32ac14` model. A future assignment run can use `load_model` in Member 1's `atlas_kmeans.clustering` module, apply the same text cleaning and thresholds, check for empty vectors and vocabulary drift, and score against the frozen centroids. Report centroid distances and unassignable counts. Keep measured overlaps on `paper_id` distinct from projected cluster assignments under a model trained on the broader AI sample.
 
